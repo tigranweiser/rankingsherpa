@@ -1180,7 +1180,7 @@ document.querySelector(".stage").dataset.trail="[[-0.4958,0.9916],[-0.49128,0.98
   const reset = document.querySelector('#reset-view');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const home = {yaw: .54, pitch: .40};
-  let yaw = home.yaw, pitch = home.pitch, elapsed = 0, paused = true;
+  let yaw = home.yaw, pitch = home.pitch, elapsed = 0, paused = reduced.matches;
   let visible = true, ready = false, frame = 0, last = 0, drag = null;
 
   function fallback() {
