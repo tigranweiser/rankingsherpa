@@ -6,9 +6,11 @@
   const canvas = stage.querySelector('canvas');
   const play = document.querySelector('#motion');
   const reset = document.querySelector('#reset-view');
+  const compass = document.querySelector('.needle');
+  const bearing = document.querySelector('#bearing');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const home = {yaw: .54, pitch: .40};
-  let yaw = home.yaw, pitch = home.pitch, elapsed = 0, paused = true;
+  let yaw = home.yaw, pitch = home.pitch, elapsed = 0, paused = reduced.matches;
   let visible = true, ready = false, frame = 0, last = 0, drag = null;
 
   function fallback() {
@@ -16,8 +18,11 @@
     cancelAnimationFrame(frame);
     frame = 0;
     stage.classList.remove('live');
+    document.querySelector('.hero-bottom').classList.remove('interactive');
     canvas.tabIndex = -1;
     document.querySelector('#stage-hint').textContent = 'Summit route';
+    document.querySelector('#direction-title').textContent = 'Model orientation';
+    updateCompass(home.yaw);
   }
   canvas.addEventListener('webglcontextlost', e => { e.preventDefault(); fallback(); });
   canvas.addEventListener('webglcontextrestored', () => init().catch(fallback));
@@ -198,6 +203,12 @@
     }
     upload(route,ri,3);
   }
+  function updateCompass(angle) {
+    const degrees=((-angle*180/Math.PI)%360+360)%360;
+    const label=['N','NE','E','SE','S','SW','W','NW'][Math.round(degrees/45)%8];
+    bearing.textContent = String(Math.round(degrees)%360).padStart(3,'0')+'° '+label;
+    compass.style.transform='rotate('+(-degrees)+'deg)';
+  }
   let fitCache = null;
   function paint() {
     if(!ready) return;
@@ -235,6 +246,7 @@
       gl.vertexAttribPointer(loc.texcoord,2,gl.FLOAT,false,32,24);
       gl.drawElements(gl.TRIANGLES,d.count,gl.UNSIGNED_SHORT,0);
     }
+    updateCompass(yaw);
   }
   function tick(time){
     frame=0;
@@ -261,7 +273,8 @@
     build(heights);ready=true;
     canvas.tabIndex=0;
     document.querySelector('#stage-hint').textContent='Drag to rotate';
-    stage.classList.add('live');
+    document.querySelector('#direction-title').textContent='View bearing';
+    document.querySelector('.hero-bottom').classList.add('interactive');stage.classList.add('live');
     sync();
   }
   canvas.addEventListener('pointerdown',e=>{
@@ -288,7 +301,7 @@
   });
   reset.addEventListener('click',resetView);
   play.addEventListener('click',()=>{paused=!paused;sync();});
-  reduced.addEventListener('change',e=>{if(e.matches){paused=true;sync();}});
+  reduced.addEventListener('change',e=>{paused=e.matches;sync();});
   document.addEventListener('visibilitychange',sync);
   new ResizeObserver(paint).observe(canvas);
   new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;sync();}).observe(stage);

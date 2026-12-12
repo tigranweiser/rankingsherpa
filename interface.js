@@ -16,7 +16,7 @@
     } else if (service.value === 'Managed SEO') {
       note.textContent = 'We’ll email you to arrange a consultation.';
     } else {
-      note.textContent = 'We’ll confirm the details and any data we need by email. You’ll get a PayPal invoice only if you go ahead.';
+      note.textContent = 'We’ll confirm by email and ask for any extra data we need before you pay via PayPal.';
     }
   }
   service.addEventListener('change', showTerms);
@@ -27,7 +27,6 @@
         review.hidden = true;
         message.open = Boolean(form.elements.message.value);
         showTerms();
-        form.elements.website.setCustomValidity('');
       }
       dialog.showModal();
       dialog.scrollTop = 0;
@@ -39,26 +38,11 @@
     if (event.target === dialog && (event.clientX < rect.left || event.clientX > rect.right ||
         event.clientY < rect.top || event.clientY > rect.bottom)) dialog.close();
   });
-  form.addEventListener('input', () => { form.elements.website.setCustomValidity(''); if (!sending) review.hidden = true; });
+  form.addEventListener('input', () => { if (!sending) review.hidden = true; });
   form.addEventListener('submit', async event => {
     event.preventDefault();
     if (sending) return;
-    const website = form.elements.website;
-    const raw = website.value.trim();
-    let url;
-    try {
-      url = new URL(/^[a-z][a-z0-9+.-]*:/i.test(raw) ? raw : 'https://' + raw);
-      if (!['https:', 'http:'].includes(url.protocol) || !url.hostname.includes('.') ||
-          url.hostname.startsWith('.') || url.hostname.endsWith('.') || url.username || url.password) throw Error();
-    } catch {
-      website.setCustomValidity('Enter a website like example.com.');
-      website.reportValidity();
-      return;
-    }
     const payload = new FormData(form);
-    payload.set('website', url.href);
-    const quote = service.selectedOptions[0].dataset.price;
-    if (quote) payload.set('listed_price', quote.replace('$', 'USD '));
     sending = true;
     for (const field of form.querySelectorAll('input,textarea,select,button')) field.disabled = true;
     submit.textContent = 'Sending…';
@@ -79,12 +63,11 @@
       const selected = service.value;
       form.reset();
       service.value = selected;
-      showTerms();
       message.open = false;
-      review.textContent = 'Inquiry sent. We’ll email you to confirm the details.';
+      review.textContent = 'Inquiry sent. We’ll reply by email.';
     } catch (error) {
       review.setAttribute('data-error', '');
-      review.textContent = 'Delivery unconfirmed. Please retry or email us directly.';
+      review.textContent = 'Delivery unconfirmed. Please try again later.';
     } finally {
       sending = false;
       for (const field of form.querySelectorAll('input,textarea,select,button')) field.disabled = false;
@@ -130,11 +113,7 @@
           event.clientY < bounds.top || event.clientY > bounds.bottom) panel.close();
     });
     panel.addEventListener('close', () => {
-      if (location.hash === '#' + panel.id) {
-        const page = document.querySelector('[data-page]:not([hidden])');
-        const fallback = page && page.dataset.page !== 'home' ? '#/' + page.dataset.page : '';
-        history.replaceState(null, '', location.href.split('#')[0] + fallback);
-      }
+      if (location.hash === '#' + panel.id) history.replaceState(null, '', location.href.split('#')[0]);
     });
   }
 
