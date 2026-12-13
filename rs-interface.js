@@ -10,14 +10,31 @@
   const submit = form.querySelector('button[type="submit"]');
   let sending = false;
 
+  // Keep the reassurance next to the action on every page using this dialog.
+  const reassurance = document.createElement('strong');
+  reassurance.textContent = 'Sending this won’t place an order.';
+  const nextStep = document.createElement('span');
+  note.append(reassurance, nextStep);
+  submit.before(note);
+  submit.setAttribute('aria-describedby', note.id);
+  note.setAttribute('aria-live', 'polite');
+  Object.assign(note.style, {
+    margin: '0 0 12px', padding: '11px 14px', textAlign: 'left',
+    color: 'var(--ink)', background: '#ffebdd', borderLeft: '3px solid var(--orange)'
+  });
+  Object.assign(reassurance.style, {
+    display: 'block', marginBottom: '3px', font: '700 16px/1.3 var(--display)',
+    letterSpacing: '-0.025em'
+  });
+
   function showTerms() {
     price.value = service.selectedOptions[0].dataset.price || '';
     if (service.value === 'General inquiry') {
-      note.textContent = 'We’ll reply by email.';
+      nextStep.textContent = 'We’ll reply by email.';
     } else if (service.value === 'Managed SEO') {
-      note.textContent = 'We’ll email you to arrange a consultation.';
+      nextStep.textContent = 'We’ll email you to arrange a consultation.';
     } else {
-      note.textContent = 'We’ll confirm the details and any data we need by email. You’ll get a PayPal invoice only if you go ahead.';
+      nextStep.textContent = 'We’ll discuss the details by email and send a PayPal invoice only with your approval.';
     }
   }
   service.addEventListener('change', showTerms);
@@ -82,7 +99,7 @@
       service.value = selected;
       showTerms();
       message.open = false;
-      review.textContent = 'Inquiry sent. We’ll email you to confirm the details.';
+      review.textContent = 'Inquiry sent. No order was placed. We’ll be in touch by email.';
     } catch (error) {
       review.setAttribute('data-error', '');
       review.textContent = 'Delivery unconfirmed. Please retry or email us directly.';
