@@ -6,3 +6,7 @@ exclude:
 - index (5).html
 - index (6).html
 - index (7).html
+url: https://rankingsherpa.com
+baseurl: ''
+encoding: utf-8
+title: RankingSherpa
