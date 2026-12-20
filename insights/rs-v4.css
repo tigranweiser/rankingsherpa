@@ -1,0 +1,89 @@
+/* Header on service, report, case study and insights pages */
+:root{--mast:clamp(76px,6.2vw,96px)}
+html{scroll-padding-top:var(--mast)}
+.stick{top:calc(var(--mast) + 18px);max-height:calc(100vh - var(--mast) - 42px)}
+.mast{position:sticky;top:0;z-index:6;background:#f7f7f1;border-bottom:1px solid var(--line)}
+.mast .bar{width:calc(100% - var(--edge)*2);max-width:1440px;display:flex;align-items:center;margin:auto;height:calc(var(--mast) - 1px)}
+.mast .brand{font-size:clamp(28px,2.4vw,39px);letter-spacing:-.074em;white-space:nowrap;line-height:1}
+.mast .brand img{height:1.08em;width:1.08em;margin-right:.27em}
+.mast [hidden]{display:none!important}
+#menu{margin-left:auto;display:flex;align-items:center}
+#menu>*+*{margin-left:clamp(24px,2.4vw,45px)}
+#menu a,#seo-trigger{display:flex;align-items:center;padding:12px 0;font-size:clamp(15px,1.12vw,17px);letter-spacing:-.015em}
+#menu a:hover,#menu [aria-current],#seo-trigger:hover{color:var(--rust)}
+.service-nav{position:relative}
+.mast .arr{flex:none;display:block;margin-left:8px;transition:transform .18s}
+#seo-trigger .arr{width:14px}
+#seo-trigger[aria-expanded=true] .arr{transform:rotate(180deg)}
+#seo-menu{position:absolute;background:white;top:calc(100% + 6px);left:-22px;width:263px;padding:8px 20px;box-shadow:0 12px 38px #1c21151a;border:1px solid var(--line);border-radius:8px}
+#seo-menu a{justify-content:space-between;font-size:15px}
+#seo-menu a:first-child{font-weight:600;border-bottom:1px solid var(--line);margin-bottom:4px}
+#seo-menu a:last-child{border-top:1px solid var(--line);margin-top:4px}
+#seo-menu .arr{color:var(--rust);width:16px}
+.nav-trigger{display:none}
+.mast .contact-btn{min-height:44px;font-size:15px;padding:11px 20px;margin-left:clamp(24px,3vw,60px);clip-path:polygon(9px 0,100% 0,100% calc(100% - 9px),calc(100% - 9px) 100%,0 100%,0 9px)}
+.mast .contact-btn .arr{margin-left:22px}
+.mast .contact-btn:hover{color:var(--ink);background:var(--orange)}
+@media(min-width:1001px) and (max-height:820px){:root{--mast:74px}}
+@media(max-width:1180px){
+ .mast .bar{width:90.6%}#menu>*+*{margin-left:22px}
+ .mast .contact-btn{padding:11px 16px;margin-left:25px}.mast .contact-btn .arr{margin-left:14px}
+}
+@media(max-width:1000px){
+ :root{--mast:72px}
+ .mast .contact-btn{margin-left:auto;min-height:42px}
+ .nav-trigger{display:grid;place-content:center;order:3;width:44px;height:44px;margin-right:-8px;margin-left:16px}
+ .nav-trigger span{background:currentColor;height:2px;width:24px;transition:transform .18s}
+ .nav-trigger span+span{margin-top:6px}
+ .nav-trigger[aria-expanded=true] span:first-child{transform:translateY(4px) rotate(45deg)}
+ .nav-trigger[aria-expanded=true] span:last-child{transform:translateY(-4px) rotate(-45deg)}
+ #menu{display:none;position:absolute;top:100%;left:0;right:0;background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px 5% 18px;max-height:calc(100vh - var(--mast));max-height:calc(100dvh - var(--mast));overflow:auto;box-shadow:0 20px 30px #22282012}
+ #menu.open{display:block}
+ #menu a,#seo-trigger{width:100%;font-size:18px;min-height:48px;justify-content:space-between}
+ #menu>a{border-top:1px solid var(--line);margin-left:0}
+ #seo-menu{position:static;width:auto;padding:0 16px 10px;border:none;box-shadow:none;background:transparent}
+ #seo-menu a{min-height:44px;padding:9px 0;font-size:16px}
+ #seo-menu a:first-child,#seo-menu a:last-child{margin:0;border:none}
+}
+@media(max-width:760px){
+ :root{--mast:66px}
+ .mast .brand{font-size:clamp(22px,6.1vw,30px)}
+ .mast .contact-btn{font-size:14px;padding:10px 13px;min-height:40px}
+ .mast .contact-btn .arr{margin-left:10px;width:16px}
+ .nav-trigger{margin-right:-9px;margin-left:10px;width:40px}
+ .nav-trigger span{width:22px}
+}
+@media(max-width:379px){.mast .contact-btn{padding:10px 12px}.mast .contact-btn .arr{display:none}.nav-trigger{margin-left:7px}}
+@media(max-width:355px){.mast .brand{font-size:19px}.mast .contact-btn{padding:10px;font-size:13px}}
+@media print{.mast{display:none!important}.stick{position:static}}
+@media(prefers-reduced-motion:reduce){.mast *{transition:none!important}}
+/* The comparison periods are individual weeks. */
+.chart.weekly .bars,.v-data.four-weeks .bars,.v-data.four-weeks .ticks{grid-template-columns:repeat(4,minmax(0,1fr))}
+.chart.weekly .bars b{left:50%;right:auto;transform:translateX(-50%);white-space:nowrap}
+.chart.weekly .bars small{white-space:nowrap}
+.chart.weekly .bars small span{display:block;margin-top:6px;color:#f5f6ef}
+.chart.weekly p{margin-top:64px;line-height:1.45}
+.study-results .study-source p a,.report-notes p a{text-decoration:underline;text-underline-offset:3px}
+.v-data.four-weeks .bar b{font-size:13px}
+@media(max-width:1080px){.v-data.four-weeks .plots{grid-template-columns:1fr;row-gap:24px}}
+@media(max-width:460px){
+ .chart.weekly figcaption{font-size:15px}.chart.weekly p{font-size:11px}
+ .chart.weekly .bars small{font-size:10px}.study-results td,.study-results th{line-height:1.32}
+ .study-results th:first-child{width:25%}.study-results th:last-child{width:17%}
+}
+@media(max-width:360px){.chart.weekly .bars small{font-size:9px}.v-data.four-weeks .bar b{font-size:11px}}
+
+@media(max-width:415px){
+ .mast .contact-btn .arr{display:none}
+ .mast .contact-btn{padding-left:12px;padding-right:12px}
+ .mast .brand{font-size:clamp(19px,5.75vw,24px)}
+}
+@media(max-width:355px){
+ .mast .brand{font-size:18.5px}
+ .mast .contact-btn{padding-left:9px;padding-right:9px}
+}
+@supports not (aspect-ratio:1) {
+ .contact-note summary span{margin-left:5px}
+ .contact-note summary::before{margin-right:7px}
+}
+

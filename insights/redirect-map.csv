@@ -1,0 +1,12 @@
+﻿Old URL,Expected URL,Intended behavior,Test date,Observed chain,Actual destination,Does the content match?,Next step,Owner,Retest date
+/services/ac-repair.html,/air-conditioning/repair/,Example only — permanent redirect,,301 then 200,/,No,Point to matching service,Developer,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,
