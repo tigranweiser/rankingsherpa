@@ -79,7 +79,19 @@
 
   function showTerms() {
     price.value = service.selectedOptions[0].dataset.price || '';
+    const compare = service.value === 'Provider comparison';
     const leads = service.value === 'Lead Generation';
+    document.querySelector('#dialog-title').innerHTML=compare?'Plan your switch<span>.</span>':'Let’s talk<span>.</span>';
+    form.querySelector('label[for=url]').textContent=compare?'Your website or current provider’s website':'Website';
+    submit.textContent=compare?'Send my request':'Send inquiry';
+    if(compare){
+      message.open=true;
+      message.querySelector('summary').firstChild.textContent='What’s changing? ';
+      form.elements.message.placeholder='Which service is ending, when do you need to switch and what would you like us to negotiate?';
+      form.elements.message.setAttribute('aria-label','Current service, deadline and priorities (optional)');
+      nextStep.textContent='We’ll ask your permission before including you in a group request. There’s no obligation to switch.';
+      return;
+    }
     const general = service.value === 'General inquiry';
     message.querySelector('summary').firstChild.textContent = leads ? 'Who would you like to reach? ' : 'Add a message ';
     form.elements.message.setAttribute('aria-label', leads ? 'What you offer and who you want to reach (optional)' : 'Message (optional)');
@@ -166,7 +178,7 @@
       form.reset();
       service.value = selected;
       showTerms();
-      message.open = selected === 'Lead Generation';
+      message.open = selected === 'Lead Generation' || selected === 'Provider comparison';
       review.textContent = 'Inquiry sent. No order was placed. We’ll be in touch by email.';
     } catch (error) {
       review.setAttribute('data-error', '');
@@ -174,7 +186,7 @@
     } finally {
       sending = false;
       for (const field of form.querySelectorAll('input,textarea,select,button')) field.disabled = false;
-      submit.textContent = 'Send inquiry';
+      submit.textContent = service.value === 'Provider comparison' ? 'Send my request' : 'Send inquiry';
       review.hidden = false;
       if (dialog.open) review.scrollIntoView({block:'nearest'});
     }
