@@ -659,89 +659,97 @@ dialog p{font-size:16px}
 }
 @media(max-width:355px){.lead-articles,.lead-next .cases summary{font-size:14px}}
 </style>
-<style>.hub .summit{grid-template-columns:49% 51%;min-height:clamp(570px,calc(85svh - var(--mast)),815px)}
-.hub .pitch{padding:clamp(40px,5vw,82px) 0}
-.hub .pitch h1{font-size:clamp(42px,4.88vw,82px);margin:0 0 clamp(31px,3vw,54px);line-height:1.04;letter-spacing:-.073em;white-space:nowrap}
-.hub .stage{margin:0 -4% 0 -2%}
-.hub .eyebrow{margin-bottom:17px}
-.ways{display:grid;max-width:96%}
-.ways>a{position:relative;display:grid;align-items:center;gap:clamp(11px,1.35vw,25px);grid-template-columns:clamp(64px,5.9vw,100px) 1fr 30px;padding:clamp(14px,1.3vw,23px) 1px;border-top:1px solid #c8cdc3;text-align:left;color:var(--ink)}
-.ways>a:last-child{border-bottom:1px solid #c8cdc3}
-.ways img{width:100%;height:auto;max-height:90px;object-fit:contain;filter:drop-shadow(0 5px 5px #1d211c12)}
-.ways strong{display:block;font:700 clamp(23px,1.92vw,34px)/1.14 var(--display);letter-spacing:-.054em}
-.ways span span{display:block;margin-top:5px;font:400 clamp(15px,1.17vw,19px)/1.38 Arial,sans-serif;color:var(--muted);letter-spacing:-.016em}
-.ways svg{display:block;width:25px;height:25px;color:#e65a18;transition:transform .16s}
-.ways a:is(:hover,:focus-visible) strong{color:var(--rust)}
-.ways a:is(:hover,:focus-visible) svg{transform:translateX(6px)}
-.hub-foot{border-top:1px solid var(--line);background:var(--paper);color:var(--muted)}
-.hub-foot .frame{min-height:104px;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap;font-size:14px;padding-block:22px}
-.hub-foot nav{display:flex;gap:10px 24px;flex-wrap:wrap}
-.hub-foot a:hover,.hub-foot button:hover{color:var(--rust)}
-.hub-foot a[href^="mailto"]{font-weight:600;color:var(--ink)}
-.home-link{display:inline-flex;gap:10px;margin-bottom:32px;align-items:center;font-size:15px;font-weight:bold}
-.home-link svg{transform:rotate(180deg);color:var(--orange)}
-.home-link:hover{color:var(--rust)}
-.seo-overview{padding-top:clamp(35px,4vw,70px)}
-.seo-overview .section-head h1{max-width:16ch;font-size:clamp(43px,4.7vw,72px);line-height:1.02}
-.buyer-copy h1{max-width:14ch;font-size:clamp(40px,4.1vw,68px);line-height:1.02}
-.mini-process{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4.4vw,76px);padding-bottom:clamp(48px,5vw,82px)}
-.mini-process>div{border-top:1px solid var(--line);padding-top:20px}
-.mini-process b{color:var(--rust);font:500 14px var(--mono)}
-.mini-process h3{margin:18px 0 10px;font:700 clamp(22px,1.97vw,35px)/1.12 var(--display);letter-spacing:-.045em}
-.mini-process p{font-size:clamp(16px,1.23vw,21px);line-height:1.54;letter-spacing:-.014em;color:var(--muted)}
-.mini-head{margin-bottom:38px;font-size:clamp(33px,3.8vw,60px)}
-.flow{padding-top:clamp(45px,5vw,80px)}
-.switchbox{display:grid;align-items:center;gap:7%;grid-template-columns:46% 47%;padding:clamp(53px,6.4vw,115px) 0}
-.switchbox h1{font-size:clamp(49px,5.4vw,86px);max-width:13ch;line-height:1.01}
-.switchbox .deck{font-size:clamp(17px,1.48vw,25px);max-width:40ch}
-.switchbox .btn{margin:27px 0 14px}
-.switch-note{font-size:14px;max-width:53ch;line-height:1.55}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-#seo-menu a{font-weight:500;justify-content:space-between}
-#seo-menu a:last-child{font-weight:600}
-#seo-menu a:first-child{font-weight:600}
-#seo-menu a:nth-child(2){font-weight:600}
-@media(min-width:761px) and (max-width:1050px){.hub .summit{grid-template-columns:53% 47%;min-height:540px}.hub .pitch h1{font-size:4.95vw}.ways>a{grid-template-columns:49px 1fr 22px}.ways strong{font-size:21px}.ways span span{font-size:15px}.switchbox{gap:4%;grid-template-columns:47% 49%}.hub .stage{margin-left:0}}
-@media(max-width:760px){
-.hub .summit{min-height:0;display:flex;flex-direction:column}
-.hub .pitch{padding:clamp(31px,7vw,51px) 0 0;text-align:left}
-.hub .pitch h1{font-size:min(10.2vw,58px);letter-spacing:-.068em;text-align:left;white-space:normal;margin-bottom:23px}
-.hub .pitch .eyebrow{justify-content:flex-start;margin-bottom:13px}
-.hub .pitch .eyebrow::after{content:none}
-.hub .stage{margin:6px auto 20px;width:100%;height:clamp(207px,62vw,324px)}
-.ways{max-width:100%}.ways>a{grid-template-columns:clamp(44px,13.3vw,74px) 1fr 22px;gap:13px;padding:15px 0}
-.ways strong{font-size:clamp(20px,5.5vw,26px)}.ways span span{font-size:clamp(14px,3.82vw,17px);margin-top:4px;line-height:1.35}
-.ways svg{width:21px;height:21px}
-.hub-foot .frame{flex-direction:column;justify-content:center;gap:12px;font-size:13px;align-items:flex-start}
-.hub-foot nav{gap:10px 17px}
-.mini-process,.switchbox{grid-template-columns:1fr;gap:27px}
-.mini-process>div{padding-top:14px}.mini-process h3{margin:7px 0 8px}
-.switchbox{padding:38px 0 42px;gap:33px}.switchbox h1{font-size:clamp(42px,10.8vw,57px)}
-.buyer-copy h1{font-size:clamp(37px,9vw,54px)}
-.switchbox .btn{width:100%}.home-link{margin-bottom:24px}
+<style>
+/* Homepage */
+#seo-menu a{font-weight:600}
+.mast .brand{letter-spacing:-.061em}
+@media screen{
+ body{display:grid;grid-template-rows:auto 1fr auto;grid-template-columns:100%;min-height:100vh;min-height:100svh}
+ #main,.hub{display:grid;grid-template-columns:100%}
 }
-@media(max-width:360px){.ways>a{gap:8px;grid-template-columns:42px 1fr 19px}.ways strong{font-size:18px}.ways span span{font-size:13px}}
+.hub .summit{grid-template-columns:49% 51%;min-height:0}
+.hub .stage{margin:0 -4% 0 -2%;align-self:center;height:100%;max-height:clamp(550px,51vw,810px)}
+.hub .stage::before{opacity:.105}
+.hub .view::before{bottom:15%;opacity:.6}
+.hub .poster{-webkit-mask-image:radial-gradient(ellipse at 50% 50%,#000 46%,transparent 73%);mask-image:radial-gradient(ellipse at 50% 50%,#000 46%,transparent 73%)}
+.hub .pitch{padding:clamp(42px,4vw,82px) 0}
+.hub .pitch h1{font-size:clamp(40px,4.84vw,82px);margin:0 0 clamp(36px,3vw,54px);line-height:1.04;letter-spacing:-.062em;white-space:nowrap}
+.ways{display:grid;max-width:96%}
+.ways>a{position:relative;display:grid;align-items:center;gap:clamp(14px,1.35vw,25px);grid-template-columns:clamp(64px,5.9vw,100px) 1fr 40px;padding:clamp(16px,1.32vw,23px) 0;border-top:1px solid var(--line);text-align:left;color:var(--ink)}
+.ways>a:last-child{border-bottom:1px solid var(--line)}
+.ways img{width:100%;height:clamp(64px,5.7vw,98px);object-fit:contain;filter:drop-shadow(0 4px 5px #1d211c10)}
+.ways .provider-route img{transform:scale(1.11)}
+.ways small{display:block;color:var(--rust);font:400 clamp(11px,.8vw,13px)/1.25 var(--mono);letter-spacing:.085em;text-transform:uppercase;margin-bottom:5px}
+.ways strong{display:block;font:700 clamp(22px,1.82vw,32px)/1.16 var(--display);letter-spacing:-.043em}
+.ways span span{display:block;margin-top:6px;font:400 clamp(15px,1.14vw,19px)/1.4 Arial,sans-serif;color:var(--muted);letter-spacing:-.01em;text-wrap:balance}
+.ways .arr{width:40px;height:40px;border-radius:50%;border:1px solid #d5d8ce;padding:9px;color:#cf4a0a;transition:background .18s,color .18s,border-color .18s}
+.ways a:focus-visible .arr{background:var(--ink);border-color:var(--ink);color:var(--white)}
+@media(hover:hover){
+ .ways a:hover .arr{background:var(--orange);border-color:var(--orange);color:var(--ink)}
+ .ways a:hover strong{color:var(--rust)}
+}
 
-.hub .ways img{height:clamp(64px,5.7vw,98px);object-fit:contain}
-.hub .ways a:nth-child(2) img{transform:scale(1.11)}
-@media(max-width:1050px){.hub .ways img{height:53px}}
-@media(max-width:760px){.hub .ways img{height:clamp(42px,12.4vw,70px)}.hub-foot nav{gap:9px 16px;justify-content:space-between;width:100%;font-size:12px}.hub-foot .frame{min-height:0}}
-@media(max-width:370px){.hub-foot nav{display:grid;grid-template-columns:1fr 1fr}}
-@media(min-width:761px){.hub-foot{min-height:calc(15svh - 1px)}.hub-foot .frame{min-height:calc(15svh - 1px)}}
+/* A direct point of contact for visitors coming from an email. */
+.hub-foot{color:#d5d9d2;background:#1b201c}
+.hub-foot .frame{min-height:124px;display:grid;grid-template-columns:auto auto;align-items:center;justify-content:space-between;gap:14px;padding:24px 0;font-size:14px}
+.hub-foot .byline{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center}
+.hub-foot .write{display:grid;place-items:center;width:47px;height:47px;border:1px solid #50574f;border-radius:50%;color:#ff874d}
+.hub-foot .person{color:var(--white);font:700 18px/1.3 var(--display);letter-spacing:-.026em}
+.hub-foot .role{font-size:14px;color:#bec4bb}
+.hub-foot .role::before{content:"";display:inline-block;width:3px;height:3px;border-radius:50%;background:#ff874d;vertical-align:middle;margin:0 10px 3px}
+.hub-foot .address{display:block;width:fit-content;margin-top:3px;font-size:15px}
+.hub-foot nav{display:grid;grid-template-columns:repeat(4,auto);align-items:center;gap:0 clamp(18px,2.1vw,36px)}
+.hub-foot nav a{padding:9px 0}
+.hub-foot a:focus-visible{outline-color:#ff965f}
+.hub-foot a:hover{color:#ff965f}
+.hub-foot .write:hover{border-color:currentColor}
+
+@media(min-width:761px) and (max-height:820px){
+ .hub .pitch{padding:clamp(31px,4.8vh,40px) 0}
+ .hub-foot .frame{min-height:108px;padding:20px 0}
+ .ways>a{padding:clamp(12px,1.85vh,16px) 0}
+ .ways img{height:min(5.7vw,10vh)}
+}
+@media(min-width:761px) and (max-width:1050px){
+ .hub .summit{grid-template-columns:53% 47%}
+ .hub .pitch h1{font-size:4.95vw}
+ .ways>a{grid-template-columns:50px 1fr 32px;gap:11px}
+ .ways img{height:53px}
+ .ways strong{font-size:21px}
+ .ways span span{font-size:15px}
+ .ways .arr{width:32px;height:32px;padding:6px}
+ .hub .stage{margin-left:0}
+ .hub-foot .frame{font-size:13px}
+ .hub-foot nav{column-gap:15px}
+ .hub-foot .byline{gap:11px}
+}
+@media(max-width:760px){
+ .hub .summit{display:flex;flex-direction:column;justify-content:center}
+ .hub .pitch{padding:clamp(42px,8vw,60px) 0 0;text-align:left}
+ .hub .pitch h1{font-size:min(10.2vw,58px);letter-spacing:-.057em;text-align:left;white-space:normal;margin-bottom:28px}
+ .hub .stage{margin:8px auto 16px;width:100%;height:clamp(207px,62vw,324px)}
+ .ways{max-width:100%}
+ .ways>a{grid-template-columns:clamp(44px,13.3vw,74px) 1fr 31px;gap:12px;padding:16px 0}
+ .ways img{height:clamp(42px,12.4vw,70px)}
+ .ways small{font-size:10px;margin-bottom:4px}
+ .ways strong{font-size:clamp(19px,5.15vw,26px)}
+ .ways span span{font-size:clamp(14px,3.8vw,17px);margin-top:4px}
+ .ways .arr{width:31px;height:31px;padding:6px}
+ .hub-foot .frame{padding:23px 0 12px;grid-template-columns:1fr;gap:16px;font-size:clamp(12px,3.3vw,14px)}
+ .hub-foot .byline{gap:13px}
+ .hub-foot .person{font-size:17px}
+ .hub-foot .address{font-size:14px}
+ .hub-foot nav{justify-content:space-between;border-top:1px solid #40473f;gap:0 8px;padding-top:5px}
+ .hub-foot nav a{display:flex;align-items:center;min-height:42px}
+}
+@media(max-width:370px){
+ .ways>a{gap:8px;grid-template-columns:42px 1fr 26px}
+ .ways .arr{width:26px;height:26px;padding:4px}
+ .ways strong{font-size:18px}
+ .ways span span{font-size:14px}
+ .hub-foot nav{grid-template-columns:1fr 1fr;font-size:14px}
+}
+@media(prefers-reduced-motion:reduce){.ways .arr{transition:none}}
 </style>
 <script>
 (function () {
@@ -760,7 +768,7 @@ dialog p{font-size:16px}
   window.addEventListener('hashchange',followOldLink);
 })();
 </script>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://rankingsherpa.com/#organization","name":"RankingSherpa","url":"https://rankingsherpa.com/","description":"RankingSherpa helps businesses improve search visibility, meet potential customers and negotiate a switch to a new provider.","logo":"https://rankingsherpa.com/rs-mark.svg","email":"tigran@rankingsherpa.com","hasOfferCatalog":{"@id":"https://rankingsherpa.com/#catalog"}},{"@type":"WebSite","@id":"https://rankingsherpa.com/#website","name":"RankingSherpa","url":"https://rankingsherpa.com/","publisher":{"@id":"https://rankingsherpa.com/#organization"},"inLanguage":"en-US"},{"@type":"WebPage","@id":"https://rankingsherpa.com/#page","url":"https://rankingsherpa.com/","name":"SEO, B2B Lead Generation & Provider Switching | RankingSherpa","description":"Get found on Google, meet new customers or join other businesses to negotiate better terms when switching providers.","isPartOf":{"@id":"https://rankingsherpa.com/#website"},"inLanguage":"en-US","about":{"@id":"https://rankingsherpa.com/#organization"},"mainEntity":{"@id":"https://rankingsherpa.com/#catalog"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://rankingsherpa.com/rs-ascent.webp","width":1150,"height":760}},{"@type":"OfferCatalog","@id":"https://rankingsherpa.com/#catalog","name":"RankingSherpa services","itemListElement":[{"@type":"Offer","url":"https://rankingsherpa.com/seo-services/","itemOffered":{"@type":"Service","@id":"https://rankingsherpa.com/seo-services/#service","name":"SEO Services","serviceType":"Search engine optimization","description":"Compare SEO packages, read sample reports and explore the PCScout case study.","url":"https://rankingsherpa.com/seo-services/","provider":{"@id":"https://rankingsherpa.com/#organization"}}},{"@type":"Offer","url":"https://rankingsherpa.com/lead-generation/","itemOffered":{"@type":"Service","@id":"https://rankingsherpa.com/lead-generation/#service","name":"B2B Lead Generation","serviceType":"B2B lead generation","description":"Meet companies comparing providers after a product shutdown or a market exit.","url":"https://rankingsherpa.com/lead-generation/","provider":{"@id":"https://rankingsherpa.com/#organization"}}},{"@type":"Offer","url":"https://rankingsherpa.com/switch-providers/","itemOffered":{"@type":"Service","@id":"https://rankingsherpa.com/switch-providers/#service","name":"Find a New Provider","serviceType":"Provider comparison and group negotiation","description":"Is your software or service shutting down? We look for businesses in the same position and ask competing providers for group pricing and migration support.","url":"https://rankingsherpa.com/switch-providers/","provider":{"@id":"https://rankingsherpa.com/#organization"}}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://rankingsherpa.com/#organization","name":"RankingSherpa","url":"https://rankingsherpa.com/","description":"RankingSherpa helps businesses improve search visibility, meet potential customers and negotiate a switch to a new provider.","logo":"https://rankingsherpa.com/rs-mark.svg","email":"tigran@rankingsherpa.com","hasOfferCatalog":{"@id":"https://rankingsherpa.com/#catalog"}},{"@type":"WebSite","@id":"https://rankingsherpa.com/#website","name":"RankingSherpa","url":"https://rankingsherpa.com/","publisher":{"@id":"https://rankingsherpa.com/#organization"},"inLanguage":"en-US"},{"@type":"WebPage","@id":"https://rankingsherpa.com/#page","url":"https://rankingsherpa.com/","name":"SEO, B2B Lead Generation & Provider Switching | RankingSherpa","description":"Get found on Google, meet new customers or join other businesses to negotiate better terms when switching providers.","isPartOf":{"@id":"https://rankingsherpa.com/#website"},"inLanguage":"en-US","about":{"@id":"https://rankingsherpa.com/#organization"},"mainEntity":{"@id":"https://rankingsherpa.com/#catalog"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://rankingsherpa.com/rs-ascent.webp","width":1150,"height":760}},{"@type":"OfferCatalog","@id":"https://rankingsherpa.com/#catalog","name":"RankingSherpa services","itemListElement":[{"@type":"Offer","url":"https://rankingsherpa.com/lead-generation/","itemOffered":{"@type":"Service","@id":"https://rankingsherpa.com/lead-generation/#service","name":"B2B Lead Generation","serviceType":"B2B lead generation","description":"Meet companies comparing providers after a product shutdown or a market exit.","url":"https://rankingsherpa.com/lead-generation/","provider":{"@id":"https://rankingsherpa.com/#organization"}}},{"@type":"Offer","url":"https://rankingsherpa.com/switch-providers/","itemOffered":{"@type":"Service","@id":"https://rankingsherpa.com/switch-providers/#service","name":"Find a New Provider","serviceType":"Provider comparison and group negotiation","description":"Is your software or service shutting down? We look for businesses in the same position and ask competing providers for group pricing and migration support.","url":"https://rankingsherpa.com/switch-providers/","provider":{"@id":"https://rankingsherpa.com/#organization"}}},{"@type":"Offer","url":"https://rankingsherpa.com/seo-services/","itemOffered":{"@type":"Service","@id":"https://rankingsherpa.com/seo-services/#service","name":"SEO Services","serviceType":"Search engine optimization","description":"Compare SEO packages, read sample reports and explore the PCScout case study.","url":"https://rankingsherpa.com/seo-services/","provider":{"@id":"https://rankingsherpa.com/#organization"}}}]}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -771,7 +779,7 @@ dialog p{font-size:16px}
     <nav id="menu" aria-label="Main navigation">
       <div class="service-nav">
         <button type="button" id="seo-trigger" aria-controls="seo-menu" aria-expanded="false">Services <svg class="arr" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 20 20" aria-hidden="true"><path d="m3.5 7 6.5 6.5L16.5 7"/></svg></button>
-        <div id="seo-menu" hidden><a class="" href="./seo-services/">SEO Services <svg class="arr" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10H17M11 4l6 6-6 6"/></svg></a><a class="" href="./lead-generation/">B2B Lead Generation <svg class="arr" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10H17M11 4l6 6-6 6"/></svg></a><a class="" href="./switch-providers/">Find a New Provider <svg class="arr" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10H17M11 4l6 6-6 6"/></svg></a></div>
+        <div id="seo-menu" hidden><a class="" href="./lead-generation/">B2B Lead Generation <svg class="arr" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10H17M11 4l6 6-6 6"/></svg></a><a class="" href="./switch-providers/">Find a New Provider <svg class="arr" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10H17M11 4l6 6-6 6"/></svg></a><a class="" href="./seo-services/">SEO Services <svg class="arr" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10H17M11 4l6 6-6 6"/></svg></a></div>
       </div>
       
       <a class="" href="./case-studies/pcscout/">Case Studies</a>
@@ -782,7 +790,7 @@ dialog p{font-size:16px}
   </div>
 </header>
 <main id="main" tabindex="-1">
-  <section class="frame intro hub" aria-labelledby="headline"><div class="summit"><div class="pitch"><p class="eyebrow">Our services</p><h1 id="headline">How can we help<em>?</em></h1><nav id="our-services" class="ways" aria-label="Choose a service"><a class="" href="./seo-services/"><img src="./rs-home-search.webp" alt=""><span><strong>SEO Services</strong><span>Help customers find you on Google.</span></span><svg class="arr" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10H17M11 4l6 6-6 6"/></svg></a><a class="" href="./lead-generation/"><img src="./rs-home-route.webp" alt=""><span><strong>B2B Lead Generation</strong><span>Meet companies looking for a new provider.</span></span><svg class="arr" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10H17M11 4l6 6-6 6"/></svg></a><a class="" href="./switch-providers/"><img src="./rs-home-city.webp" alt=""><span><strong>Find a New Provider</strong><span>We bring businesses together to negotiate better terms.</span></span><svg class="arr" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10H17M11 4l6 6-6 6"/></svg></a></nav></div><figure class="stage">
+  <section class="frame intro hub" aria-labelledby="headline"><div class="summit"><div class="pitch"><h1 id="headline">How can we help<em>?</em></h1><nav id="our-services" class="ways" aria-label="Choose a service"><a class="provider-route" href="./lead-generation/"><img src="./rs-home-route.webp" alt=""><span><small>For providers</small><strong>B2B Lead Generation</strong><span>Meet companies looking to switch providers.</span></span><svg class="arr" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10H17M11 4l6 6-6 6"/></svg></a><a class="" href="./switch-providers/"><img src="./rs-home-city.webp" alt=""><span><small>For businesses</small><strong>Find a New Provider</strong><span>Join other businesses to negotiate better terms.</span></span><svg class="arr" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10H17M11 4l6 6-6 6"/></svg></a><a class="" href="./seo-services/"><img src="./rs-home-search.webp" alt=""><span><strong>SEO Services</strong><span>Get found when customers search on Google.</span></span><svg class="arr" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10H17M11 4l6 6-6 6"/></svg></a></nav></div><figure class="stage">
   <div class="view">
     <img class="poster" fetchpriority="high" src="./rs-ascent.webp" width="1150" height="760" alt="A winding orange path leads to a flag at the mountain summit.">
     <canvas tabindex="-1" aria-label="Interactive mountain. Use the arrow keys to rotate it and Home to reset."></canvas>
@@ -795,7 +803,17 @@ dialog p{font-size:16px}
  </figure>
     </div>
   </section></main>
-<footer class="hub-foot"><div class="frame"><a href="mailto:tigran@rankingsherpa.com">tigran@rankingsherpa.com</a><nav aria-label="Footer"><a class="" href="./sample-report/">Sample reports</a><a class="" href="./case-studies/pcscout/">Case study</a><a href="#privacy" data-notice>Privacy Policy</a><a href="#impressum" data-notice>Legal Notice</a></nav></div></footer>
+<footer class="hub-foot">
+ <div class="frame">
+  <div class="byline">
+    <a class="write" href="mailto:tigran@rankingsherpa.com" aria-label="Email Tigran Weiser"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.75" width="19" height="14.5" rx="2.4"/><path d="m3.3 6 7.45 6.05a2 2 0 0 0 2.5 0L20.7 6"/></svg></a>
+    <div><a class="person" href="./about/">Tigran Weiser</a><span class="role">Founder</span>
+      <a class="address" href="mailto:tigran@rankingsherpa.com">tigran@rankingsherpa.com</a>
+    </div>
+  </div>
+  <nav aria-label="Footer"><a class="" href="./sample-report/">Sample reports</a><a class="" href="./case-studies/pcscout/">Case study</a><a href="#privacy" data-notice>Privacy Policy</a><a href="#impressum" data-notice>Legal Notice</a></nav>
+ </div>
+</footer>
 <dialog id="inquiry" aria-labelledby="dialog-title" aria-describedby="form-note">
   <div class="dialog-heading">
     <h2 id="dialog-title">Let’s talk<span>.</span></h2>

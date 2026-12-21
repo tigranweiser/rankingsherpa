@@ -3,6 +3,11 @@
   const nav = document.querySelector('.nav-trigger');
   const services = document.getElementById('seo-trigger');
   const list = document.getElementById('seo-menu');
+  // Older pages list SEO first. Move the link itself to preserve keyboard order and relative URLs.
+  const firstService = list.firstElementChild;
+  if (firstService && firstService.textContent.trim() === 'SEO Services') {
+    list.appendChild(firstService);
+  }
   const mobile = matchMedia('(max-width:1000px)');
   function seo(open) {
     services.setAttribute('aria-expanded', String(open));
