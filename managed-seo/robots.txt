@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /_pflege/
+Sitemap: https://pcscout.com/sitemap.xml

@@ -1,0 +1,298 @@
+{
+  "kingston-nv3-1tb": {
+    "name": "Kingston NV3 1 TB",
+    "kurz": "Kingston NV3 1 TB",
+    "anker": "kingston-nv3-1tb",
+    "aktiv": true,
+    "kategorie": "ssds",
+    "asin": "B0DBR3DZWG",
+    "budget_ab_euro": 160,
+    "geprueft": "2026-12-12",
+    "angebot": {
+      "shop": "Amazon",
+      "url": "https://link.amazon/B0gQlyRkY",
+      "affiliate": true
+    },
+    "quelle": {
+      "url": "https://www.amazon.de/dp/B0DBR3DZWG",
+      "titel": "Kingston NV3 1 TB – Produktdaten"
+    },
+    "bild": "/assets/img/komponenten/bauteil-0.webp",
+    "kartenbild": "/assets/img/komponenten/bauteil-0.webp",
+    "alt": "Symbolbild: Blaue M.2-SSD mit weißem NV3-Etikett",
+    "breite": 512,
+    "hoehe": 512,
+    "seo_titel": "Kingston NV3 1 TB – M.2-SSD für den Gaming-PC",
+    "seo_beschreibung": "Kingston NV3 1 TB mit der Kennung SNV3S/1000G. So prüfst du, ob die M.2-SSD zu deinem Mainboard passt und wann 2 TB sinnvoller sind.",
+    "merkmale": {
+      "Format": "M.2 2280",
+      "Anschluss": "PCIe 4.0 ×4, NVMe",
+      "Kapazität": "1 TB",
+      "Lesen": "bis 6.000 MB/s",
+      "Schreiben": "bis 4.000 MB/s",
+      "Modellnummer": "SNV3S/1000G"
+    },
+    "karte": {
+      "Lesen": "bis 6.000 MB/s",
+      "Schreiben": "bis 4.000 MB/s"
+    },
+    "stichworte": [
+      "M.2 2280",
+      "NVMe",
+      "PCIe 4.0"
+    ],
+    "details": "1 TB · NVMe · PCIe 4.0",
+    "einsatz": "Mehr Platz für Spiele",
+    "einordnung": [
+      "Wenn du vor jedem größeren Update ein anderes Spiel löschen musst, schafft die NV3 zusätzlichen Platz. Sie ist 80 mm lang und benötigt einen M.2-Steckplatz, der NVMe unterstützt. Im Handbuch des Mainboards findest du diese Kombination meist unter „M.2 2280 PCIe“.",
+      "Schau zuerst nach, ob noch ein Steckplatz frei ist. Willst du eine vorhandene 500-GB-SSD ersetzen, gewinnst du mit dieser Variante nur rund 500 GB dazu. Bei einem zweiten freien Steckplatz kannst du beide Laufwerke gleichzeitig nutzen."
+    ],
+    "alternative": "kioxia-exceria-basic-2tb"
+  },
+  "kioxia-exceria-basic-2tb": {
+    "name": "KIOXIA EXCERIA BASIC 2 TB",
+    "kurz": "KIOXIA EXCERIA BASIC 2 TB",
+    "anker": "kioxia-exceria-basic-2tb",
+    "aktiv": true,
+    "kategorie": "ssds",
+    "asin": "B0FXG7G7RH",
+    "budget_ab_euro": 270,
+    "geprueft": "2026-12-12",
+    "angebot": {
+      "shop": "Amazon",
+      "url": "https://link.amazon/B04WsJ0gq",
+      "affiliate": true
+    },
+    "quelle": {
+      "url": "https://www.amazon.de/dp/B0FXG7G7RH",
+      "titel": "KIOXIA EXCERIA BASIC 2 TB – Produktdaten"
+    },
+    "bild": "/assets/img/komponenten/bauteil-1.webp",
+    "kartenbild": "/assets/img/komponenten/bauteil-1.webp",
+    "alt": "Symbolbild: Schwarze M.2-SSD mit blauem Akzent",
+    "breite": 512,
+    "hoehe": 512,
+    "seo_titel": "KIOXIA EXCERIA BASIC 2 TB – NVMe-SSD im Überblick",
+    "seo_beschreibung": "Die KIOXIA EXCERIA BASIC mit 2 TB schafft Platz für große Spiele. Welche Anschlüsse du brauchst und wann sich der Tausch deiner bisherigen SSD lohnt.",
+    "merkmale": {
+      "Format": "M.2 2280",
+      "Anschluss": "PCIe 4.0 ×4, NVMe",
+      "Kapazität": "2 TB",
+      "Lesen": "bis 7.300 MB/s",
+      "Schreiben": "bis 6.800 MB/s",
+      "Modellnummer": "LSF10Z002TG8"
+    },
+    "karte": {
+      "Lesen": "bis 7.300 MB/s",
+      "Schreiben": "bis 6.800 MB/s"
+    },
+    "stichworte": [
+      "M.2 2280",
+      "NVMe",
+      "PCIe 4.0"
+    ],
+    "details": "2 TB · NVMe · PCIe 4.0",
+    "einsatz": "Große Spielebibliothek",
+    "einordnung": [
+      "Wenn mehrere große Spiele, Videos und Aufnahmen auf einem Laufwerk liegen sollen, sind 2 TB praktisch. Vor allem bei einem Mainboard mit nur einem M.2-Steckplatz sparst du dir mit der größeren Variante womöglich den nächsten Laufwerkstausch.",
+      "Die angegebenen Lese- und Schreibraten sind Spitzenwerte für zusammenhängende Daten. Wie schnell ein Spiel startet, hängt auch vom Prozessor und vom Spiel selbst ab. Bei einem älteren Mainboard prüfst du am besten, welche PCIe-Version und welche Länge der Steckplatz unterstützt."
+    ],
+    "alternative": "kingston-nv3-1tb"
+  },
+  "corsair-vengeance-lpx-ddr4-32gb": {
+    "name": "Corsair Vengeance LPX 32 GB DDR4-3200",
+    "kurz": "Corsair Vengeance LPX 32 GB",
+    "anker": "corsair-vengeance-lpx-ddr4-32gb",
+    "aktiv": true,
+    "kategorie": "arbeitsspeicher",
+    "asin": "B07RW6Z692",
+    "budget_ab_euro": 260,
+    "geprueft": "2026-12-12",
+    "angebot": {
+      "shop": "Amazon",
+      "url": "https://link.amazon/B0iD8qNQi",
+      "affiliate": true
+    },
+    "quelle": {
+      "url": "https://www.amazon.de/dp/B07RW6Z692",
+      "titel": "Corsair Vengeance LPX 32 GB DDR4-3200 – Produktdaten"
+    },
+    "bild": "/assets/img/komponenten/bauteil-2.webp",
+    "kartenbild": "/assets/img/komponenten/bauteil-2.webp",
+    "alt": "Symbolbild: Zwei schwarze Vengeance-LPX-Speicherriegel mit niedrigem Kühlkörper",
+    "breite": 512,
+    "hoehe": 512,
+    "seo_titel": "Corsair Vengeance LPX 32 GB DDR4-3200 CL16 – 2 × 16 GB",
+    "seo_beschreibung": "Corsair Vengeance LPX mit 2 × 16 GB DDR4-3200 CL16. Prüfe, ob das flache Desktop-Kit zu deinem Mainboard und deinem CPU-Kühler passt.",
+    "merkmale": {
+      "Bestückung": "2 × 16 GB",
+      "Speichertyp": "DDR4-3200, DIMM",
+      "Latenz": "CL16",
+      "Speicherprofil": "Intel XMP 2.0",
+      "Modellnummer": "CMK32GX4M2E3200C16"
+    },
+    "karte": {
+      "Bestückung": "2 × 16 GB",
+      "Latenz": "CL16"
+    },
+    "stichworte": [
+      "32 GB",
+      "DDR4-3200",
+      "DIMM"
+    ],
+    "details": "32 GB · DDR4-3200 · CL16",
+    "einsatz": "Für DDR4-Mainboards",
+    "einordnung": [
+      "Du möchtest deinen DDR4-Rechner von 16 auf 32 GB erweitern? Das LPX-Kit enthält zwei flache Speicherriegel. Das ist besonders hilfreich, wenn der CPU-Kühler über die Speicherplätze ragt. Miss den verfügbaren Platz trotzdem vor dem Kauf nach.",
+      "Sind beide Plätze deines Mainboards mit je 8 GB belegt, tauschst du das vorhandene Paar komplett aus. Bei vier Steckplätzen zeigt dir das Handbuch, welche zwei du zuerst bestücken solltest. Für die volle Datenrate kann es nötig sein, das passende Speicherprofil im BIOS auszuwählen."
+    ],
+    "alternative": "patriot-viper-venom-ddr5-32gb"
+  },
+  "patriot-viper-venom-ddr5-32gb": {
+    "name": "Patriot Viper Venom 32 GB DDR5-6000",
+    "kurz": "Patriot Viper Venom 32 GB",
+    "anker": "patriot-viper-venom-ddr5-32gb",
+    "aktiv": true,
+    "kategorie": "arbeitsspeicher",
+    "asin": "B0D4NLSP87",
+    "budget_ab_euro": 530,
+    "geprueft": "2026-12-12",
+    "angebot": {
+      "shop": "Amazon",
+      "url": "https://link.amazon/B0akKOcso",
+      "affiliate": true
+    },
+    "quelle": {
+      "url": "https://www.amazon.de/dp/B0D4NLSP87",
+      "titel": "Patriot Viper Venom 32 GB DDR5-6000 – Produktdaten"
+    },
+    "bild": "/assets/img/komponenten/bauteil-3.webp",
+    "kartenbild": "/assets/img/komponenten/bauteil-3.webp",
+    "alt": "Symbolbild: Zwei grauschwarze Viper-Venom-Speicherriegel mit roten Details",
+    "breite": 512,
+    "hoehe": 512,
+    "seo_titel": "Patriot Viper Venom 32 GB DDR5-6000 CL30 – 2 × 16 GB",
+    "seo_beschreibung": "Das Patriot Viper Venom Kit PVV532G600C30K bringt zweimal 16 GB DDR5-6000 mit CL30. Worauf du bei Mainboard und Speicherprofil achten solltest.",
+    "merkmale": {
+      "Bestückung": "2 × 16 GB",
+      "Speichertyp": "DDR5-6000, UDIMM",
+      "Latenz": "CL30",
+      "Modellnummer": "PVV532G600C30K"
+    },
+    "karte": {
+      "Bestückung": "2 × 16 GB",
+      "Latenz": "CL30"
+    },
+    "stichworte": [
+      "32 GB",
+      "DDR5-6000",
+      "UDIMM"
+    ],
+    "details": "32 GB · DDR5-6000 · CL30",
+    "einsatz": "Für DDR5-Mainboards",
+    "einordnung": [
+      "Wenn du ein System mit DDR5 aufbaust und neben dem Spiel noch Browser und Aufnahmeprogramm verwendest, sind zwei 16-GB-Module eine sinnvolle Ausgangsbasis. In einen DDR4-Steckplatz passen sie mechanisch und elektrisch nicht.",
+      "Suche in der Speicherliste deines Mainboards nach PVV532G600C30K. So kannst du prüfen, ob der Hersteller genau dieses Kit getestet hat. Ob 6.000 MT/s stabil laufen, hängt unter anderem von Prozessor, Mainboard, BIOS und der Anzahl der eingesetzten Module ab."
+    ],
+    "alternative": "corsair-vengeance-lpx-ddr4-32gb"
+  },
+  "msi-geforce-rtx-5060-ti-8g-ventus-2x-oc-plus": {
+    "name": "MSI GeForce RTX 5060 Ti 8G Ventus 2X OC Plus",
+    "kurz": "MSI RTX 5060 Ti Ventus 2X OC Plus",
+    "anker": "msi-geforce-rtx-5060-ti-8g-ventus-2x-oc-plus",
+    "aktiv": true,
+    "kategorie": "grafikkarten",
+    "asin": "B0F32ND24S",
+    "budget_ab_euro": 570,
+    "geprueft": "2026-12-12",
+    "angebot": {
+      "shop": "Amazon",
+      "url": "https://link.amazon/B0hL05Ra8",
+      "affiliate": true
+    },
+    "quelle": {
+      "url": "https://www.amazon.de/dp/B0F32ND24S",
+      "titel": "MSI GeForce RTX 5060 Ti 8G Ventus 2X OC Plus – Produktdaten"
+    },
+    "bild": "/assets/img/komponenten/bauteil-4.webp",
+    "kartenbild": "/assets/img/komponenten/bauteil-4.webp",
+    "alt": "Symbolbild: Silberne und schwarze GeForce-Grafikkarte mit zwei Lüftern",
+    "breite": 512,
+    "hoehe": 512,
+    "seo_titel": "MSI GeForce RTX 5060 Ti 8G Ventus 2X OC Plus",
+    "seo_beschreibung": "MSI GeForce RTX 5060 Ti 8G Ventus 2X OC Plus mit 8 GB GDDR7. Die Maße, Anschlüsse und Hinweise zur Wahl zwischen 8 und 16 GB Grafikspeicher.",
+    "merkmale": {
+      "Länge": "227 mm",
+      "Stromanschluss": "1 × 8-Pin",
+      "Grafikspeicher": "8 GB GDDR7",
+      "Abmessungen": "227 × 126 × 41 mm",
+      "Videoausgänge": "3 × DisplayPort 2.1b, 1 × HDMI 2.1b",
+      "Modellnummer": "V536-001R"
+    },
+    "karte": {
+      "Länge": "227 mm",
+      "Stromanschluss": "1 × 8-Pin"
+    },
+    "stichworte": [
+      "8 GB GDDR7",
+      "3 × DP, 1 × HDMI",
+      "2 Lüfter"
+    ],
+    "details": "8 GB GDDR7 · 227 mm · 2 Lüfter",
+    "einsatz": "Für kürzere Gehäuse",
+    "einordnung": [
+      "Mit 227 mm Länge lässt die Ventus in einem kompakten Tower etwas mehr Platz vor den Gehäuselüftern. Miss den Abstand vom hinteren Slotblech bis zum nächsten Hindernis. Lass dabei auch Platz für das Stromkabel und prüfe, ob dein Netzteil den passenden 8-Pin-Anschluss hat.",
+      "Das „8G“ im Namen steht für 8 GB Grafikspeicher. Wenn du in Full HD spielst, schau dir zunächst Tests zu dieser Variante an. Wer viele Texturmods oder sehr hohe Texturdetails nutzt, sollte die Speicherbelegung in seinen Lieblingsspielen mit einer 16-GB-Karte vergleichen."
+    ],
+    "alternative": "sapphire-pulse-rx-9060-xt-16gb"
+  },
+  "sapphire-pulse-rx-9060-xt-16gb": {
+    "name": "Sapphire Pulse Radeon RX 9060 XT Gaming OC 16 GB",
+    "kurz": "Sapphire Pulse RX 9060 XT 16 GB",
+    "anker": "sapphire-pulse-rx-9060-xt-16gb",
+    "aktiv": true,
+    "kategorie": "grafikkarten",
+    "asin": "B0F8C6MWSY",
+    "budget_ab_euro": 770,
+    "geprueft": "2026-12-12",
+    "angebot": {
+      "shop": "Amazon",
+      "url": "https://link.amazon/B06OtE977",
+      "affiliate": true
+    },
+    "quelle": {
+      "url": "https://www.amazon.de/dp/B0F8C6MWSY",
+      "titel": "Sapphire Pulse Radeon RX 9060 XT Gaming OC 16 GB – Produktdaten"
+    },
+    "bild": "/assets/img/komponenten/bauteil-5.webp",
+    "kartenbild": "/assets/img/komponenten/bauteil-5.webp",
+    "alt": "Symbolbild: Schwarz-rote Radeon-Grafikkarte mit zwei Lüftern",
+    "breite": 512,
+    "hoehe": 512,
+    "seo_titel": "Sapphire Pulse RX 9060 XT Gaming OC 16 GB",
+    "seo_beschreibung": "Sapphire Pulse Radeon RX 9060 XT Gaming OC mit 16 GB. So erkennst du die richtige Variante und prüfst, ob sie in deinen Gaming-PC passt.",
+    "merkmale": {
+      "Länge": "240 mm",
+      "Stromanschluss": "1 × 8-Pin",
+      "Grafikspeicher": "16 GB GDDR6",
+      "Videoausgänge": "2 × HDMI, 1 × DisplayPort 2.1a",
+      "Modellnummer": "11350-03-20G"
+    },
+    "karte": {
+      "Länge": "240 mm",
+      "Stromanschluss": "1 × 8-Pin"
+    },
+    "stichworte": [
+      "16 GB GDDR6",
+      "1 × DP, 2 × HDMI",
+      "2 Lüfter"
+    ],
+    "details": "16 GB GDDR6 · 240 mm · 2 Lüfter",
+    "einsatz": "Für große Texturpakete",
+    "einordnung": [
+      "Die 16-GB-Version ist vor allem dann interessant, wenn du in Spielen hochauflösende Texturen oder umfangreiche Mods nutzt. Prüfe beim Bestellen die Modellnummer 11350-03-20G. Die ähnlich benannte 8-GB-Variante bietet nur halb so viel Grafikspeicher.",
+      "Mit 240 mm Länge braucht die Pulse Platz vor den Frontlüftern. Wenn du zwei Bildschirme per HDMI anschließen willst, sind die zwei HDMI-Ausgänge praktisch. Für zwei reine DisplayPort-Monitore solltest du die Anschlussmöglichkeiten vor dem Kauf klären."
+    ],
+    "alternative": "msi-geforce-rtx-5060-ti-8g-ventus-2x-oc-plus"
+  }
+}

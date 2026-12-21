@@ -1,0 +1,120 @@
+.gear-article { padding-bottom: 5rem; }
+@media (min-width: 741px) {
+  .gear-hero { grid-template-columns: minmax(0, 1.16fr) minmax(0, .84fr); }
+}
+.gear-hero .mouse-heading p { max-width: 62ch; }
+.gear-hero .mouse-heading h1 {
+  font-size: clamp(2.1rem, 4.15vw, 3.5rem);
+  line-height: 1.02;
+  text-wrap: balance;
+}
+.gear-hero figure img {
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: #e8edf0;
+  border-radius: var(--panel-radius);
+}
+.gear-prose { width: min(100%, 970px); margin-inline: auto; }
+.gear-prose :is(h2, h3, h4) { text-wrap: balance; scroll-margin-top: 1.8rem; }
+.gear-prose h2 {
+  margin: 2.4rem 0 .7rem;
+  font-size: clamp(1.48rem, 3vw, 2.15rem);
+  line-height: 1.14;
+  letter-spacing: -.045em;
+}
+.gear-prose h3 { margin: 0 0 .4rem; line-height: 1.17; letter-spacing: -.026em; }
+.gear-prose h4 { font-size: 1rem; margin: 0 0 .35rem; }
+.gear-prose p { max-width: 78ch; margin: .3rem 0 .8rem; line-height: 1.64; }
+.gear-prose section { scroll-margin-top: 1.5rem; }
+.gear-prose a:not(.btn) { color: #395528; text-decoration: underline; text-underline-offset: .17em; }
+.gear-prose .hardware-tool a { color: #1c526d; }
+.gear-prose .hardware-tool .tool-heading h2 { margin: 0; }
+.gear-prose .hardware-tool :is(p, legend) { max-width: none; }
+
+.gear-prose .small, .gear-prose .gear-meta,
+.gear-prose .pcscout-variantenhinweis, .gear-prose .pcscout-werbehinweis { color: var(--muted); font-size: .84rem; }
+.gear-prose .fact {
+  padding: 1rem 1.15rem;
+  margin: 1.1rem 0 1.55rem;
+  border-left: 3px solid #7f9657;
+  border-radius: 0 .55rem .55rem 0;
+  background: #eef2e8;
+}
+.gear-prose .fact h2 { margin: 0 0 .4rem; font-size: 1.2rem; line-height: 1.22; letter-spacing: -.023em; }
+.gear-prose .fact p:last-child { margin-bottom: 0; }
+
+.gear-product {
+  display: grid;
+  grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr);
+  border: 1px solid var(--rule);
+  border-radius: var(--panel-radius);
+  overflow: hidden;
+  background: #fff;
+  margin: .9rem 0 1.15rem;
+  box-shadow: var(--panel-shadow);
+}
+.gear-product-image {
+  min-width: 0;
+  min-height: 190px;
+  display: grid;
+  place-items: center;
+  margin: 0;
+  background: radial-gradient(ellipse at 50% 20%, #f3f7f8, #e5edf0);
+  padding: clamp(.8rem, 2.5vw, 1.55rem);
+}
+.gear-product-image img {
+  width: 100%;
+  height: auto;
+  max-height: 255px;
+  min-width: 0;
+  display: block;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+.gear-product-image.gear-product-scene { background: #dde4e9; padding: 0; }
+.gear-product-image.gear-product-scene img {
+  width: 100%;
+  height: 100%;
+  max-height: none;
+  object-fit: cover;
+  mix-blend-mode: normal;
+}
+.gear-product-copy { padding: clamp(.85rem, 2.25vw, 1.55rem); min-width: 0; }
+.gear-product-copy .tag { color: #40592e; font-size: .82rem; margin-bottom: .3rem; font-weight: 740; }
+.gear-product-copy h3 { font-size: clamp(1.18rem, 2.4vw, 1.62rem); }
+.gear-product-copy .specs { color: var(--muted); margin: .25rem 0 .55rem; font-size: .88rem; }
+.gear-product-copy .gear-source-data {
+  border-top: 1px solid #e3e9df;
+  margin-top: .65rem;
+  padding-top: .7rem;
+  color: #394833;
+}
+.gear-source-data .price { display: inline-block; margin: 0 .4rem .2rem 0; font-weight: 720; }
+.gear-source-data .barlabel { font-size: .95rem; font-weight: 730; }
+.gear-source-data .meter { margin: .2rem 0 .35rem; height: .37rem; background: #e5ebe1; border-radius: 1rem; overflow: hidden; }
+.gear-source-data .meter > span { display: block; height: 100%; background: #557b49; border-radius: inherit; }
+.gear-product-copy .mouse-buy { margin-top: .65rem; }
+.gear-product-copy .check strong { margin-right: .25rem; }
+.gear-prose .guide h3, .gear-prose .faq h3 { margin-top: 1.35rem; }
+.gear-prose .guide h3:first-child, .gear-prose .faq h3:first-child { margin-top: 1rem; }
+.gear-prose .quick {
+  margin: 1rem 0;
+  padding: .95rem 1.1rem;
+  border-radius: .55rem;
+  background: #eef2e8;
+}
+.gear-prose .quick h2 { font-size: 1.25rem; margin: 0 0 .65rem; }
+.gear-prose .quick ul { margin: 0; padding-left: 1.2rem; }
+.gear-prose .quick li { margin-bottom: .35rem; }
+.gear-prose .quick p { display: inline; margin-left: .35rem; }
+.gear-prose :is(.sources, .references) { overflow-wrap: anywhere; }
+.gear-prose .summary { margin-bottom: 1.4rem; }
+
+@media (max-width: 740px) {
+  .gear-hero { grid-template-columns: minmax(0, 1fr); }
+  .gear-hero .mouse-heading h1 { font-size: clamp(1.95rem, 7vw, 3.05rem); }
+  .gear-product { grid-template-columns: 1fr; }
+  .gear-product-image { min-height: 135px; }
+  .gear-product-image img { max-height: 175px; }
+  .gear-product-image.gear-product-scene img { max-height: 210px; }
+}

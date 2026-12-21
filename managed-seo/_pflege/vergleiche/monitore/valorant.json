@@ -1,0 +1,43 @@
+{
+  "typ": "redaktion",
+  "titel": "Valorant-Monitore – 240, 360, 400 oder 600 Hz?",
+  "h1": "Welcher Monitor für Valorant? 240 bis 600 Hz im Vergleich",
+  "beschreibung": "240, 360, 400 oder 600 Hz für Valorant? Gib deine FPS ein und prüfe, wann sich mehr Hertz lohnen. Vier ZOWIE-Monitore und eine IPS-Alternative im Vergleich.",
+  "einleitung": "Wenn ein Gegner um die Ecke peekt, kann dir ein schneller Monitor seine Bewegung flüssiger zeigen. Beim Sprung von 240 auf 360 Hz verkürzt sich die Zeit zwischen zwei Bildern stärker als beim Wechsel von 360 auf 400 Hz. Wir ordnen die Zahlen ein und vergleichen fünf Monitore für Valorant – vom bezahlbaren IPS-Einstieg bis zum 600-Hz-Modell für einen sehr schnellen PC.",
+  "kurztitel": "Monitore für Valorant",
+  "teaser": "240, 360, 400 oder 600 Hz für Valorant? Wir vergleichen vier ZOWIE-Monitore und eine günstigere IPS-Alternative und ordnen den Aufpreis anhand deiner FPS ein.",
+  "reihenfolge": 5,
+  "bild": {
+    "src": "/assets/img/beitrag/gaming-monitore-valorant.webp",
+    "klein": "/assets/img/beitrag/gaming-monitore-valorant-karte.webp",
+    "breite": 1200,
+    "hoehe": 675,
+    "alt": "ZOWIE XL2586X+"
+  },
+  "auswahl": [
+    {
+      "produkt": "z2566k"
+    },
+    {
+      "produkt": "z2566x"
+    },
+    {
+      "produkt": "z2546k"
+    },
+    {
+      "produkt": "z2586x"
+    },
+    {
+      "produkt": "gs25"
+    }
+  ],
+  "redaktion": {
+    "fragment": "gaming-monitore-valorant.tpl",
+    "rubrik": "Gaming-Monitore",
+    "spiel": "Valorant",
+    "quellen": [
+      "https://prosettings.net/guides/valorant-monitor/"
+    ],
+    "werkzeug": true
+  }
+}

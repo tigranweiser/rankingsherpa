@@ -1,0 +1,56 @@
+{
+  "typ": "redaktion",
+  "titel": "Geschenke für Streamer – 7 Ideen für Twitch und YouTube",
+  "h1": "7 Geschenke für Streamer, die zum vorhandenen Setup passen",
+  "beschreibung": "Was fehlt im Stream? Sieben Geschenkideen für Twitch und YouTube, vom ersten Mikrofon bis zum Stream Deck. Mit Tipps zu Budget, Platz und Anschlüssen.",
+  "einleitung": "Schau dir vor dem Kauf ein paar Minuten eines früheren Streams an. Hörst du vor allem Tastaturgeklapper, lohnt sich ein Blick aufs Mikrofon. Kannst du das Gesicht kaum erkennen, ist eine Lampe oft das passende Geschenk. Falls die Person gerade erst loslegt, frag, was sie im ersten Stream zeigen möchte. Die sieben Ideen reichen vom ersten Mikro bis zur Aufnahme von Konsolenspielen.",
+  "kurztitel": "Geschenke für Streamer",
+  "teaser": "Was fehlt im Stream? Sieben Geschenkideen für Twitch und YouTube, vom ersten Mikrofon bis zum Stream Deck. Mit Tipps zu Budget, Platz und Anschlüssen.",
+  "reihenfolge": 13,
+  "bild": {
+    "src": "/assets/img/beitrag/geschenke-fuer-streamer.webp",
+    "klein": "/assets/img/beitrag/geschenke-fuer-streamer-karte.webp",
+    "breite": 1200,
+    "hoehe": 675,
+    "alt": "Elgato Stream Deck Neo"
+  },
+  "auswahl": [
+    {
+      "produkt": "am8"
+    },
+    {
+      "produkt": "keyneo"
+    },
+    {
+      "produkt": "c920"
+    },
+    {
+      "produkt": "streamneo"
+    },
+    {
+      "produkt": "facecam"
+    },
+    {
+      "produkt": "wave3mk2"
+    },
+    {
+      "produkt": "captureneo"
+    }
+  ],
+  "redaktion": {
+    "fragment": "geschenke-fuer-streamer.tpl",
+    "rubrik": "Ratgeber",
+    "spiel": null,
+    "quellen": [
+      "https://www.elgato.com/de/de/s/neo",
+      "https://www.elgato.com/de-EU/p/stream-deck-neo",
+      "https://www.elgato.com/de/de/explorer/products/neo/stream-deck-neo-and-key-light-neo-now-in-black-with-two-new-mounts/",
+      "https://fifinemicrophone.com/collections/microphones-for-gaming/products/fifine-ampligame-am8-microphone",
+      "https://help.elgato.com/hc/de/articles/25910341378445-Elgato-Key-Light-Neo-Technische-Daten",
+      "https://help.elgato.com/hc/en-us/articles/10342848394765-Elgato-Facecam-Products-Comparison-Chart",
+      "https://help.elgato.com/hc/de/articles/47845194921233-Elgato-Wave-3-MK-2-Technische-Spezifikationen",
+      "https://www.elgato.com/de/de/s/user-manual/game-capture-neo"
+    ],
+    "werkzeug": false
+  }
+}

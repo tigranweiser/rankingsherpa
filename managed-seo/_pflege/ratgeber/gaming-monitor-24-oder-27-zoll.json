@@ -1,0 +1,25 @@
+{
+  "typ": "redaktion",
+  "thema": "zubehoer",
+  "titel": "Gaming-Monitor mit 24 oder 27 Zoll? Die richtige Größe",
+  "h1": "24 oder 27 Zoll zum Spielen? So findest du die richtige Größe für deinen Schreibtisch",
+  "beschreibung": "Vergleiche 24 und 27 Zoll direkt im Größenvergleich. Prüfe Breite und Höhe in Zentimetern und finde die passende Auflösung für deinen Schreibtisch.",
+  "einleitung": "Wenn du einen Gaming-Monitor kaufen möchtest, hast du häufig die Wahl zwischen 24 und 27 Zoll. Auf Bildern wirken beide ähnlich, doch vor dir auf dem Schreibtisch kann der Unterschied größer ausfallen als erwartet.",
+  "kurztitel": "24 oder 27 Zoll",
+  "kartentitel": "24 oder 27 Zoll für den Schreibtisch?",
+  "teaser": "Vergleiche die Bildflächen und prüfe mit dem Papiertest, wie viel Platz für Standfuß und Lautsprecher bleibt.",
+  "reihenfolge": 24,
+  "bild": {
+    "src": "/assets/img/beitrag/gaming-monitore-valorant.webp",
+    "breite": 1200,
+    "hoehe": 675,
+    "alt": "Gaming-Monitor und Standfuß von vorne",
+    "klein": "/assets/img/beitrag/gaming-monitore-valorant-karte.webp"
+  },
+  "auswahl": [],
+  "redaktion": {
+    "rubrik": "Ratgeber",
+    "fragment": "gaming-monitor-24-oder-27-zoll.tpl",
+    "quellen": []
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "typ": "redaktion",
+  "thema": "zubehoer",
+  "titel": "Welche Tastaturgröße passt zu mir? 60 %, TKL oder 100 %",
+  "h1": "Welche Tastaturgröße passt zu mir? 60 %, TKL und volle Größe einfach erklärt",
+  "beschreibung": "Welche Tasten fehlen bei einer kleinen Gaming-Tastatur? Vergleiche 60 %, TKL und volle Größe und finde das richtige Format für deinen Tisch.",
+  "einleitung": "Beim Kauf einer Gaming-Tastatur stößt du schnell auf Begriffe wie 60 %, TKL oder Full Size. Gemeint ist zunächst, wie viele Tasten die Tastatur mitbringt und wie viel Platz sie dadurch auf dem Schreibtisch beansprucht.",
+  "kurztitel": "Tastaturgrößen",
+  "kartentitel": "60 %, TKL oder volle Größe – welche Tastatur passt zu dir?",
+  "teaser": "Drei kleine Aufgaben zeigen dir, welche Tasten du im Alltag brauchst und wo du Platz für die Maus gewinnen kannst.",
+  "reihenfolge": 19,
+  "bild": {
+    "src": "/assets/img/beitrag/gaming-tastaturen-valorant.webp",
+    "breite": 1200,
+    "hoehe": 675,
+    "alt": "Kompakte Gaming-Tastatur ohne separaten Ziffernblock",
+    "klein": "/assets/img/beitrag/gaming-tastaturen-valorant-karte.webp"
+  },
+  "auswahl": [],
+  "redaktion": {
+    "rubrik": "Ratgeber",
+    "fragment": "welche-tastaturgroesse-passt-zu-mir.tpl",
+    "quellen": []
+  }
+}

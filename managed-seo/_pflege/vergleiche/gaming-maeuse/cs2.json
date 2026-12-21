@@ -1,0 +1,180 @@
+{
+  "typ": "top5",
+  "titel": "Gaming-Mäuse für CS2: Die Top 5 der Profis im Vergleich",
+  "h1": "Gaming-Mäuse für CS2 im Vergleich",
+  "kurztitel": "CS2-Mäuse im Pro-Vergleich",
+  "beschreibung": "Welche Maus für Counter-Strike 2? Fünf Modelle aus 965 CS2-Setups mit Pro-Anteilen, Größenvergleich und den Mäusen von m0NESY, s1mple und device.",
+  "teaser": "Von der Superlight 2 zur DeathAdder V4 Pro. Vergleiche die Formen und entdecke die Setups der CS2-Profis.",
+  "einleitung": "In Counter-Strike 2 kommt es auf präzises Aim und gute Spray Control an. Wer mit niedriger Empfindlichkeit spielt, braucht für schnelle Drehungen entsprechend Platz auf dem Mauspad. Wie gut du die Maus dabei führst, hängt auch davon ab, wie sie in deiner Hand liegt. Wir vergleichen die fünf beliebtesten Mäuse aus den erfassten CS2-Setups und zeigen dir, welche zu dir passen könnte.",
+  "reihenfolge": 11,
+  "groessenvergleich": true,
+  "bild": {
+    "src": "/assets/img/esport/cs2-cover.webp",
+    "klein": "/assets/img/esport/cs2-cover-768.webp",
+    "alt": "Logitech G Pro X Superlight 2 im Mausvergleich für CS2",
+    "breite": 1200,
+    "hoehe": 678,
+    "karte": {
+      "src": "/assets/img/esport/cs2-karte.webp",
+      "breite": 960,
+      "hoehe": 540
+    },
+    "artikel": {
+      "src": "/assets/img/esport/cs2-titelfoto.webp",
+      "breite": 1200,
+      "hoehe": 548,
+      "produkt": "sl2",
+      "akzent": "#eec375",
+      "spiel": "Counter-Strike 2"
+    }
+  },
+  "auswahl": [
+    {
+      "produkt": "sl2",
+      "anzahl": 169,
+      "spieler": [
+        {
+          "name": "s1mple",
+          "url": "https://prosettings.net/players/s1mple/"
+        },
+        {
+          "name": "m0NESY",
+          "url": "https://prosettings.net/players/m0nesy/"
+        },
+        {
+          "name": "b1t",
+          "url": "https://prosettings.net/players/b1t/"
+        },
+        {
+          "name": "sh1ro",
+          "url": "https://prosettings.net/players/sh1ro/"
+        }
+      ],
+      "kommentar": "Die Superlight 2 ist unser Allround-Tipp für Counter-Strike. Ihre neutrale Form ist ein guter Ausgangspunkt, wenn du noch nicht weißt, wie viel Halt deine Hand am hinteren Teil der Maus braucht."
+    },
+    {
+      "produkt": "d4",
+      "anzahl": 104,
+      "spieler": [
+        {
+          "name": "frozen",
+          "url": "https://prosettings.net/players/frozen/"
+        },
+        {
+          "name": "Boombl4",
+          "url": "https://prosettings.net/players/boombl4/"
+        },
+        {
+          "name": "juanflatroo",
+          "url": "https://prosettings.net/players/juanflatroo/"
+        },
+        {
+          "name": "rigoN",
+          "url": "https://prosettings.net/players/rigon/"
+        }
+      ],
+      "kommentar": "Mit ihrem breiteren Gehäuse bietet die DeathAdder V4 Pro mehr Platz für die rechte Hand. Wenn du beim Zielen viel von der Hand auflegst, kann das gerade in längeren Sessions angenehm sein."
+    },
+    {
+      "produkt": "x2",
+      "anzahl": 84,
+      "spieler": [
+        {
+          "name": "device",
+          "url": "https://prosettings.net/players/device/"
+        },
+        {
+          "name": "Jame",
+          "url": "https://prosettings.net/players/jame/"
+        },
+        {
+          "name": "FURIOUSSS",
+          "url": "https://prosettings.net/players/furiousss/"
+        }
+      ],
+      "kommentar": "Bei der X2 stellst du ein, wie weit du die Haupttaste drücken musst, bis der Klick registriert wird. Wenn du häufig einen Winkel hältst, hilft ein etwas späterer Auslösepunkt gegen versehentliche Klicks."
+    },
+    {
+      "produkt": "v4",
+      "anzahl": 74,
+      "spieler": [
+        {
+          "name": "HooXi",
+          "url": "https://prosettings.net/players/hooxi/"
+        }
+      ],
+      "kommentar": "Wenn du mit dem ganzen Arm zielst und die Maus oft neu ansetzt, kann das niedrige Gewicht der Viper V4 Pro angenehm sein. Sie ist die leichtere, symmetrische Alternative zur ergonomischen DeathAdder."
+    },
+    {
+      "produkt": "v3",
+      "anzahl": 72,
+      "spieler": [
+        {
+          "name": "DANK1NG",
+          "url": "https://prosettings.net/players/dank1ng/"
+        },
+        {
+          "name": "yuurih",
+          "url": "https://prosettings.net/players/yuurih/"
+        },
+        {
+          "name": "adamb",
+          "url": "https://prosettings.net/players/adamb/"
+        }
+      ],
+      "kommentar": "Liegt dir die symmetrische Form der Viper V3 Pro, lohnt sie sich besonders, wenn du sie günstiger als die V4 findest. Die wenigen Gramm Unterschied sind dann oft zweitrangig."
+    }
+  ],
+  "esport": {
+    "spiel": "CS2",
+    "gesamt": 965,
+    "datenstand": "29. November 2026",
+    "quelle": "https://prosettings.net/guides/cs2-mouse/",
+    "liste": "https://prosettings.net/lists/cs2/",
+    "sondermodelle": [],
+    "zusaetzlich": [
+      "cobra",
+      "g305"
+    ],
+    "budgettext": "Wenn du für deine erste CS2-Maus weniger ausgeben möchtest, vergleichen wir hier drei",
+    "rat_verweis": {"text": "kompakte Tastatur", "pfad": "/vergleiche/tastaturen/cs2/"},
+    "rat": "Bei niedriger Empfindlichkeit brauchst du Platz für schnelle Drehungen. Ist die Tastatur im Weg, schieb sie etwas zur Seite. Auf einem schmalen Tisch kann auch eine kompakte Tastatur helfen. Gutes Crosshair Placement und Übung beim Sprayen sind wichtiger als eine besonders hohe Abfragerate. Gib dir nach einem Mauswechsel ein paar Matches Zeit, um die Form zu beurteilen.",
+    "fazit": "Die Superlight 2 ist unter den erfassten CS2-Spielern am beliebtesten und unser Allround-Tipp. Für mehr Auflage an der rechten Hand bietet sich die DeathAdder V4 Pro an. Wenn dir eine flachere Form besser liegt, lohnt sich ein Blick auf die Viper V3 Pro.",
+    "fragen": [
+      [
+        "Welche Maus benutzt m0NESY?",
+        "m0NESY spielt laut ProSettings mit der Logitech G Pro X Superlight 2."
+      ],
+      [
+        "Welche Maus benutzt device?",
+        "Bei device ist in der CS2-Auswertung von ProSettings die Logitech G Pro X2 SUPERSTRIKE eingetragen."
+      ],
+      [
+        "Ist eine ergonomische Maus besser für CS2?",
+        "Das hängt von deiner Handgröße und deinem Griff ab. Wichtig ist, dass du die Maus bei schnellen Bewegungen sicher führen kannst und deine Hand dabei entspannt bleibt."
+      ]
+    ]
+  },
+  "weiter": [
+    {
+      "pfad": "/vergleiche/gaming-maeuse/fortnite/",
+      "titel": "Gaming-Mäuse für Fortnite im Vergleich"
+    },
+    {
+      "pfad": "/vergleiche/gaming-maeuse/valorant/",
+      "titel": "Gaming-Mäuse für Valorant im Vergleich"
+    },
+    {
+      "pfad": "/vergleiche/gaming-maeuse/league-of-legends/",
+      "titel": "Gaming-Mäuse für League of Legends im Vergleich"
+    },
+    {
+      "pfad": "/vergleiche/gaming-maeuse/logitech-g305-vs-razer-basilisk-v3-x-hyperspeed/",
+      "titel": "Logitech G305 oder Razer Basilisk V3 X HyperSpeed?"
+    },
+    {
+      "pfad": "/vergleiche/gaming-maeuse/",
+      "titel": "Alle Gaming-Maus-Vergleiche"
+    }
+  ]
+}

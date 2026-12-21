@@ -1,0 +1,36 @@
+{
+  "typ": "redaktion",
+  "thema": "zubehoer",
+  "titel": "Wie viel Hz braucht dein Monitor? FPS-Rechner",
+  "h1": "Wie viel Hertz braucht mein Gaming-Monitor? So passt er zu deinem PC",
+  "beschreibung": "Gib deine FPS ein und vergleiche 60, 120, 144, 165 und 240 Hz. So siehst du, welche Bildwiederholrate zu deinem Gaming-PC passt.",
+  "einleitung": "Du hast einen Gaming-Monitor mit 240 Hz entdeckt. Das klingt nach viel Leistung, aber brauchst du überhaupt so einen schnellen Bildschirm? Bevor du dich entscheidest, schau auf deinen Rechner und die Spiele, die du tatsächlich spielst.",
+  "kurztitel": "Hertz und FPS",
+  "kartentitel": "Wie viel Hertz braucht dein Gaming-Monitor?",
+  "teaser": "Gib die FPS aus deinem Lieblingsspiel ein. Der Rechner zeigt dir, was 60, 120, 144, 165 oder 240 Hz bei deiner Bildrate bringen.",
+  "reihenfolge": 3,
+  "bild": {
+    "src": "/assets/img/beitrag/gaming-monitore-fortnite.webp",
+    "breite": 1200,
+    "hoehe": 675,
+    "alt": "Gaming-Monitor mit Spielszene und schmalem Standfuß",
+    "klein": "/assets/img/beitrag/gaming-monitore-fortnite-karte.webp"
+  },
+  "auswahl": [],
+  "redaktion": {
+    "rubrik": "Ratgeber",
+    "fragment": "wie-viel-hertz-gaming-monitor.tpl",
+    "quellen": [
+      "https://support.microsoft.com/de-de/windows/hardware/display-graphics/change-the-refresh-rate-on-your-monitor-in-windows"
+    ],
+    "werkzeug": "fps"
+  },
+  "hertz": [
+    60,
+    120,
+    144,
+    165,
+    240,
+    360
+  ]
+}

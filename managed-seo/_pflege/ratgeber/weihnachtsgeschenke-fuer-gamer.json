@@ -1,0 +1,67 @@
+{
+  "typ": "redaktion",
+  "titel": "Weihnachtsgeschenke für Gamer – 12 Ideen für PC-Spieler",
+  "h1": "12 Weihnachtsgeschenke für Gamer, die am PC spielen",
+  "beschreibung": "Mauspad, Controller oder LEGO Game Boy? Entdecke zwölf Weihnachtsgeschenke für PC-Gamer und erfahre, was zu ihrem Schreibtisch und deinem Budget passt.",
+  "einleitung": "Du suchst ein Geschenk für jemanden, der viel am PC spielt? Frag zuerst, was die Person gern spielt und was am Schreibtisch schon steht. Ein großes Mauspad passt zu einem Fortnite-Fan, dem bei schnellen Drehungen der Platz ausgeht. Für jemanden, der am PC lieber Fußball spielt, kann ein Controller das passendere Geschenk sein. Hier findest du zwölf Ideen nach Budget und jeweils einen kurzen Hinweis, worauf du beim Kauf achten solltest.",
+  "kurztitel": "12 Weihnachtsgeschenke für Gamer – vom Mauspad bis zum LEGO Game Boy",
+  "kartentitel": "12 Geschenke für Gamer zu Weihnachten",
+  "teaser": "Mauspad, Controller oder LEGO Game Boy? Finde ein Geschenk, das zu den Lieblingsspielen und zu deinem Budget passt.",
+  "reihenfolge": 12,
+  "bild": {
+    "src": "/assets/img/beitrag/weihnachten-am-gaming-schreibtisch.webp",
+    "klein": "/assets/img/beitrag/weihnachten-am-gaming-schreibtisch-768.webp",
+    "breite": 1200,
+    "hoehe": 675,
+    "alt": "Ein verpacktes Weihnachtsgeschenk neben einem Controller und einer Tastatur."
+  },
+  "auswahl": [
+    {
+      "produkt": "gigantus"
+    },
+    {
+      "produkt": "pebble"
+    },
+    {
+      "produkt": "callaz"
+    },
+    {
+      "produkt": "g305"
+    },
+    {
+      "produkt": "blackshark"
+    },
+    {
+      "produkt": "xbox"
+    },
+    {
+      "produkt": "lego72046"
+    },
+    {
+      "produkt": "alloy"
+    },
+    {
+      "produkt": "cloud3"
+    },
+    {
+      "produkt": "sl2"
+    },
+    {
+      "produkt": "aocxf"
+    }
+  ],
+  "redaktion": {
+    "fragment": "weihnachtsgeschenke-fuer-gamer.tpl",
+    "rubrik": "Ratgeber",
+    "spiel": null,
+    "quellen": [
+      "https://www.lego.com/de-de/product/game-boy-72046",
+      "https://www.logitechg.com/de-de/shop/p/g305-lightspeed-wireless-gaming-mouse",
+      "https://www.idealo.de/themen/technik/geschenke-zocker-gamer/geschenke-pc-gamer-computer-nerds",
+      "https://www.razer.com/de-de/gaming-mouse-mats/razer-gigantus-v2",
+      "https://support.creative.com/kb/ShowArticle.aspx?sid=200327",
+      "https://www.aoc.com/de/gaming/monitors/q27g4xf"
+    ],
+    "werkzeug": false
+  }
+}

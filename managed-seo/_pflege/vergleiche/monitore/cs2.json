@@ -1,0 +1,41 @@
+{
+  "typ": "redaktion",
+  "titel": "CS2-Monitore – 240, 360 und 400 Hz im Vergleich",
+  "h1": "Welcher Gaming-Monitor passt zu deinen FPS und deiner Auflösung in CS2?",
+  "beschreibung": "Welcher CS2-Monitor passt zu deinen FPS? Gib deine Bildrate ein, vergleiche vier Modelle mit 240 bis 400 Hz und erfahre, wie du 4:3 Stretched einstellst.",
+  "einleitung": "Wenn du in CS2 einen Winkel hältst, willst du einen Gegner schnell erkennen, sobald er peekt. Das gilt für 4:3 Stretched genauso wie für 16:9. Dafür zählen neben der Bildwiederholrate auch ein scharfes Bild bei schnellen Bewegungen und genügend FPS im Match. Wir vergleichen drei ZOWIE-Modelle und eine günstigere IPS-Alternative.",
+  "kurztitel": "Monitore für CS2",
+  "teaser": "Vier Monitore für Counter-Strike 2 mit 240 bis 400 Hz. Wir erklären 4:3 Stretched, Bewegungsschärfe und welche ZOWIE-Modelle die CS2-Pros nutzen.",
+  "reihenfolge": 6,
+  "bild": {
+    "src": "/assets/img/beitrag/gaming-monitore-cs2.webp",
+    "klein": "/assets/img/beitrag/gaming-monitore-cs2-karte.webp",
+    "breite": 1200,
+    "hoehe": 675,
+    "alt": "ZOWIE XL2566K"
+  },
+  "auswahl": [
+    {
+      "produkt": "z2566k"
+    },
+    {
+      "produkt": "z2546k"
+    },
+    {
+      "produkt": "z2566x"
+    },
+    {
+      "produkt": "gs25"
+    }
+  ],
+  "redaktion": {
+    "fragment": "gaming-monitore-cs2.tpl",
+    "rubrik": "Gaming-Monitore",
+    "spiel": "CS2",
+    "quellen": [
+      "https://prosettings.net/guides/cs2-monitor/",
+      "https://prosettings.net/players/donk/"
+    ],
+    "werkzeug": true
+  }
+}

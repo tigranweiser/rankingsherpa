@@ -1,0 +1,44 @@
+{
+  "typ": "redaktion",
+  "titel": "CS2-Headsets – fünf Modelle aus den Pro-Setups",
+  "h1": "Welche Headsets nutzen CS2-Pros und was lohnt sich für zu Hause?",
+  "beschreibung": "Fünf Headsets für Counter-Strike 2 mit Beispielen von NiKo und donk. Vergleiche Kabel und Funk und erfahre, warum LAN-Bilder beim Kauf täuschen können.",
+  "einleitung": "Auf der Bühne tragen CS2-Profis mitunter große Kopfhörer über In-Ears. Ein Blick auf die großen Kopfhörer allein verrät dir deshalb wenig darüber, womit die Pros wirklich spielen. Wir schauen für den Vergleich in die Spielerprofile und zeigen dir, welche Headsets für Schritte, Granaten und Team-Calls zu Hause interessant sind.",
+  "kurztitel": "Headsets für CS2",
+  "teaser": "Fünf Headsets für Counter-Strike 2 mit Beispielen von NiKo und donk. Vergleiche Kabel und Funk und erfahre, warum LAN-Bilder beim Kauf täuschen können.",
+  "reihenfolge": 9,
+  "bild": {
+    "src": "/assets/img/beitrag/gaming-headsets-cs2.webp",
+    "klein": "/assets/img/beitrag/gaming-headsets-cs2-karte.webp",
+    "breite": 1200,
+    "hoehe": 675,
+    "alt": "HyperX Cloud II"
+  },
+  "auswahl": [
+    {
+      "produkt": "bs3pro"
+    },
+    {
+      "produkt": "cloud2"
+    },
+    {
+      "produkt": "bs2pro"
+    },
+    {
+      "produkt": "gprox"
+    },
+    {
+      "produkt": "cloud3"
+    }
+  ],
+  "redaktion": {
+    "fragment": "gaming-headsets-cs2.tpl",
+    "rubrik": "Gaming-Headsets",
+    "spiel": "CS2",
+    "quellen": [
+      "https://prosettings.net/guides/cs2-headset/",
+      "https://prosettings.net/players/donk/"
+    ],
+    "werkzeug": false
+  }
+}

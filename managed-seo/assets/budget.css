@@ -1,0 +1,53 @@
+/* Vergleich und Kaufberatung der vier Budgetseiten. */
+.budget-page .page-intro {padding-block:22px 28px}
+.budget-page .page-intro h1 {text-wrap:balance;max-width:none;font-size:clamp(36px,4vw,60px)}
+.budget-page .page-intro p {max-width:90ch;font-size:16px;line-height:1.55;margin-top:10px}
+.budget-page .listing-controls {padding-bottom:4px}
+.budget-page .spec-label {min-width:3.75em}
+.budget-compare {margin-top:clamp(28px,4vw,52px);min-width:0}
+.budget-compare h2 {font-size:clamp(25px,2.4vw,34px);line-height:1.18}
+.budget-stand {color:var(--muted);font-size:14px;line-height:1.5;margin:8px 0 16px}
+.budget-swipe {display:none;color:var(--muted);font-size:12px;margin:0 0 8px}
+.budget-table-scroll {overflow-x:auto;border:1px solid var(--rule);border-radius:8px;background:#fff;max-width:100%}
+.budget-table-scroll:focus-visible {outline:2px solid #547536;outline-offset:3px}
+.budget-table {width:100%;border-collapse:collapse;min-width:900px;font-size:13px;font-variant-numeric:tabular-nums;text-align:left;line-height:1.4}
+.budget-table th,.budget-table td {padding:15px 12px;vertical-align:middle;border-bottom:1px solid var(--rule)}
+.budget-table thead th {font-size:12px;font-weight:650;background:#eff1ec;color:#414b40;white-space:nowrap}
+.budget-table tbody tr:last-child>* {border-bottom:0}
+.budget-table tbody th {font-weight:650;min-width:135px}
+.budget-table tbody th a {color:var(--ink);text-decoration:underline;text-underline-offset:3px;text-decoration-color:#bcc4b9}
+.budget-table tbody th a:hover {color:var(--green)}
+.budget-table small {display:block;font-size:11px;font-weight:400;color:var(--muted);margin:4px 0 0}
+.budget-table tbody th small {font-weight:600;color:var(--green)}
+.budget-table td:nth-last-child(2) {white-space:nowrap;font-weight:650}
+.budget-table td:last-child {width:145px}
+.budget-table .btn {padding:9px 13px;min-height:40px;white-space:nowrap;font-size:12px;border-radius:4px}
+.budget-table .affiliate {margin-top:5px}
+.budget-page .budget-advice {margin-top:clamp(30px,4vw,52px);max-width:850px;margin-inline:0 auto}
+.budget-page .budget-advice section + section {margin-top:32px}
+.budget-page .budget-advice h2 {font-size:clamp(24px,2.2vw,32px);line-height:1.22}
+.budget-question {border-bottom:1px solid var(--rule)}
+.budget-question:last-of-type {border-bottom:0}
+.budget-page .budget-faq + .comparison-method {margin-top:0}
+.budget-question:first-of-type {border-top:1px solid var(--rule);margin-top:16px}
+.budget-question summary {
+  display:flex;align-items:center;justify-content:space-between;gap:18px;
+  min-height:52px;padding:15px 3px 15px 0;cursor:pointer;list-style:none
+}
+.budget-question summary::-webkit-details-marker {display:none}
+.budget-question summary::after {
+  content:"";width:9px;height:9px;flex-shrink:0;margin:-4px 4px 0 0;
+  border:solid var(--green);border-width:0 2px 2px 0;transform:rotate(45deg)
+}
+.budget-question[open] summary::after {transform:rotate(225deg);margin-top:4px}
+.budget-question summary h3 {text-wrap:balance;font-size:clamp(16px,1.35vw,19px);font-weight:640;line-height:1.4;margin:0}
+.budget-question summary:is(:hover,:focus-visible),.budget-question[open] summary {color:var(--green)}
+.budget-page .budget-question p {margin:0;padding:0 0 18px;max-width:78ch;line-height:1.65}
+@media (max-width:1030px) {
+  .budget-swipe {display:block}
+}
+@media (max-width:860px) {
+  .budget-page .page-intro {padding:12px 0 22px}
+  .budget-page .page-intro h1 {font-size:clamp(30px,7vw,38px);line-height:1.07}
+  .budget-page .page-intro p {font-size:15px;line-height:1.45;margin-top:8px}
+}

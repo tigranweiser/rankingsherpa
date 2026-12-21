@@ -1,0 +1,43 @@
+{
+  "typ": "redaktion",
+  "titel": "Monitore für Fortnite – 240 oder 360 Hz fürs Endgame?",
+  "h1": "Reichen 240 Hz fürs Endgame? Fünf Gaming-Monitore für Fortnite",
+  "beschreibung": "240 oder 360 Hz für Fortnite? Gib deine FPS aus dem Endgame ein und prüfe, wie viele neue Bilder die fünf Monitore pro Sekunde anzeigen können.",
+  "einleitung": "In Creative schafft dein PC vielleicht mühelos 360 FPS. Wenn im Endgame viele Teams gleichzeitig in die nächste Zone rotieren, können deine FPS deutlich niedriger sein. Für die Wahl deines Monitors sind gerade solche Runden interessant. Wir vergleichen fünf Full-HD-Modelle und erklären, wann 240 Hz ausreichen und wer von 360 Hz profitieren kann.",
+  "kurztitel": "Monitore für Fortnite",
+  "teaser": "Fünf Fortnite-Monitore mit 240 oder 360 Hz im Vergleich. So findest du anhand deiner FPS im Battle Royale heraus, welcher Bildschirm zu deinem PC passt.",
+  "reihenfolge": 4,
+  "bild": {
+    "src": "/assets/img/beitrag/gaming-monitore-fortnite.webp",
+    "klein": "/assets/img/beitrag/gaming-monitore-fortnite-karte.webp",
+    "breite": 1200,
+    "hoehe": 675,
+    "alt": "Alienware AW2523HF"
+  },
+  "auswahl": [
+    {
+      "produkt": "aw2518"
+    },
+    {
+      "produkt": "z2566k"
+    },
+    {
+      "produkt": "z2546k"
+    },
+    {
+      "produkt": "aw2523"
+    },
+    {
+      "produkt": "gs25"
+    }
+  ],
+  "redaktion": {
+    "fragment": "gaming-monitore-fortnite.tpl",
+    "rubrik": "Gaming-Monitore",
+    "spiel": "Fortnite",
+    "quellen": [
+      "https://prosettings.net/guides/fortnite-monitor/"
+    ],
+    "werkzeug": true
+  }
+}

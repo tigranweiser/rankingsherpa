@@ -1,0 +1,46 @@
+{
+  "typ": "redaktion",
+  "titel": "Gaming-Mauspads – Artisan, Saturn Pro, EM-C und QcK",
+  "h1": "Welches Gaming-Mauspad passt zu deinem Aim? Fünf Stoffpads im Vergleich",
+  "beschreibung": "Artisan Zero und Hayate Otsu, Saturn Pro, EM-C und QcK Heavy im Vergleich. Finde das richtige Stoffpad für kontrollierte Stopps, Tracking und dein Mausgefühl.",
+  "einleitung": "Landest du bei Flicks in CS2 oft knapp neben dem Kopf oder fühlt sich dein Tracking in Fortnite zu langsam an? Das sind zwei unterschiedliche Gründe, über ein neues Mauspad nachzudenken. Wir vergleichen fünf Stoffpads mit unterschiedlichen Gleiteigenschaften und erklären, wie Oberfläche, Unterlage und Platz auf dem Tisch zusammenspielen.",
+  "kurztitel": "Gaming-Mauspads im Vergleich",
+  "teaser": "Artisan Zero und Hayate Otsu, Saturn Pro, EM-C und QcK Heavy im Vergleich. Finde das richtige Stoffpad für kontrollierte Stopps, Tracking und dein Mausgefühl.",
+  "reihenfolge": 11,
+  "bild": {
+    "src": "/assets/img/beitrag/gaming-mauspad-geheimtipps.webp",
+    "klein": "/assets/img/beitrag/gaming-mauspad-geheimtipps-karte.webp",
+    "breite": 1200,
+    "hoehe": 675,
+    "alt": "Artisan Ninja FX Zero Soft XL"
+  },
+  "auswahl": [
+    {
+      "produkt": "zero"
+    },
+    {
+      "produkt": "otsu"
+    },
+    {
+      "produkt": "saturn"
+    },
+    {
+      "produkt": "emc"
+    },
+    {
+      "produkt": "qck"
+    }
+  ],
+  "redaktion": {
+    "fragment": "gaming-mauspad-geheimtipps.tpl",
+    "rubrik": "Gaming-Mauspads",
+    "spiel": null,
+    "quellen": [
+      "https://artisan-jp.com/global/selection-guide",
+      "https://prosettings.net/gear/lists/mousepads/",
+      "https://prosettings.net/reviews/endgame-gear-em-c/",
+      "https://prosettings.net/reviews/lethal-gaming-gear-saturn-pro-review/"
+    ],
+    "werkzeug": false
+  }
+}

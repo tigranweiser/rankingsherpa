@@ -1,0 +1,29 @@
+{
+  "typ": "redaktion",
+  "thema": "hardware",
+  "titel": "Passt meine Grafikkarte ins Gehäuse? Mit Platzcheck",
+  "h1": "Passt die neue Grafikkarte in meinen PC? So misst du den Platz aus",
+  "beschreibung": "Prüfe mit dem Lineal und unserem Platzcheck, ob deine neue Grafikkarte ins PC-Gehäuse passt. Länge, Breite, Stromanschlüsse und Einbauspielraum erklärt.",
+  "einleitung": "Eine neue Grafikkarte soll deinen PC schneller machen. Doch was passiert, wenn du sie auspackst und sie wenige Millimeter zu lang für dein Gehäuse ist? Mit einer kurzen Prüfung vor der Bestellung kannst du dir viel Aufwand ersparen.",
+  "kurztitel": "Grafikkartenlänge",
+  "kartentitel": "Passt die Grafikkarte in dein Gehäuse?",
+  "teaser": "Miss den freien Platz und prüfe mit dem Regler, ob deine Wunschkarte zu lang ist. Denk auch an Stromstecker und Lüfter.",
+  "reihenfolge": 20,
+  "bild": {
+    "src": "/assets/img/komponenten/bauteil-4.webp",
+    "breite": 512,
+    "hoehe": 512,
+    "alt": "Grafikkarte mit zwei Lüftern und hinterem Slotblech"
+  },
+  "auswahl": [],
+  "redaktion": {
+    "rubrik": "Ratgeber",
+    "fragment": "passt-grafikkarte-ins-gehaeuse.tpl",
+    "quellen": [
+      "https://de.msi.com/Graphics-Card/GeForce-RTX-5060-Ti-8G-VENTUS-2X-OC-PLUS/Specification",
+      "https://www.sapphiretech.com/de-de/news/sapphire-rx9060-series"
+    ],
+    "platzcheck": true
+  },
+  "produktfoto": true
+}

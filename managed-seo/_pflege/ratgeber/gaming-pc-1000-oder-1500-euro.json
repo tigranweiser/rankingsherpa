@@ -1,0 +1,26 @@
+{
+  "typ": "redaktion",
+  "thema": "pcs",
+  "titel": "Gaming-PC für 1.000 oder 1.500 Euro? Der Unterschied",
+  "h1": "Gaming-PC für 1.000 oder 1.500 Euro – wann lohnt sich der Aufpreis?",
+  "beschreibung": "Was bringt ein Gaming-PC für 500 Euro mehr? Vergleiche Leistung, Ausstattung und die Gesamtkosten für PC, Monitor und Zubehör.",
+  "einleitung": "Du möchtest einen Gaming-PC kaufen und hast bis zu 1.500 Euro zur Verfügung. Doch musst du das ganze Geld wirklich ausgeben? Ein guter Rechner für rund 1.000 Euro kann für viele Spiele und einen entspannten Einstieg völlig ausreichen. Für höhere Auflösungen, aufwendige Grafikeinstellungen oder regelmäßiges Streaming kann sich der zusätzliche Spielraum lohnen.",
+  "kurztitel": "1.000 oder 1.500 Euro?",
+  "kartentitel": "Gaming-PC für 1.000 oder 1.500 Euro – wann lohnt sich der Aufpreis?",
+  "teaser": "Zwei Beispielrechnungen zeigen, wie viel vom Budget für den PC bleibt, wenn du auch Monitor, Maus und Tastatur brauchst.",
+  "reihenfolge": 1,
+  "bild": {
+    "src": "/assets/img/hero.webp",
+    "breite": 1200,
+    "hoehe": 800,
+    "alt": "Gaming-PC mit beleuchteten Lüftern und sichtbarer Grafikkarte"
+  },
+  "auswahl": [],
+  "redaktion": {
+    "rubrik": "Ratgeber",
+    "fragment": "gaming-pc-1000-oder-1500-euro.tpl",
+    "quellen": [
+      "https://www.nvidia.com/de-de/geforce/graphics-cards/50-series/rtx-5060-family/"
+    ]
+  }
+}

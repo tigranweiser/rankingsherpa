@@ -1,0 +1,28 @@
+{
+  "typ": "redaktion",
+  "thema": "hardware",
+  "titel": "Wie viel SSD-Speicher brauche ich? Rechner für Spiele",
+  "h1": "500 GB, 1 TB oder 2 TB – wie viele Spiele passen auf meine SSD?",
+  "beschreibung": "Rechne mit den Größen deiner Spiele nach, ob 500 GB, 1 TB oder 2 TB reichen. Der SSD-Rechner berücksichtigt auch Windows, Programme und freie Reserve.",
+  "einleitung": "Ein Gaming-PC mit 500 GB SSD kann für den Anfang ausreichend sein. Installierst du allerdings mehrere große Spiele gleichzeitig, ist ein Teil dieses Speicherplatzes schnell aufgebraucht. Windows, Updates und persönliche Dateien brauchen ebenfalls Platz.",
+  "kurztitel": "SSD-Speicher für Spiele",
+  "kartentitel": "Wie viele Spiele passen auf 500 GB, 1 TB oder 2 TB?",
+  "teaser": "Rechne mit deinen eigenen Spielen nach, wie viel Speicher nach Windows, Programmen und Updates noch frei bleibt.",
+  "reihenfolge": 25,
+  "bild": {
+    "src": "/assets/img/komponenten/bauteil-0.webp",
+    "breite": 512,
+    "hoehe": 512,
+    "alt": "Kompakte M.2-SSD für einen Gaming-PC"
+  },
+  "auswahl": [],
+  "redaktion": {
+    "rubrik": "Ratgeber",
+    "fragment": "wie-viel-ssd-speicher-gaming-pc.tpl",
+    "quellen": [
+      "https://support.microsoft.com/de-de/windows/experience/storage-filemanagement/storage-settings-in-windows"
+    ],
+    "speicherbedarf": true
+  },
+  "produktfoto": true
+}

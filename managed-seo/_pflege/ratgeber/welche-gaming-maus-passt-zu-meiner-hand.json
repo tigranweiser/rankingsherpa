@@ -1,0 +1,36 @@
+{
+  "typ": "redaktion",
+  "thema": "zubehoer",
+  "titel": "Welche Gaming-Maus passt zu meiner Hand? Größenvergleich",
+  "h1": "Welche Gaming-Maus passt zu meiner Hand? So misst du nach",
+  "beschreibung": "Miss deine Hand und vergleiche Gaming-Mäuse interaktiv. Lege die Logitech G305 und die Razer Basilisk übereinander und finde die passende Form für deinen Griff.",
+  "einleitung": "Eine Maus kann auf dem Foto hervorragend aussehen und sich in deiner Hand trotzdem ungewohnt anfühlen. Vielleicht erreichst du die Seitentasten nur mühsam oder dein kleiner Finger schleift bei jeder Bewegung über den Tisch. Gerade wenn du mehrere Stunden am PC verbringst, kann das störend werden.",
+  "kurztitel": "Gaming-Maus und Handgröße",
+  "kartentitel": "Welche Gaming-Maus passt zu deiner Hand?",
+  "teaser": "Miss deine Hand und lege eine kompakte und eine große Gaming-Maus direkt übereinander.",
+  "reihenfolge": 2,
+  "bild": {
+    "src": "/assets/img/g305-basilisk-direktvergleich.webp",
+    "breite": 1440,
+    "hoehe": 720,
+    "alt": "Die kompakte Logitech G305 neben der breiteren Razer Basilisk V3 X HyperSpeed",
+    "klein": "/assets/img/g305-basilisk-direktvergleich-768.webp"
+  },
+  "auswahl": [],
+  "redaktion": {
+    "rubrik": "Ratgeber",
+    "fragment": "welche-gaming-maus-passt-zu-meiner-hand.tpl",
+    "quellen": [
+      "https://www.rtings.com/mouse/tests/design/ergonomics"
+    ]
+  },
+  "groessenvergleich": true,
+  "mausmodelle": [
+    "g305",
+    "basilisk",
+    "haste",
+    "v3",
+    "sl2",
+    "d4"
+  ]
+}

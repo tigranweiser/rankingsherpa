@@ -1,0 +1,36 @@
+{
+  "datum": "2026-12-12",
+  "urls": {
+    "gaming-pcs": [
+      "systemtreff-ryzen-5-4500-rtx-3050",
+      "csl-sprint-5538-rx-9060",
+      "systemtreff-ryzen-5-5500-rtx-5060",
+      "dubaro-ryzen-5-5600-rx-7600",
+      "systemtreff-ryzen-5-8400f-rtx-5060",
+      "csl-sprint-5772-rtx-5070",
+      "csl-sprint-5546-rtx-5070",
+      "systemtreff-ryzen-7-5700x-rtx-5070",
+      "captiva-r10-3113-rtx-5060",
+      "csl-sprint-5549-rx-9060-xt",
+      "csl-speed-4521-rx-9070-xt",
+      "shinobee-8097-rtx-3050",
+      "csl-a16001-rtx-5050",
+      "csl-a16002-rtx-5060",
+      "shinobee-8690-rx-9060-xt",
+      "cyberpowerpc-wyvern-rtx-5060-ti",
+      "csl-a16004-rtx-5060-ti",
+      "memory-pc-de61238-rtx-5060-ti-16gb",
+      "megaport-falcon-408-de-rtx-5070",
+      "cyberpowerpc-ark-curve-rx-9070-xt",
+      "cyberpowerpc-ark-curve-rtx-5070-ti"
+    ],
+    "pc-teile": [
+      "kingston-nv3-1tb",
+      "kioxia-exceria-basic-2tb",
+      "corsair-vengeance-lpx-ddr4-32gb",
+      "patriot-viper-venom-ddr5-32gb",
+      "msi-geforce-rtx-5060-ti-8g-ventus-2x-oc-plus",
+      "sapphire-pulse-rx-9060-xt-16gb"
+    ]
+  }
+}

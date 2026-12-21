@@ -1,0 +1,26 @@
+{
+  "typ": "redaktion",
+  "thema": "hardware",
+  "titel": "RTX 5060 Ti 8 oder 16 GB im Gaming-PC? Einfach erklärt",
+  "h1": "RTX 5060 Ti mit 8 oder 16 GB – welche Version steckt im Fertig-PC?",
+  "beschreibung": "Verstehe den Unterschied zwischen 8 und 16 GB Grafikspeicher. Erfahre, welche RTX-5060-Ti-Version sich bei einem Fertig-PC für dich lohnt.",
+  "einleitung": "Du hast zwei Gaming-PCs mit einer RTX 5060 Ti gefunden. Auf einer Produktseite stehen 8 GB, auf der anderen 16 GB. Beide Grafikkarten tragen denselben Namen und der Rechner mit mehr Speicher ist möglicherweise teurer. Was bekommst du für diesen Aufpreis?",
+  "kurztitel": "RTX 5060 Ti mit 8 oder 16 GB",
+  "kartentitel": "RTX 5060 Ti mit 8 oder 16 GB – wann lohnt sich mehr Speicher?",
+  "teaser": "So erkennst du im Angebot, wie viel Speicher die Grafikkarte hat und welche Zahl zum Arbeitsspeicher gehört.",
+  "reihenfolge": 23,
+  "bild": {
+    "src": "/assets/img/guide-pc.webp",
+    "breite": 1150,
+    "hoehe": 255,
+    "alt": "Nahaufnahme einer eingebauten Grafikkarte"
+  },
+  "auswahl": [],
+  "redaktion": {
+    "rubrik": "Ratgeber",
+    "fragment": "rtx-5060-ti-8-oder-16-gb-fertig-pc.tpl",
+    "quellen": [
+      "https://www.nvidia.com/de-de/geforce/graphics-cards/50-series/rtx-5060-family/"
+    ]
+  }
+}

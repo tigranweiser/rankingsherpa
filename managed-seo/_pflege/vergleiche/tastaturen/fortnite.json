@@ -1,0 +1,44 @@
+{
+  "typ": "redaktion",
+  "titel": "Tastaturen für Fortnite – 60 % oder TKL für Builds?",
+  "h1": "Tastaturen für Fortnite im Vergleich – 60 % oder TKL?",
+  "beschreibung": "Wooting, Razer, SteelSeries oder HyperX für Fortnite? Fünf Tastaturen im Vergleich mit Pro-Setups und Tipps für Builds, schnelle Edits und mehr Mausplatz.",
+  "einleitung": "Überleg kurz, welche Binds du für Wall, Ramp und Edit nutzt. Liegt alles rund um WASD, kann eine kleine 60-Prozent-Tastatur Platz für weite Mausbewegungen schaffen. Nutzt du beim Bauen die F-Tasten, ist ein größeres Layout bequemer. Wir vergleichen fünf Gaming-Tastaturen für Fortnite und zeigen, was die Modelle aus den Pro-Setups für deine eigenen Binds bringen.",
+  "kurztitel": "Tastaturen für Fortnite",
+  "teaser": "Wooting, Razer, SteelSeries oder HyperX für Fortnite? Fünf Tastaturen im Vergleich mit Pro-Setups und Tipps für Builds, schnelle Edits und mehr Mausplatz.",
+  "reihenfolge": 1,
+  "bild": {
+    "src": "/assets/img/beitrag/gaming-tastaturen-fortnite.webp",
+    "klein": "/assets/img/beitrag/gaming-tastaturen-fortnite-karte.webp",
+    "breite": 1200,
+    "hoehe": 675,
+    "alt": "Wooting 80HE+"
+  },
+  "auswahl": [
+    {
+      "produkt": "w80"
+    },
+    {
+      "produkt": "w60"
+    },
+    {
+      "produkt": "hunt"
+    },
+    {
+      "produkt": "apexpro"
+    },
+    {
+      "produkt": "alloy"
+    }
+  ],
+  "redaktion": {
+    "fragment": "gaming-tastaturen-fortnite.tpl",
+    "rubrik": "Gaming-Tastaturen",
+    "spiel": "Fortnite",
+    "quellen": [
+      "https://prosettings.net/guides/fortnite-keyboard/",
+      "https://wooting.io/wooting-80he-plus"
+    ],
+    "werkzeug": false
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "typ": "budget",
+  "titel": "Kabellose Gaming-Mäuse bis 50 € – 3 Modelle im Vergleich",
+  "beschreibung": "Logitech G305, Razer Basilisk V3 X und HyperX Haste 2 Mini im Vergleich. Finde heraus, welche kabellose Gaming-Maus zu deiner Hand, deinen Spielen und deinem Budget passt.",
+  "h1": "Welche kabellose Gaming-Maus bis 50 Euro passt zu dir?",
+  "kurztitel": "Kabellose Gaming-Mäuse bis 50 Euro",
+  "aufmachertitel": "Drei kabellose Mäuse bis 50 Euro",
+  "teaser": "Logitech, Razer oder HyperX? Vergleiche Form, Gewicht und Akkulaufzeit und finde die Maus, die zu deiner Hand passt.",
+  "einleitung": "Die Logitech G305 und die HyperX Mini sind fast gleich groß, doch beim schnellen Umsetzen machen sich 40 Gramm Unterschied bemerkbar. Die Razer Basilisk ist breiter und gibt deinem Daumen eine eigene Ablage. Welche davon zu dir passt, hängt vor allem davon ab, wie du die Maus hältst und was du damit spielst.",
+  "lesezeit": 6,
+  "bild": {
+    "src": "/assets/img/gaming-maeuse-vergleich.webp",
+    "klein": "/assets/img/gaming-maeuse-vergleich-768.webp",
+    "breite": 1440,
+    "hoehe": 720,
+    "alt": "Die lilafarbene Logitech G305, die schwarze Razer Basilisk und die weiße HyperX Haste 2 Mini"
+  },
+  "finder": "mauswahl",
+  "auswahl_titel": "Die drei Mäuse im Vergleich",
+  "preishinweis": "Alle drei Mäuse haben wir für unter 50 Euro gefunden. Je nach Angebot und Farbe können sie auch mehr kosten. Den aktuellen Preis siehst du bei Amazon.",
+  "auswahl": [
+    {
+      "produkt": "g305",
+      "urteil": "Für den günstigen Einstieg",
+      "absaetze": [
+        "Wenn neben dem neuen PC noch Geld für eine Tastatur übrig bleiben soll, ist die G305 ein guter Anfang. Du steckst den kleinen Empfänger ein und kannst losspielen. Die beiden Seitentasten kannst du zum Beispiel mit Push-to-Talk oder einer Aktion im Spiel belegen. Eine AA-Batterie hält laut Logitech im Leistungsmodus bis zu 250 Stunden. Wer Ersatz in der Schublade hat, braucht beim Spielen keine Ladepause einzuplanen.",
+        "Die G305 wiegt mit Batterie rund 99 Gramm. Das ist ein spürbarer Abstand zur gleich langen HyperX. Wenn du die Maus oft anhebst oder sie ohne Empfänger mit dem Notebook koppeln möchtest, lohnt ein Blick auf die Mini. Die G305 braucht ihren USB-Empfänger."
+      ]
+    },
+    {
+      "produkt": "basilisk",
+      "urteil": "Für die rechte Hand und mehr Daumentasten",
+      "absaetze": [
+        "Bei der Basilisk bekommt der rechte Daumen eine Auflage und davor einen zusätzlichen Auslöser. Das ist praktisch, wenn du beim Laufen in einem Spiel eine Fähigkeit auslösen willst, ohne die Finger von WASD zu nehmen. Razer zählt sieben programmierbare Tasten und insgesamt neun belegbare Bedienelemente. Damit sind also keine neun separaten Tasten unter deinem Daumen gemeint.",
+        "Mit gut 13 Zentimetern Länge und rund 110 Gramm ist sie die größte und schwerste der drei. Wer gern die ganze Hand auflegt, dürfte ihre Form eher mögen als jemand, der die Maus nur mit den Fingerspitzen führt. Ein Vorteil am Schreibtisch mit zwei Rechnern ist der Wechsel zwischen USB-Funk am Gaming-PC und Bluetooth am Notebook. Für Strom sorgt eine AA-Batterie."
+      ]
+    },
+    {
+      "produkt": "haste",
+      "urteil": "Für wenig Gewicht und einen Akku zum Aufladen",
+      "absaetze": [
+        "Spielst du CS2 oder Valorant mit niedriger Empfindlichkeit, wandert deine Maus bei einer schnellen Drehung weit übers Pad. Am Rand hebst du sie kurz an und setzt neu an. Genau bei dieser Bewegung können sich die 59 Gramm der HyperX lohnen. Ihr Rücken ist etwas flacher als bei der G305, die Grundfläche der beiden Mäuse ist beinahe gleich.",
+        "Die Mini verbindet sich per USB-Empfänger oder Bluetooth. Ist der Akku leer, kannst du das mitgelieferte USB-C-Kabel einstecken und direkt weiterspielen. Wer eine breite Ablage für die rechte Hand sucht, bekommt die bei der Basilisk. Achte beim Händler auf den Zusatz <strong>Mini Wireless</strong>, denn unter dem Namen Haste 2 gibt es auch größere und kabelgebundene Varianten."
+      ]
+    }
+  ],
+  "tabellenhinweis": "Die Maße und Laufzeiten stammen von den Herstellern. Bei der Basilisk zählt die Daumenablage zur Gesamtbreite. Funkmodus, Beleuchtung und Batterie beeinflussen die tatsächliche Laufzeit.",
+  "abschnitte": [
+    {
+      "id": "griff",
+      "titel": "Welche Form passt zu deiner Hand?",
+      "inhalt": [
+        {
+          "typ": "p",
+          "text": "Die beste Vergleichsgröße liegt wahrscheinlich schon auf deinem Schreibtisch. Miss deine bisherige Maus von der Vorderkante bis zum hinteren Ende und an der breitesten Stelle. Überleg dann, was du ändern willst. Wenn dir die Länge gefällt, die Maus aber zu schwer ist, ist das ein anderes Kaufargument als ein Gehäuse, an dem dein kleiner Finger keinen Platz findet."
+        },
+        {
+          "typ": "h3",
+          "text": "Legst du die Hand auf oder führst du mit den Fingerspitzen?"
+        },
+        {
+          "typ": "p",
+          "text": "Liegt die Handfläche beim Spielen fast ganz auf der Maus, nennt man das <strong>Palm Grip</strong>. Dann ist genügend Platz auf dem Rücken angenehm. Von diesen drei bietet die Basilisk am meisten davon. Stellst du die Finger stärker auf und berührst das Gehäuse nur mit einem Teil der Handfläche, spricht man von <strong>Claw Grip</strong>. Hier ist die kurze G305 einen Blick wert. Beim <strong>Fingertip Grip</strong> berühren hauptsächlich die Fingerspitzen die Maus. Wer so spielt und häufig umsetzt, dürfte besonders vom niedrigen Gewicht der HyperX profitieren."
+        },
+        {
+          "typ": "p",
+          "text": "Wenn du eine Maus im Laden in die Hand nehmen kannst, greif sie so, wie du zu Hause spielst, und drücke die vordere Seitentaste. Musst du dafür die ganze Hand nach vorn schieben? Dann hilft dir eine zusätzliche Taste auf dem Datenblatt wenig. Dieser kleine Versuch verrät dir mehr über die passende Länge als eine pauschale Grenze für kleine oder große Hände."
+        }
+      ],
+      "kurz": "Handgröße und Griff"
+    },
+    {
+      "id": "verbindung",
+      "titel": "USB-Funk, Bluetooth oder doch ein Kabel?",
+      "inhalt": [
+        {
+          "typ": "p",
+          "text": "Fürs Spielen am PC würde ich zuerst den beiliegenden USB-Empfänger verwenden. Alle drei Mäuse können darüber funken. Bluetooth ist besonders am Notebook praktisch, weil kein Empfänger eingesteckt bleiben muss. Das können die Razer und die HyperX. Bei der G305 lohnt vor dem Kauf ein Blick auf die Anschlüsse, besonders wenn dein Notebook ausschließlich USB-C hat und du keinen Adapter verwenden möchtest."
+        },
+        {
+          "typ": "h3",
+          "text": "Wie viel DPI braucht man für Shooter?"
+        },
+        {
+          "typ": "p",
+          "text": "DPI beschreibt, wie viele Bewegungsschritte der Sensor auf einer bestimmten Strecke erfasst. Für den Einstieg lassen sich 800 oder 1.600 DPI gut ausprobieren. Stell im Trainingsmodus anschließend die Empfindlichkeit im Spiel so ein, dass du eine Drehung bequem schaffst und bei kleinen Korrekturen am Ziel bleibst. Alle drei Modelle decken diese Stufen ab."
+        },
+        {
+          "typ": "p",
+          "text": "Daneben findest du oft zwei weitere Angaben. <strong>IPS</strong> beschreibt die maximale Bewegungsgeschwindigkeit, die ein Sensor erfassen kann. Die <strong>Abfragerate</strong> sagt, wie häufig die Maus Daten an den Rechner meldet. Bei 1.000 Hz kann die Maus einmal pro Millisekunde Daten an den PC senden. Wie schnell du eine Bewegung auf dem Monitor siehst, hängt außerdem vom Spiel und vom Bildschirm ab. Für die Wahl zwischen diesen drei Mäusen würde ich deshalb zuerst auf Form, Gewicht und Anschluss schauen."
+        },
+        {
+          "typ": "h3",
+          "text": "Wann lohnt es sich, mehr als 50 Euro auszugeben?"
+        },
+        {
+          "typ": "p",
+          "text": "Ein Aufpreis kann sinnvoll sein, wenn du genau sagen kannst, was dir fehlt. Wer in einem MMO eine ganze Reihe Fähigkeiten mit dem Daumen auslösen möchte, kann gezielt nach einer Maus mit seitlichem Tastenfeld suchen. Für Linkshänder können gut erreichbare Seitentasten auf der rechten Gehäuseseite wichtiger sein. Und falls dir nur wichtig ist, dass die Maus jederzeit bereitliegt, kann schon ein günstiges kabelgebundenes Modell das Richtige sein. Es braucht weder Batterie noch Ladepause."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "frage": "Welche der drei Mäuse kann ich mit der linken Hand bedienen?",
+      "antwort": "G305 und HyperX haben annähernd symmetrische Gehäuse. Ihre beiden Seitentasten sitzen aber links und sind damit auf den rechten Daumen ausgelegt. Die Basilisk hat zusätzlich eine ausgeprägte Form für die rechte Hand. Wer links spielt und die Daumentasten regelmäßig nutzt, sollte gezielt nach Tasten rechts oder auf beiden Seiten schauen."
+    },
+    {
+      "frage": "Was passiert, wenn die Batterie mitten im Spiel leer ist?",
+      "antwort": "Bei Logitech und Razer öffnest du die Abdeckung und wechselst die AA-Batterie. Ein extern geladenes, passendes AA-Akkupaar zum Wechseln kann Einwegbatterien sparen. Die HyperX lässt sich direkt am PC aufladen und dabei als kabelgebundene Maus verwenden."
+    },
+    {
+      "frage": "Welche Maus eignet sich als Geschenk zum ersten Gaming-PC?",
+      "antwort": "Wenn du seine oder ihre Lieblingsmaus kennst, ist deren Form ein guter Ausgangspunkt. Für einen unkomplizierten Start am Desktop spricht die G305. Schwärmt die Person von einer leichten Shooter-Maus oder nutzt sie auch ein Notebook per Bluetooth, lohnt der Blick auf die HyperX. Was beim ersten PC sonst dazugehören kann, steht im <a href=\"/ratgeber/gaming-pc-weihnachten-2026/\">Ratgeber zum Gaming-PC als Geschenk</a>."
+    }
+  ],
+  "methode": "Wir vergleichen die veröffentlichten Maße, Tasten und Anschlüsse der drei Modelle. Die Laufzeiten stammen von den Herstellern. Die Draufsichten im Größenvergleich sind an deren Längen- und Breitenangaben ausgerichtet.",
+  "weiter": [
+    {
+      "titel": "G305 oder Basilisk? Die beiden Modelle direkt vergleichen",
+      "pfad": "/vergleiche/gaming-maeuse/logitech-g305-vs-razer-basilisk-v3-x-hyperspeed/"
+    },
+    {
+      "pfad": "/vergleiche/gaming-maeuse/fortnite/",
+      "titel": "Welche Mäuse spielen die Fortnite-Pros?"
+    },
+    {
+      "pfad": "/ratgeber/welche-gaming-maus-passt-zu-meiner-hand/",
+      "titel": "Welche Maus passt zu meiner Hand? Größen direkt vergleichen"
+    }
+  ],
+  "groessenvergleich": true
+}

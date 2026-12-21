@@ -1,0 +1,194 @@
+{
+  "typ": "top5",
+  "titel": "Welche Maus für Valorant? Die Top 5 der Profis",
+  "h1": "Gaming-Mäuse für Valorant im Vergleich",
+  "kurztitel": "Valorant-Mäuse im Pro-Vergleich",
+  "beschreibung": "Welche Maus passt zu deinem Spielstil in Valorant? Sieh die Top 5 aus 707 Spielerprofilen und vergleiche Größe und Form der Mäuse direkt übereinander.",
+  "teaser": "Welche Form passt zu deinem Aim? Fünf Modelle mit den Setups von aspas, Meteor und zekken.",
+  "einleitung": "In Valorant kann der erste Schuss das Duell entscheiden. Wenn dein Fadenkreuz schon auf Kopfhöhe steht, reicht oft eine kleine Korrektur. Das fällt leichter, wenn die Maus sicher in der Hand liegt und die Empfindlichkeit zu deinen Bewegungen passt. Preis und maximale DPI sind dafür zweitrangig. Wir haben die fünf beliebtesten Mäuse aus 707 Valorant-Profilen zusammengestellt. Im Größenvergleich kannst du die Modelle übereinanderlegen.",
+  "reihenfolge": 12,
+  "groessenvergleich": true,
+  "bild": {
+    "src": "/assets/img/esport/valorant-cover.webp",
+    "klein": "/assets/img/esport/valorant-cover-768.webp",
+    "alt": "Razer Viper V4 Pro im Mausvergleich für Valorant",
+    "breite": 1200,
+    "hoehe": 678,
+    "karte": {
+      "src": "/assets/img/esport/valorant-karte.webp",
+      "breite": 960,
+      "hoehe": 540
+    },
+    "artikel": {
+      "src": "/assets/img/esport/valorant-titelfoto.webp",
+      "breite": 752,
+      "hoehe": 343,
+      "produkt": "v4",
+      "akzent": "#f6a998"
+    }
+  },
+  "auswahl": [
+    {
+      "produkt": "v4",
+      "anzahl": 128,
+      "spieler": [
+        {
+          "name": "Meteor",
+          "url": "https://prosettings.net/players/meteor/"
+        },
+        {
+          "name": "Xdll",
+          "url": "https://prosettings.net/players/xdll/"
+        },
+        {
+          "name": "nzr",
+          "url": "https://prosettings.net/players/nozwerr/"
+        },
+        {
+          "name": "tuyz",
+          "url": "https://prosettings.net/players/tuyz/"
+        }
+      ],
+      "kommentar": "Wenn du zwischen Zielen wechselst und die Maus dabei oft anhebst und neu ansetzt, fällt das geringe Gewicht der Viper V4 Pro am ehesten auf."
+    },
+    {
+      "produkt": "v3",
+      "anzahl": 86,
+      "spieler": [
+        {
+          "name": "Zyppan",
+          "url": "https://prosettings.net/players/zyppan/"
+        },
+        {
+          "name": "nukkye",
+          "url": "https://prosettings.net/players/nukkye/"
+        },
+        {
+          "name": "Meddo",
+          "url": "https://prosettings.net/players/meddo/"
+        },
+        {
+          "name": "adverso",
+          "url": "https://prosettings.net/players/adverso/"
+        }
+      ],
+      "kommentar": "Wenn die Viper V3 Pro deutlich günstiger ist als die V4, ist sie unser Preis-Leistungs-Tipp unter den Premium-Modellen. Für die kleinen Korrekturen beim Zielen auf Kopfhöhe reicht die ältere Generation gut aus."
+    },
+    {
+      "produkt": "sl2",
+      "anzahl": 57,
+      "spieler": [
+        {
+          "name": "aspas",
+          "url": "https://prosettings.net/players/aspas/"
+        },
+        {
+          "name": "t3xture",
+          "url": "https://prosettings.net/players/t3xture/"
+        },
+        {
+          "name": "Haodong",
+          "url": "https://prosettings.net/players/haodong/"
+        }
+      ],
+      "kommentar": "Stützt du den Handballen beim Zielen gern leicht ab, kann der rundere Mausrücken der Superlight 2 gut zu deinem Griff passen. Gerade über mehrere Ranked-Matches hinweg macht sich eine bequeme Auflage bemerkbar."
+    },
+    {
+      "produkt": "x2",
+      "anzahl": 52,
+      "spieler": [
+        {
+          "name": "zekken",
+          "url": "https://prosettings.net/players/zekken/"
+        },
+        {
+          "name": "something",
+          "url": "https://prosettings.net/players/something/"
+        },
+        {
+          "name": "yay",
+          "url": "https://prosettings.net/players/yay/"
+        },
+        {
+          "name": "johnqt",
+          "url": "https://prosettings.net/players/johnqt/"
+        }
+      ],
+      "kommentar": "Bei der Superstrike stellst du ein, wie weit du die Taste für einen Klick herunterdrücken musst. Für Einzelschüsse hilft eine Einstellung, bei der du den Finger locker auf der Taste lassen kannst."
+    },
+    {
+      "produkt": "sl1",
+      "anzahl": 45,
+      "spieler": [
+        {
+          "name": "bang",
+          "url": "https://prosettings.net/players/bang/"
+        },
+        {
+          "name": "stellar",
+          "url": "https://prosettings.net/players/stellar/"
+        },
+        {
+          "name": "Victor",
+          "url": "https://prosettings.net/players/victor/"
+        }
+      ],
+      "kommentar": "Auch die erste Superlight eignet sich gut für taktische Shooter wie Valorant. Liegen beide Generationen preislich nah beieinander, würden wir die Superlight 2 wählen. Bei einem deutlichen Rabatt ist die erste Generation weiterhin einen Blick wert."
+    }
+  ],
+  "esport": {
+    "spiel": "Valorant",
+    "gesamt": 707,
+    "datenstand": "29. November 2026",
+    "quelle": "https://prosettings.net/guides/valorant-mouse/",
+    "liste": "https://prosettings.net/lists/valorant/",
+    "sondermodelle": [],
+    "zusaetzlich": [
+      "cobra",
+      "g305"
+    ],
+    "budgettext": "Für ein kleineres Budget vergleichen wir drei",
+    "rat": "Wenn du eine neue Maus ausprobierst, behalte DPI und Empfindlichkeit im Spiel erst einmal bei. So merkst du leichter, ob dir die Form liegt. Wie du deine Hand misst und welche Mausgröße zu deinem Griff passt, zeigen wir dir im Ratgeber. Spielst du mit niedriger Empfindlichkeit, lass auf dem Mauspad genug Platz für weite Bewegungen.",
+    "fazit": "Die Viper V4 Pro liegt in der ProSettings-Auswertung vorn. Bei einem deutlichen Preisabstand würden wir zur Viper V3 Pro greifen. Wenn du beim Zielen gern etwas mehr Auflage für den Handballen hast, passt die Superlight 2 eher zu deinem Griff.",
+    "fragen": [
+      [
+        "Welche Maus benutzt aspas?",
+        "aspas nutzt laut ProSettings die Logitech G Pro X Superlight 2."
+      ],
+      [
+        "Welche Maus benutzt zekken?",
+        "Bei zekken steht die Logitech G Pro X2 SUPERSTRIKE im ProSettings-Profil."
+      ],
+      [
+        "Sind mehr DPI besser für Valorant?",
+        "Mit höheren DPI dreht sich dein Blick im Spiel bei derselben Mausbewegung weiter, wenn die übrigen Einstellungen gleich bleiben. Für Valorant zählt vor allem, dass du mit deiner Empfindlichkeit auch kleine Korrekturen sauber hinbekommst."
+      ]
+    ],
+    "rat_verweis": {
+      "text": "welche Mausgröße zu deinem Griff passt",
+      "pfad": "/ratgeber/welche-gaming-maus-passt-zu-meiner-hand/"
+    }
+  },
+  "weiter": [
+    {
+      "pfad": "/vergleiche/gaming-maeuse/fortnite/",
+      "titel": "Gaming-Mäuse für Fortnite im Vergleich"
+    },
+    {
+      "pfad": "/vergleiche/gaming-maeuse/cs2/",
+      "titel": "Gaming-Mäuse für CS2 im Vergleich"
+    },
+    {
+      "pfad": "/vergleiche/gaming-maeuse/league-of-legends/",
+      "titel": "Gaming-Mäuse für League of Legends im Vergleich"
+    },
+    {
+      "pfad": "/vergleiche/gaming-maeuse/logitech-g305-vs-razer-basilisk-v3-x-hyperspeed/",
+      "titel": "Logitech G305 oder Razer Basilisk V3 X HyperSpeed?"
+    },
+    {
+      "pfad": "/vergleiche/gaming-maeuse/",
+      "titel": "Alle Gaming-Maus-Vergleiche"
+    }
+  ]
+}

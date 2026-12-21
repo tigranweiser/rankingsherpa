@@ -1,0 +1,95 @@
+/* Kaufhilfen – bestehende Typografie und die Bedienelemente der Vergleiche. */
+.pc-guide .gear-hero { margin-bottom: clamp(1.75rem, 3.3vw, 2.75rem); }
+.pc-guide .mouse-heading p + p { margin-top: .65em; }
+.pc-guide .gear-prose { width: min(100%, 850px); margin-inline: 0 auto; font-size: 1.04rem; }
+@media (min-width: 741px) and (max-width: 899px) {
+  .pc-guide .gear-hero { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
+  .pc-guide .mouse-heading p { max-width: 76ch; }
+  .pc-guide .gear-hero figure { max-width: 35rem; }
+}
+.pc-guide .gear-prose > p, .pc-guide .guide-steps { max-width: 76ch; margin: .85em 0; line-height: 1.7; }
+.pc-guide .gear-prose > h2 { margin-top: 1.45em; }
+.pc-guide .gear-prose > h2:first-child { margin-top: 0; }
+.pc-guide .guide-steps { padding-left: 1.4em; }
+.pc-guide .guide-steps li { padding-left: .25em; margin: .5em 0; }
+.pc-guide .guide-steps li::marker { font-weight: 720; color: var(--green); }
+.pc-guide .guide-cutout { background: #f2f4f6; border-radius: var(--panel-radius); overflow: hidden; }
+.pc-guide .guide-cutout img { object-fit: contain; mix-blend-mode: multiply; background: transparent; }
+.pc-guide .gear-prose > p a:hover, .guide-references a:hover { color: #162a0a; }
+.pc-guide .gear-prose a:focus-visible { outline: 2px solid #337152; outline-offset: 3px; }
+.pc-guide :is(.mouse-size,.hardware-tool,.guide-measure,.ssd-planner,.screen-demo) { scroll-margin-top: 90px; }
+.pc-guide .ms-legend p { margin: 0 0 .7rem; }
+.pc-guide .ms-intro { max-width: 76ch; }
+.pc-guide .mouse-size .ms-dim { line-height: 1.4; }
+.pc-guide .guide-measure { margin: 1.2rem 0; }
+.guide-duo, .guide-facts, .guide-references { margin: 1.45rem 0; }
+.guide-duo { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(18px, 4vw, 36px); }
+.guide-duo h3 { font-size: 1.12rem; }
+.guide-duo dl { margin: .75rem 0 0; }
+.guide-duo dl > div, .guide-facts > div {
+  display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.3fr);
+  border-top: 1px solid var(--rule); padding: .6rem 0; align-items: baseline;
+  font-size: .96rem; line-height: 1.5; gap: .3rem 1rem; font-variant-numeric: tabular-nums;
+}
+.guide-duo dl > div:last-child, .guide-facts > div:last-child { border-bottom: 1px solid var(--rule); }
+.guide-duo :is(dt,dd), .guide-facts :is(dt,dd) { margin: 0; min-width: 0; -webkit-hyphens:auto; hyphens:auto; }
+.guide-duo dt { color: var(--muted); }
+.guide-duo dd { text-align: right; font-weight: 630; }
+.guide-facts > div { grid-template-columns: minmax(0, 1fr) minmax(0, 2.8fr); }
+.guide-facts dt { font-weight: 660; }
+.guide-sizes > div { grid-template-columns: minmax(0,1fr) auto; }
+.guide-sizes dd { white-space: nowrap; }
+.guide-references { margin-top: 2.25rem; padding: 1rem 0; border-top: 1px solid var(--rule); font-size: .86rem; line-height: 1.8; color: var(--muted); }
+.guide-references strong { margin-right: .55rem; }
+.screen-demo, .ssd-planner {
+  margin: 1.6rem 0; padding: clamp(14px, 3.2vw, 28px); background: #f1f6fb; border: 1px solid #c9d9e8;
+  border-radius: var(--panel-radius); min-width: 0; color: #14273a;
+}
+.pc-guide .ssd-planner h3, .screen-demo legend { font-weight: 720; font-size: clamp(1.16rem,2.1vw,1.45rem); letter-spacing: -.035em; }
+.screen-demo legend { float: left; width: 100%; margin-bottom: .85em; }
+.screen-demo input { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); }
+.screen-demo label, .storage-reset { font: inherit; font-size: .91rem; font-weight: 635; cursor: pointer; }
+.screen-demo label {
+  display: inline-flex; min-height: 44px; align-items: center; padding: .55rem .9rem; margin-bottom: .25rem;
+  color: #244364; background: white; border: 1px solid #b5c8dc; border-radius: .4rem;
+}
+.screen-demo input:checked + label { background: #193550; border-color: #193550; color: #fff; }
+.screen-demo input:focus-visible + label, .ssd-planner :focus-visible { outline: 3px solid #3577ad; outline-offset: 3px; }
+.screen-stage { width: min(100%, 445px); margin: 1.3rem auto; position: relative; aspect-ratio: 16/9; }
+.screen-size {
+  position:absolute; bottom:0; left:0; box-sizing:border-box; display:flex; aspect-ratio:16/9; justify-content:flex-start;
+  align-items:flex-start; border-radius: 4px; background: #d3e2f1; box-shadow:inset 0 0 0 2px #446587;
+}
+.screen-size span { font-size: 1.05rem; font-weight: 750; padding: .4em .5em; }
+.screen-big { width:100%; justify-content:flex-end; }
+.screen-small { width:88.88889%; background:linear-gradient(125deg,#2c476a,#4776a0); color:#fff; box-shadow:inset 0 0 0 2px #263e5c; }
+#zoll-24:checked ~ .screen-stage .screen-big, #zoll-27:checked ~ .screen-stage .screen-small { display: none; }
+.screen-demo .guide-facts { margin: 0; }
+.screen-demo .guide-facts > div { border-color: #c9d9e8; grid-template-columns: auto 1fr; }
+.screen-demo dd { text-align:right; }
+.pc-guide .screen-demo p { color: #475e73; font-size: .85rem; margin: .6rem 0 0; }
+.storage-fields { display:grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1rem; margin-top: 1em; }
+.storage-fields label { display: flex; flex-direction:column; justify-content:flex-end; font-weight:650; font-size:.9rem; gap:.35rem; }
+.storage-fields input { min-width: 0; width: 100%; font: inherit; font-size:1.04rem; color:#152c40; padding:.62rem; border:1px solid #abc2d7; border-radius:.35rem; background:#fff; }
+.storage-reset { padding:.65rem 0; border:0; background: transparent; color:#244e74; text-decoration:underline; text-underline-offset: .2em; }
+.storage-results > div { display:grid; grid-template-columns: auto 1fr; gap: .2rem .65rem; margin-top: .8rem; }
+.storage-results span { text-align: right; font-variant-numeric:tabular-nums; }
+.storage-results meter { width:100%; height:1rem; grid-column:1/-1; }
+.storage-results meter::-webkit-meter-optimum-value { background: #35705b; }
+.storage-results .too-small meter::-webkit-meter-optimum-value { background: #b1553b; }
+.storage-results .too-small span { color: #963819; font-weight:680; }
+@media (max-width: 720px) {
+  .guide-duo { grid-template-columns: 1fr; gap: 1.4rem; }
+  .pc-guide .gear-prose { font-size: 1rem; }
+  .pc-guide .gear-prose > h2 { line-height:1.18; letter-spacing:-.036em; }
+  .guide-duo dl > div, .guide-facts > div { font-size:.91rem; }
+  .guide-facts:not(.guide-sizes,.screen-demo dl) > div { grid-template-columns:1fr; }
+  .storage-fields { grid-template-columns: 1fr; gap:.55rem; }
+  .storage-fields label { display:grid; align-items:center; grid-template-columns:1fr minmax(90px,34%); }
+  .screen-demo label { padding: .48rem .59rem; font-size:.83rem; }
+  .screen-size span { font-size: .9rem; padding: .22em; }
+}
+@media (max-width:380px) {
+  .screen-demo label { padding-inline: .43rem; font-size: .78rem; }
+  .screen-size span { padding:.16em; font-size: .81rem; }
+}

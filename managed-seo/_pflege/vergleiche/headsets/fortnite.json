@@ -1,0 +1,43 @@
+{
+  "typ": "redaktion",
+  "titel": "Headsets für Fortnite – Schritte und Team-Chat",
+  "h1": "Welches Gaming-Headset für Fortnite? Fünf Modelle für Schritte und Team-Calls",
+  "beschreibung": "Fünf Fortnite-Headsets von Razer, HyperX und Logitech im Vergleich. Finde das passende Modell für Schritte im Build-Fight, klare Duo-Calls und dein Budget.",
+  "einleitung": "Dein Duo gibt dir einen Call, während ein Gegner direkt neben dir die Wall zerstört. In so einem Moment hilft ein Headset, mit dem du Stimme und Spielgeräusche auseinanderhältst. Für Fortnite vergleichen wir zwei kabellose BlackShark-Modelle mit drei kabelgebundenen Alternativen und zeigen, welche davon die erfassten Fortnite-Pros nutzen.",
+  "kurztitel": "Headsets für Fortnite",
+  "teaser": "Fünf Fortnite-Headsets von Razer, HyperX und Logitech im Vergleich. Finde das passende Modell für Schritte im Build-Fight, klare Duo-Calls und dein Budget.",
+  "reihenfolge": 7,
+  "bild": {
+    "src": "/assets/img/beitrag/gaming-headsets-fortnite.webp",
+    "klein": "/assets/img/beitrag/gaming-headsets-fortnite-karte.webp",
+    "breite": 1200,
+    "hoehe": 675,
+    "alt": "Razer BlackShark V2 Pro"
+  },
+  "auswahl": [
+    {
+      "produkt": "bs2pro"
+    },
+    {
+      "produkt": "bs3pro"
+    },
+    {
+      "produkt": "cloud2"
+    },
+    {
+      "produkt": "gprox"
+    },
+    {
+      "produkt": "blackshark"
+    }
+  ],
+  "redaktion": {
+    "fragment": "gaming-headsets-fortnite.tpl",
+    "rubrik": "Gaming-Headsets",
+    "spiel": "Fortnite",
+    "quellen": [
+      "https://prosettings.net/guides/fortnite-headset/"
+    ],
+    "werkzeug": false
+  }
+}

@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="de"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$titel</title><meta name="description" content="$beschreibung">
+<meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="$canonical">
+<meta property="og:locale" content="de_DE"><meta property="og:site_name" content="PCScout"><meta property="og:type" content="$ogtyp">
+<meta property="og:title" content="$titel"><meta property="og:description" content="$beschreibung"><meta property="og:url" content="$canonical"><meta property="og:image" content="$ogbild">
+<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#101414">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg"><link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/vergleiche.css">
+<script type="application/ld+json" id="seiten-schema">$schema</script>
+$seitenstil</head><body data-route="$route"><a class="skip" href="#inhalt">Zum Inhalt</a>
+<header class="mast"><div class="wrap mast-inner"><a class="logo" href="/" aria-label="PCScout – Startseite"><svg class="mark" aria-hidden="true" viewbox="0 0 40 40" fill="none"><rect x="1" y="1" width="38" height="38" rx="9" fill="#cdff45"></rect><g stroke="#162012" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M29.7 21.3a10.6 10.6 0 1 1-11-11.8"></path><path d="M25.1 21.4a5.9 5.9 0 1 1-6-7"></path><path d="m20 20 10.6-10.6m-6 .1 5.9-.1-.1 5.9"></path></g></svg><span>PC<span class="brand-light">Scout</span></span></a><nav class="main-nav" id="main-nav" aria-label="Hauptnavigation"><a href="/" data-route="/">Übersicht</a><a href="/gaming-pcs/" data-route="/gaming-pcs/">Fertig-PCs</a><a href="/pc-teile/" data-route="/pc-teile/">PC-Teile</a><a href="/ratgeber/" data-route="/ratgeber/">Ratgeber</a><a href="/vergleiche/" data-route="/vergleiche/" aria-current="$navstate">Vergleiche</a></nav><div class="mast-actions"><button type="button" hidden class="menu-toggle" aria-label="Menü öffnen" aria-expanded="false" aria-controls="main-nav"><svg class="icon" aria-hidden="true" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"></path></svg></button></div></div></header>
+<main id="inhalt">$brot$inhalt</main>
+<footer><div class="wrap foot"><div><a class="logo" href="/" aria-label="PCScout – Startseite"><svg class="mark" aria-hidden="true" viewbox="0 0 40 40" fill="none"><rect x="1" y="1" width="38" height="38" rx="9" fill="#cdff45"></rect><g stroke="#162012" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M29.7 21.3a10.6 10.6 0 1 1-11-11.8"></path><path d="M25.1 21.4a5.9 5.9 0 1 1-6-7"></path><path d="m20 20 10.6-10.6m-6 .1 5.9-.1-.1 5.9"></path></g></svg><span>PC<span class="brand-light">Scout</span></span></a><p>Gaming-PCs, Hardware-Vergleiche und Kaufberatung.</p></div><nav aria-label="Weitere Informationen"><a href="/so-vergleichen-wir/">So vergleichen wir</a><a href="/impressum/">Impressum</a><a href="/datenschutz/">Datenschutz</a></nav></div></footer>
+<script src="/assets/site.js" defer></script>$skript</body></html>

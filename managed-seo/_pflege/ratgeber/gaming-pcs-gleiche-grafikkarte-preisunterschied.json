@@ -1,0 +1,25 @@
+{
+  "typ": "redaktion",
+  "thema": "pcs",
+  "titel": "RTX 5060 im Gaming-PC: Warum Preise unterschiedlich sind",
+  "h1": "Zwei Gaming-PCs mit RTX 5060 – warum kostet einer mehr?",
+  "beschreibung": "Zwei PCs haben dieselbe RTX 5060, aber einen anderen Preis. Erfahre, welche Unterschiede bei Prozessor, SSD und Ausstattung sich für dich lohnen.",
+  "einleitung": "Du vergleichst zwei Gaming-PCs. Auf beiden Produktseiten steht „RTX 5060“, trotzdem unterscheiden sich die Preise. Hat der teurere Rechner automatisch mehr Leistung?",
+  "kurztitel": "PCs mit RTX 5060",
+  "kartentitel": "Warum kosten zwei PCs mit RTX 5060 unterschiedlich viel?",
+  "teaser": "An zwei Konfigurationen siehst du, wie sich Prozessor, Speicher und Windows trotz gleicher Grafikkarte unterscheiden.",
+  "reihenfolge": 18,
+  "bild": {
+    "src": "/assets/img/komponenten/tower-3.webp",
+    "breite": 418,
+    "hoehe": 418,
+    "alt": "Beispiel für einen Gaming-PC mit seitlichem Glasfenster"
+  },
+  "auswahl": [],
+  "redaktion": {
+    "rubrik": "Ratgeber",
+    "fragment": "gaming-pcs-gleiche-grafikkarte-preisunterschied.tpl",
+    "quellen": []
+  },
+  "produktfoto": true
+}

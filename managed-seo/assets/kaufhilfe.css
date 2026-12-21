@@ -1,0 +1,76 @@
+/* Direkte Modellwahl zwischen Budgetfilter und Angeboten. */
+.with-picks .page-intro { padding-block: 22px 18px; }
+.with-picks .page-intro h1 { max-width: none; font-size: clamp(36px,4vw,60px); }
+.with-picks .page-intro p { max-width: 88ch; text-wrap: pretty; margin-top: 10px; font-size: 16px; }
+.with-picks .listing-controls { margin-bottom: 14px; }
+.pc-picks {
+  display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0,1fr);
+  border-block: 1px solid var(--rule); padding: 12px 0; margin-bottom: 20px;
+}
+.pc-picks a {
+  display: grid; grid-template-columns: auto minmax(0,1fr); align-items: center;
+  padding-inline: clamp(12px,1.3vw,20px); gap: 5px 8px; line-height: 1.4;
+  text-decoration: none; color: var(--ink); font-size: 14px;
+}
+.pc-picks a + a { border-left: 1px solid var(--rule); }
+.pc-picks a:first-child { padding-left: 0; }
+.pc-picks a:last-child { padding-right: 0; }
+.pc-picks span { justify-self: end; text-align: right; color: var(--green); font-size: 13px; font-weight: 650; }
+.pc-picks b { font-size: 16px; line-height: 1; margin-left: 2px; }
+.pc-picks a:is(:hover,:focus-visible) span { text-decoration: underline; text-underline-offset: 3px; }
+.pc-diff { max-width: 58ch; font-size: 16px; line-height: 1.6; margin: 14px 0; }
+.pc-diff + .method-line { margin-top: 14px; }
+/* Die Modelllinks enden an der rechten Kante der letzten Karte. */
+@media (min-width: 1000px) {
+  .pc-picks:has(> a:nth-child(2):last-child) { width: calc((200% - clamp(14px,1.55vw,25px)) / 3); }
+}
+@media (min-width: 1000px) and (max-width: 1079px) {
+  .pc-picks a { font-size: 13px; padding-inline: 8px; column-gap: 6px; }
+  .pc-picks span { font-size: 12px; }
+}
+@media (max-width: 999px) {
+  .pc-picks { display: block; padding: 0; margin-bottom: 14px; }
+  .pc-picks a { min-height: 40px; padding: 4px 0; }
+  .pc-picks a + a { border-left: 0; border-top: 1px solid #e5e7e3; }
+  .pc-picks a, .pc-picks span { font-size: clamp(12px,3.55vw,14px); }
+}
+@media (max-width: 860px) {
+  .with-picks .page-intro { padding: 12px 0 14px; }
+  .with-picks .page-intro h1 { font-size: clamp(30px,7vw,38px); line-height: 1.07; }
+  .with-picks .page-intro p { font-size: 15px; line-height: 1.45; margin-top: 8px; }
+  .with-picks .listing-controls { gap: 6px; margin-bottom: 8px; }
+}
+@media (max-width: 359px) {
+  .pc-picks a { column-gap: 5px; letter-spacing: -.015em; }
+}
+/* Nur bei aktivem Regler weicht das statische Rechenbeispiel. */
+.gpu-check:not([hidden]) + p { display: none; }
+.gpu-check {
+  margin-top: 16px; max-width: 820px; background: white; border: 1px solid var(--rule); border-radius: 12px;
+  padding: clamp(16px,2.4vw,28px); color: var(--ink); font-size: 15px; line-height: 1.5;
+}
+.gpu-check label { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; font-weight: 700; font-size: 17px; }
+.gpu-check output { font-size: 22px; white-space: nowrap; letter-spacing: -.04em; font-variant-numeric: tabular-nums; }
+.gpu-check #gpu-measure, .gpu-check small { display: block; font-size: 14px; color: var(--muted); margin-top: 5px; }
+.gpu-check input { width: 100%; margin: 5px 0; height: 40px; accent-color: #355f25; cursor: pointer; }
+.gpu-check ul { padding: 0; margin: 0 0 14px; list-style: none; border-bottom: 1px solid var(--rule); }
+.gpu-check li {
+  margin: 0; display: grid; grid-template-columns: 1fr auto 8em; align-items: baseline;
+  gap: 4px 20px; border-top: 1px solid var(--rule); padding: 13px 0;
+  font-size: 15px; font-variant-numeric: tabular-nums;
+}
+.gpu-check li a { color: var(--ink); font-weight: 600; text-decoration-color: var(--rule); }
+.gpu-check li a:hover { color: var(--green); text-decoration-color: currentColor; }
+.gpu-check li span { color: var(--muted); }
+.gpu-check li strong { text-align: right; color: #236043; }
+.gpu-check [data-fit="short"] { color: #9c3622; }
+.gpu-check [data-fit="exact"] { color: #875508; }
+@media (max-width: 640px) {
+  .gpu-check li { grid-template-columns: 1fr auto; }
+  .gpu-check li a { grid-column: 1/-1; }
+  .gpu-check label { font-size: 16px; }
+  .gpu-check output { font-size: 20px; }
+}
+
+[data-route="/gaming-pcs/1000-bis-1500-euro/"] .with-picks .listing-controls { margin-bottom: 22px; }
+[data-route="/gaming-pcs/1000-bis-1500-euro/"] .pc-picks { margin-bottom: 28px; }

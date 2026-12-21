@@ -1,0 +1,27 @@
+{
+  "typ": "redaktion",
+  "thema": "zubehoer",
+  "titel": "Welches Gaming-Headset passt an den PC? USB oder Klinke",
+  "h1": "Welches Headset passt an meinen PC? USB, ein Stecker oder zwei?",
+  "beschreibung": "Erkenne den richtigen Stecker für dein Gaming-Headset. USB, einzelne und getrennte Klinkenanschlüsse einfach erklärt, inklusive Mikrofontest.",
+  "einleitung": "Du möchtest ein Headset anschließen, um mit deinen Freunden zu spielen. Der Ton funktioniert, doch niemand hört deine Stimme. Vielleicht liegt das Problem schon am Anschluss.",
+  "kurztitel": "Headset anschließen",
+  "kartentitel": "Welches Headset passt an deinen PC?",
+  "teaser": "Du hörst das Spiel, aber niemand hört dich? So erkennst du, welche Stecker und Buchsen zusammenpassen.",
+  "reihenfolge": 26,
+  "bild": {
+    "src": "/assets/img/beitrag/gaming-headsets-cs2.webp",
+    "breite": 1200,
+    "hoehe": 675,
+    "alt": "Gaming-Headset mit Bügelmikrofon und Kabel",
+    "klein": "/assets/img/beitrag/gaming-headsets-cs2-karte.webp"
+  },
+  "auswahl": [],
+  "redaktion": {
+    "rubrik": "Ratgeber",
+    "fragment": "welches-headset-passt-an-meinen-pc.tpl",
+    "quellen": [
+      "https://support.microsoft.com/de-de/windows/hardware/drivers/how-to-set-up-and-test-microphones-in-windows"
+    ]
+  }
+}

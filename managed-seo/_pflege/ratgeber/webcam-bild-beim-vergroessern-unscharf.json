@@ -1,0 +1,30 @@
+{
+  "typ": "redaktion",
+  "thema": "zubehoer",
+  "titel": "Webcam beim Vergrößern unscharf? Ursachen und Lösungen",
+  "h1": "Warum wird mein Webcam-Bild beim Vergrößern unscharf?",
+  "beschreibung": "Deine Webcam wirkt im Vollbild unscharf? Probiere den Zoom in der Vorschau aus und sieh, wann 1080p reicht und wann 4K hilft. Mit Tipps zu OBS und Licht.",
+  "einleitung": "Beim Streamen sieht dein Gesicht in der kleinen Ecke des Bildschirms eigentlich ganz gut aus. Wechselst du aber in eine Szene, in der nur deine Kamera zu sehen ist, wird das Bild plötzlich unscharf. Liegt das an deiner Webcam oder hast du etwas falsch eingestellt?",
+  "kurztitel": "Webcam-Bild vergrößern",
+  "kartentitel": "Warum wird das Webcam-Bild beim Vergrößern unscharf?",
+  "teaser": "Verändere den Zoom in der Vorschau und schau, wann Full HD ausreicht und wann sich eine 4K-Webcam lohnt.",
+  "reihenfolge": 28,
+  "bild": {
+    "src": "/assets/img/beitrag/beste-webcams-zum-streamen.webp",
+    "breite": 1200,
+    "hoehe": 675,
+    "alt": "Webcam mit Halterung für den Monitor",
+    "klein": "/assets/img/beitrag/beste-webcams-zum-streamen-karte.webp"
+  },
+  "auswahl": [],
+  "redaktion": {
+    "rubrik": "Ratgeber",
+    "fragment": "webcam-bild-beim-vergroessern-unscharf.tpl",
+    "quellen": [
+      "https://obsproject.com/kb/video-capture-sources/",
+      "https://help.elgato.com/hc/de/articles/24162700661517-Elgato-Facecam-MK-2-Technische-Spezifikationen",
+      "https://www.logitech.com/de-de/shop/p/mx-brio-4k-webcam.960-001422"
+    ],
+    "werkzeug": "webcam"
+  }
+}

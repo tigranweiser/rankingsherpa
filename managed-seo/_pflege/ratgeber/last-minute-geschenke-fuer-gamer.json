@@ -1,0 +1,35 @@
+{
+  "typ": "redaktion",
+  "titel": "Last-Minute-Geschenke für Gamer ohne Paketversand",
+  "h1": "5 Last-Minute-Geschenke für Gamer, die ohne Paket auskommen",
+  "beschreibung": "Heute noch ein Geschenk für einen Gamer? Finde die passende Idee für Steam, PS5 und Fortnite oder verschenke einen gemeinsamen Spieleabend ohne Shopkonto.",
+  "einleitung": "Das Paket käme erst nach Weihnachten an? Wenn du weißt, wo die Person ihre Spiele kauft, kannst du dort nach einem passenden Gutschein schauen. Für Steam, PlayStation und Fortnite gelten unterschiedliche Regeln. Kennst du das Konto nicht, kannst du sofort einen gemeinsamen Gaming-Abend verschenken.",
+  "kurztitel": "Last-Minute-Geschenke für Gamer",
+  "teaser": "Heute noch ein Geschenk für einen Gamer? Finde die passende Idee für Steam, PS5 und Fortnite oder verschenke einen gemeinsamen Spieleabend ohne Shopkonto.",
+  "reihenfolge": 14,
+  "bild": {
+    "src": "/assets/img/beitrag/last-minute-geschenke.webp",
+    "klein": "/assets/img/beitrag/last-minute-geschenke-karte.webp",
+    "breite": 1200,
+    "hoehe": 675,
+    "alt": "Digitales Geschenk auf einem Smartphone neben einem Gamepad"
+  },
+  "auswahl": [],
+  "redaktion": {
+    "fragment": "last-minute-geschenke-fuer-gamer.tpl",
+    "rubrik": "Ratgeber",
+    "spiel": null,
+    "quellen": [
+      "https://store.steampowered.com/digitalgiftcards/faq?l=german",
+      "https://www.playstation.com/de-de/playstation-gift-cards/",
+      "https://www.playstation.com/de-de/support/store/ps-store-voucher-code-problems/",
+      "https://www.epicgames.com/help/c-41804731/c-32735058/a20559943?lang=de",
+      "https://www.epicgames.com/help/c-34254770/c-39884448/a19714423?lang=de",
+      "https://store.steampowered.com/digitalgiftcards/selectgiftcard?l=german",
+      "https://help.steampowered.com/de/faqs/view/2C02-3563-B72F-F117",
+      "https://www.playstation.com/de-de/support/store/redeem-ps-store-voucher-code/",
+      "https://www.playstation.com/de-de/support/store/payment-methods-accepted-on-ps-store/"
+    ],
+    "werkzeug": false
+  }
+}

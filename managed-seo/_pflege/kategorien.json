@@ -1,0 +1,153 @@
+{
+  "gaming-pcs": {
+    "name": "Gaming-PCs",
+    "titel": "Gaming-PCs im Vergleich",
+    "h1": "Gaming-PCs im Vergleich",
+    "einleitung": "Vergleiche konkrete Fertig-PCs nach Ausstattung und Einsatzgebiet.",
+    "linktext": "Alle PC-Vergleiche",
+    "katalog": "angebote/gaming-pcs.json",
+    "bestandsseite": "/gaming-pcs/",
+    "merkmale": [
+      "Grafikkarte",
+      "Prozessor",
+      "Arbeitsspeicher",
+      "SSD",
+      "Betriebssystem",
+      "Netzwerk",
+      "Netzteil"
+    ],
+    "detailbasis": "/gaming-pcs/angebote/",
+    "kurzwerte": {
+      "Grafikkarte": [
+        "karte",
+        "GPU"
+      ],
+      "Prozessor": [
+        "karte",
+        "CPU"
+      ],
+      "Arbeitsspeicher": [
+        "stichworte",
+        0
+      ],
+      "SSD": [
+        "stichworte",
+        1
+      ],
+      "Netzwerk": [
+        "merkmale",
+        "Netzwerk"
+      ],
+      "Netzteil": [
+        "merkmale",
+        "Netzteil"
+      ]
+    },
+    "vergleichsuebersicht": false
+  },
+  "gaming-maeuse": {
+    "name": "Gaming-Mäuse",
+    "titel": "Gaming-Mäuse vergleichen: Modelle, Budget und Spielweise",
+    "h1": "Gaming-Mäuse im Vergleich",
+    "einleitung": "Vergleiche Gaming-Mäuse nach Budget, Modell oder Spiel. Für Fortnite, CS2, Valorant und League of Legends zeigen wir, welche Mäuse Profis nutzen und wie sich ihre Formen unterscheiden.",
+    "merkmale": [
+      "Länge × Breite",
+      "Höhe",
+      "Gewicht, etwa",
+      "Verbindung",
+      "Strom",
+      "Laufzeit laut Hersteller",
+      "Tasten"
+    ],
+    "linktext": "Alle Mausvergleiche",
+    "filtername": "Mäuse",
+    "budgetlinks": {
+      "kabellose-gaming-maeuse-bis-50-euro": "Bis 50 €"
+    },
+    "filterbild": "/assets/img/kategorien/gaming-maeuse.webp"
+  },
+  "tastaturen": {
+    "name": "Gaming-Tastaturen",
+    "titel": "Gaming-Tastaturen im Vergleich – Layout und Rapid Trigger",
+    "h1": "Gaming-Tastaturen im Vergleich",
+    "einleitung": "Finde das passende Layout und erfahre, wie Rapid Trigger bei Fortnite, Valorant und CS2 zum Einsatz kommt.",
+    "merkmale": [
+      "Layout",
+      "Format",
+      "Schalter",
+      "Verbindung"
+    ],
+    "filtername": "Tastaturen",
+    "katalog": "produkte/zubehoer.json",
+    "filterbild": "/assets/img/kategorien/tastaturen.webp"
+  },
+  "monitore": {
+    "name": "Gaming-Monitore",
+    "titel": "Gaming-Monitore für CS2, Fortnite und Valorant",
+    "h1": "Gaming-Monitore im Vergleich",
+    "einleitung": "Vergleiche Bildwiederholraten in Fortnite, Valorant und CS2 und gleiche sie mit deinen FPS ab.",
+    "merkmale": [
+      "Bilddiagonale",
+      "Auflösung",
+      "Bildwiederholrate",
+      "Panel",
+      "Anschlüsse"
+    ],
+    "filtername": "Monitore",
+    "katalog": "produkte/zubehoer.json",
+    "filterbild": "/assets/img/kategorien/monitore.webp"
+  },
+  "smartphones": {
+    "name": "Handys",
+    "titel": "Handys im Vergleich",
+    "h1": "Handys im Vergleich",
+    "einleitung": "Vergleiche Kamera, Display und Speicher der Smartphones.",
+    "merkmale": [
+      "Display",
+      "Speicher",
+      "Kameras",
+      "Akku",
+      "Software-Support"
+    ]
+  },
+  "laptops": {
+    "name": "Laptops",
+    "titel": "Laptops im Vergleich",
+    "h1": "Laptops im Vergleich",
+    "einleitung": "Vergleiche Größe, Gewicht und Ausstattung der Laptops.",
+    "merkmale": [
+      "Display",
+      "Prozessor",
+      "Arbeitsspeicher",
+      "SSD",
+      "Gewicht"
+    ]
+  },
+  "headsets": {
+    "name": "Gaming-Headsets",
+    "filtername": "Headsets",
+    "titel": "Gaming-Headsets im Vergleich",
+    "h1": "Gaming-Headsets im Vergleich",
+    "einleitung": "Finde ein Gaming-Headset für Schritte, Sprachchat und lange Spielrunden.",
+    "katalog": "produkte/zubehoer.json",
+    "filterbild": "/assets/img/kategorien/headsets.webp"
+  },
+  "webcams": {
+    "name": "Streaming-Webcams",
+    "filtername": "Webcams",
+    "titel": "Streaming-Webcams im Vergleich",
+    "h1": "Streaming-Webcams im Vergleich",
+    "einleitung": "Vergleiche Webcams für kleine Facecams und große Kameraszenen.",
+    "katalog": "produkte/zubehoer.json",
+    "filterbild": "/assets/img/kategorien/webcams.webp"
+  },
+  "mauspads": {
+    "name": "Gaming-Mauspads",
+    "filtername": "Mauspads",
+    "titel": "Gaming-Mauspads im Vergleich",
+    "h1": "Gaming-Mauspads im Vergleich",
+    "einleitung": "Vergleiche Stoffpads nach Gleitgefühl, Größe und Unterlage.",
+    "katalog": "produkte/zubehoer.json",
+    "filterbild": "/assets/img/kategorien/mauspads.webp"
+  }
+}

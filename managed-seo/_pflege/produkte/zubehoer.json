@@ -1,0 +1,1023 @@
+{
+  "alloy": {
+    "name": "HyperX Alloy Origins Core (DE, Red)",
+    "kurz": "HyperX Alloy Origins Core (DE, Red)",
+    "anker": "p-alloy",
+    "bild": "/assets/img/hardware/alloy.webp",
+    "alt": "HyperX Alloy Origins Core (DE, Red)",
+    "breite": 700,
+    "hoehe": 359,
+    "specs": [
+      "TKL / QWERTZ",
+      "Mechanisch, linear",
+      "USB"
+    ],
+    "angebot": {
+      "url": "https://link.amazon/B0al84Wpe",
+      "shop": "Amazon",
+      "affiliate": true
+    },
+    "bildquelle": {
+      "seite": "https://geizhals.de/hp-hyperx-alloy-origins-core-hx-kb7rdx-de-a2671770.html",
+      "datei": "https://gzhls.at/pix/fb/df/fbdfaa0cdd240329-n.webp"
+    }
+  },
+  "gs25": {
+    "name": "Gigabyte GS25F2A",
+    "kurz": "Gigabyte GS25F2A",
+    "anker": "p-gs25",
+    "bild": "/assets/img/hardware/gs25.webp",
+    "alt": "Gigabyte GS25F2A",
+    "breite": 700,
+    "hoehe": 509,
+    "specs": [
+      "24,5 Zoll",
+      "Full HD, IPS",
+      "240 Hz"
+    ],
+    "angebot": {
+      "url": "https://link.amazon/B0f8KlwvJ",
+      "shop": "Amazon",
+      "affiliate": true
+    },
+    "bildquelle": {
+      "seite": "https://geizhals.de/gigabyte-gs25f2a-a3589844.html",
+      "datei": "https://gzhls.at/pix/1a/ef/1aefd955ad4ae6c3-n.webp"
+    },
+    "bildwiederholrate": 240
+  },
+  "blackshark": {
+    "name": "Razer BlackShark V2 X (3,5 mm)",
+    "kurz": "Razer BlackShark V2 X (3,5 mm)",
+    "anker": "p-blackshark",
+    "bild": "/assets/img/hardware/blackshark.webp",
+    "alt": "Razer BlackShark V2 X (3,5 mm)",
+    "breite": 544,
+    "hoehe": 700,
+    "specs": [
+      "Kabel / 3,5 mm",
+      "Geschlossen",
+      "Festes Bügelmikrofon"
+    ],
+    "angebot": {
+      "url": "https://link.amazon/B0bKN0zPb",
+      "shop": "Amazon",
+      "affiliate": true
+    },
+    "bildquelle": {
+      "seite": "https://geizhals.de/razer-blackshark-v2-x-a2343073.html",
+      "datei": "https://gzhls.at/pix/af/23/af23137460839159-n.webp"
+    }
+  },
+  "cloud3": {
+    "name": "HyperX Cloud III (kabelgebunden)",
+    "kurz": "HyperX Cloud III (kabelgebunden)",
+    "anker": "p-cloud3",
+    "bild": "/assets/img/hardware/cloud3.webp",
+    "alt": "HyperX Cloud III (kabelgebunden)",
+    "breite": 720,
+    "hoehe": 720,
+    "specs": [
+      "Kabel",
+      "3,5 mm / USB über Adapter",
+      "Abnehmbares Mikrofon"
+    ],
+    "angebot": {
+      "url": "https://link.amazon/B0iN7EZ0v",
+      "shop": "Amazon",
+      "affiliate": true
+    },
+    "bildquelle": {
+      "seite": "https://de.hyperx.com/products/hyperx-cloud-iii-wired-gaming-headset",
+      "datei": "http://de.hyperx.com/cdn/shop/files/hyperx_cloud_iii_black_66x0048_main_1.jpg?v=1794361052"
+    }
+  },
+  "c920": {
+    "name": "Logitech HD Pro C920",
+    "kurz": "Logitech HD Pro C920",
+    "anker": "p-c920",
+    "bild": "/assets/img/hardware/c920.webp",
+    "alt": "Logitech HD Pro C920",
+    "breite": 838,
+    "hoehe": 720,
+    "specs": [
+      "1080p / 30 fps",
+      "USB",
+      "Autofokus"
+    ],
+    "angebot": {
+      "url": "https://link.amazon/B06tkBKnF",
+      "shop": "Amazon",
+      "affiliate": true
+    },
+    "bildquelle": {
+      "seite": "https://www.logitech.com/de-de/shop/p/c920-pro-hd-webcam",
+      "datei": "https://resource.logitech.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/webcams/c920/gallery/c920-gallery-1.png"
+    }
+  },
+  "facecam": {
+    "name": "Elgato Facecam MK.2",
+    "kurz": "Elgato Facecam MK.2",
+    "anker": "p-facecam",
+    "bild": "/assets/img/hardware/facecam.webp",
+    "alt": "Elgato Facecam MK.2",
+    "breite": 700,
+    "hoehe": 630,
+    "specs": [
+      "1080p / 60 fps",
+      "USB 3",
+      "Fixfokus"
+    ],
+    "angebot": {
+      "url": "https://link.amazon/B08P0g0ds",
+      "shop": "Amazon",
+      "affiliate": true
+    },
+    "bildquelle": {
+      "seite": "https://geizhals.de/elgato-facecam-mk-2-10wac9901-a3162924.html",
+      "datei": "https://gzhls.at/pix/5b/a6/5ba62bfc77bd4b5c-n.webp"
+    }
+  },
+  "face4k": {
+    "name": "Elgato Facecam 4K",
+    "kurz": "Elgato Facecam 4K",
+    "anker": "p-face4k",
+    "bild": "/assets/img/hardware/face4k.webp",
+    "alt": "Elgato Facecam 4K",
+    "breite": 649,
+    "hoehe": 720,
+    "specs": [
+      "4K/60 FPS (MJPG)",
+      "HDR bis 4K/30",
+      "Camera Hub"
+    ],
+    "angebot": {
+      "url": "https://link.amazon/B0gYveuPo",
+      "shop": "Amazon",
+      "affiliate": true
+    },
+    "bildquelle": {
+      "seite": "https://www.elgato.com/de/de/p/facecam-4k",
+      "datei": "https://res.cloudinary.com/elgato-pwa/image/upload/v1770643956/2026/DS%20Photo%20Background%20Updates/facecam_4k_Desk.png"
+    }
+  },
+  "mxbrio": {
+    "name": "Logitech MX Brio",
+    "kurz": "Logitech MX Brio",
+    "anker": "p-mxbrio",
+    "bild": "/assets/img/hardware/mxbrio.webp",
+    "alt": "Logitech MX Brio",
+    "breite": 833,
+    "hoehe": 720,
+    "specs": [
+      "4K/30 FPS",
+      "1080p/60 FPS",
+      "Autofokus"
+    ],
+    "angebot": {
+      "url": "https://link.amazon/B0dDCQxZA",
+      "shop": "Amazon",
+      "affiliate": true
+    },
+    "bildquelle": {
+      "seite": "https://www.logitech.com/de-de/shop/p/mx-brio-4k-webcam.960-001559",
+      "datei": "https://resource.logitech.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/webcams/mx-brio/buy/migration-assets-for-delorean-2025/gallery/mx-brio-3qtr-front-right-graphite.png"
+    }
+  },
+  "qck": {
+    "name": "SteelSeries QcK Heavy Large",
+    "kurz": "SteelSeries QcK Heavy Large",
+    "anker": "p-qck",
+    "bild": "/assets/img/hardware/qck.webp",
+    "alt": "SteelSeries QcK Heavy Large",
+    "breite": 300,
+    "hoehe": 166,
+    "specs": [
+      "450 × 400 mm",
+      "Stoff",
+      "6 mm"
+    ],
+    "angebot": {
+      "url": "https://link.amazon/B0hXONDSW",
+      "shop": "Amazon",
+      "affiliate": true
+    },
+    "bildquelle": {
+      "seite": "https://geizhals.de/steelseries-qck-heavy-63008-a202833.html",
+      "datei": "https://gzhls.at/pix/a8/a6/a8a60877a85cc061-n.webp"
+    }
+  },
+  "w80": {
+    "name": "Wooting 80HE+",
+    "kurz": "Wooting 80HE+",
+    "anker": "p-w80",
+    "bild": "/assets/img/hardware/w80.webp",
+    "alt": "Wooting 80HE+",
+    "breite": 838,
+    "hoehe": 720,
+    "specs": [
+      "80 %",
+      "Magnetische Schalter",
+      "Rapid Trigger"
+    ],
+    "angebot": {
+      "url": "https://wooting.io/wooting-80he-plus",
+      "shop": "Hersteller",
+      "affiliate": false
+    },
+    "bildquelle": {
+      "seite": "https://wooting.io/wooting-80he-plus",
+      "datei": "https://wooting-website.ams3.cdn.digitaloceanspaces.com/products/keyboards/80HE-plus/prebuilt-images/hero/80heplus-hero.webp"
+    }
+  },
+  "w60": {
+    "name": "Wooting 60HE+",
+    "kurz": "Wooting 60HE+",
+    "anker": "p-w60",
+    "bild": "/assets/img/hardware/w60.webp",
+    "alt": "Wooting 60HE+",
+    "breite": 900,
+    "hoehe": 375,
+    "specs": [
+      "60 %",
+      "Magnetische Schalter",
+      "Rapid Trigger"
+    ],
+    "angebot": {
+      "url": "https://link.amazon/B03GYagoM",
+      "shop": "Amazon",
+      "affiliate": true
+    },
+    "bildquelle": {
+      "seite": "https://wooting.io/wooting-60he",
+      "datei": "https://wooting-website.ams3.cdn.digitaloceanspaces.com/products/keyboards/60HE/60HE_Prebuilt_Angle_View.webp"
+    }
+  },
+  "w60v2": {
+    "name": "Wooting 60HE v2",
+    "kurz": "Wooting 60HE v2",
+    "anker": "p-w60v2",
+    "bild": "/assets/img/hardware/w60v2.webp",
+    "alt": "Wooting 60HE v2",
+    "breite": 900,
+    "hoehe": 506,
+    "specs": [
+      "60 %",
+      "Magnetische Schalter",
+      "Rapid Trigger"
+    ],
+    "angebot": {
+      "url": "https://wooting.io/wooting-60he-v2",
+      "shop": "Hersteller",
+      "affiliate": false
+    },
+    "bildquelle": {
+      "seite": "https://wooting.io/wooting-60he-v2",
+      "datei": "https://wooting-website.ams3.cdn.digitaloceanspaces.com/products/keyboards/60HEv2/layer-carousel/layers/TV/ANSI_Main.webp"
+    }
+  },
+  "hunt": {
+    "name": "Razer Huntsman V3 Pro TKL",
+    "kurz": "Razer Huntsman V3 Pro TKL",
+    "anker": "p-hunt",
+    "bild": "/assets/img/hardware/hunt.webp",
+    "alt": "Razer Huntsman V3 Pro TKL",
+    "breite": 500,
+    "hoehe": 500,
+    "specs": [
+      "TKL",
+      "Analoge optische Schalter",
+      "Rapid Trigger"
+    ],
+    "angebot": {
+      "url": "https://link.amazon/B06UZHfq3",
+      "shop": "Amazon",
+      "affiliate": true
+    },
+    "bildquelle": {
+      "seite": "https://www.razer.com/de-de/gaming-keyboards/razer-huntsman-v3-pro-tenkeyless/RZ03-04980400-R3G1",
+      "datei": "https://medias-p1.phoenix.razer.com/sys-master-phoenix-images-container/hf6/h65/9705254191134/huntsman-v3-pro-tkl-2-500x500.png"
+    }
+  },
+  "huntmini": {
+    "name": "Razer Huntsman V3 Pro Mini",
+    "kurz": "Razer Huntsman V3 Pro Mini",
+    "anker": "p-huntmini",
+    "bild": "/assets/img/hardware/huntmini.webp",
+    "alt": "Razer Huntsman V3 Pro Mini",
+    "breite": 500,
+    "hoehe": 500,
+    "specs": [
+      "60 %",
+      "Analoge optische Schalter",
+      "Rapid Trigger"
+    ],
+    "angebot": {
+      "url": "https://link.amazon/B07P4tq1o",
+      "shop": "Amazon",
+      "affiliate": true
+    },
+    "bildquelle": {
+      "seite": "https://www.razer.com/de-de/gaming-keyboards/razer-huntsman-v3-pro-mini",
+      "datei": "https://medias-p1.phoenix.razer.com/sys-master-phoenix-images-container/h61/h66/9705254158366/huntsman-v3-pro-mini-2-500x500.png"
+    }
+  },
+  "apexpro": {
+    "name": "SteelSeries Apex Pro TKL",
+    "kurz": "SteelSeries Apex Pro TKL",
+    "anker": "p-apexpro",
+    "bild": "/assets/img/hardware/apexpro.webp",
+    "alt": "SteelSeries Apex Pro TKL",
+    "breite": 900,
+    "hoehe": 450,
+    "specs": [
+      "TKL",
+      "OmniPoint-Schalter",
+      "USB"
+    ],
+    "angebot": {
+      "url": "https://link.amazon/B0ezRNqgx",
+      "shop": "Amazon",
+      "affiliate": true
+    },
+    "bildquelle": {
+      "seite": "https://steelseries.com/de-de/gaming-keyboards/apex-pro-gen-3?color=steel&connectivityType=wired&keyboardLanguage=german&keyboardSize=tkl",
+      "datei": "https://images.ctfassets.net/hmm5mo4qf4mf/1QjTNY3DrrTW0K9wV4AEfD/46c66711490ff7c981c5913ac7e4d142/apex_pro_tkl_gen_3_steel_pdp_img_buy_01.png?w=1200&h=600&fit=fill&fm=jpg&q=85"
+    }
+  },
+  "z2566k": {
+    "name": "ZOWIE XL2566K",
+    "kurz": "ZOWIE XL2566K",
+    "anker": "p-z2566k",
+    "bild": "/assets/img/hardware/z2566k.webp",
+    "alt": "ZOWIE XL2566K",
+    "breite": 720,
+    "hoehe": 720,
+    "specs": [
+      "24,5 Zoll",
+      "Full HD",
+      "360 Hz",
+      "TN"
+    ],
+    "angebot": {
+      "url": "https://link.amazon/B01a1pwbc",
+      "shop": "Amazon",
+      "affiliate": true
+    },
+    "bildquelle": {
+      "seite": "https://www.jarir.com/sa-en/benq-xl2566k-lcd-monitors-607104.html",
+      "datei": "https://ak-asset.jarir.com/akeneo-prod/asset/8/4/1/3/8413a40afeed013e037a6e30a911454aff298d20_607104.jpg"
+    },
+    "bildwiederholrate": 360
+  },
+  "z2546k": {
+    "name": "ZOWIE XL2546K",
+    "kurz": "ZOWIE XL2546K",
+    "anker": "p-z2546k",
+    "bild": "/assets/img/hardware/z2546k.webp",
+    "alt": "ZOWIE XL2546K",
+    "breite": 720,
+    "hoehe": 720,
+    "specs": [
+      "24,5 Zoll",
+      "Full HD",
+      "240 Hz",
+      "TN"
+    ],
+    "angebot": {
+      "url": "https://link.amazon/B0i9wGWtg",
+      "shop": "Amazon",
+      "affiliate": true
+    },
+    "bildquelle": {
+      "seite": "https://www.mediamarkt.de/de/product/_benq-zowie-xl2546k-2685522.html",
+      "datei": "https://cms-images.mmst.eu/2rj3gcd43pmw/2vDVFYD7gEc2UbDqJkO2QA/f72650cbdca6616cd398fac62699e916/BENQ_ZOWIE_XL2546K_24_5_Zoll_Full-HD_Gaming_Monitor_-_frontal.jpg?q=80"
+    },
+    "bildwiederholrate": 240
+  },
+  "z2566x": {
+    "name": "ZOWIE XL2566X+",
+    "kurz": "ZOWIE XL2566X+",
+    "anker": "p-z2566x",
+    "bild": "/assets/img/hardware/z2566x.webp",
+    "alt": "ZOWIE XL2566X+",
+    "breite": 720,
+    "hoehe": 720,
+    "specs": [
+      "24,1 Zoll",
+      "Full HD",
+      "400 Hz",
+      "TN"
+    ],
+    "angebot": {
+      "url": "https://www.amazon.de/dp/B0D5QX3LVV",
+      "shop": "Amazon",
+      "affiliate": false
+    },
+    "bildquelle": {
+      "seite": "https://caltechstore.pe/xl2566x-monitor-gamer-zowie-esports",
+      "datei": "https://caltechstore.pe/image/cache/catalog/ZOWIE%20XL2566X/XL2566X%2001%20octubre%202024-1200x1200.jpg"
+    },
+    "bildwiederholrate": 400
+  },
+  "z2586x": {
+    "name": "ZOWIE XL2586X+",
+    "kurz": "ZOWIE XL2586X+",
+    "anker": "p-z2586x",
+    "bild": "/assets/img/hardware/z2586x.webp",
+    "alt": "ZOWIE XL2586X+",
+    "breite": 720,
+    "hoehe": 720,
+    "specs": [
+      "24,1 Zoll",
+      "Full HD",
+      "600 Hz",
+      "TN"
+    ],
+    "angebot": {
+      "url": "https://link.amazon/B01TgQLJW",
+      "shop": "Amazon",
+      "affiliate": true
+    },
+    "bildquelle": {
+      "seite": "https://www.pbtech.co.nz/product/MONBEQ32586/ZOWIE-XL2586X-25-Fast-TN-600Hz-DyAc-2-Gaming-Monit",
+      "datei": "https://www.pbtech.co.nz/imgprod/M/O/MONBEQ32586.jpg?h=2159865987"
+    },
+    "bildwiederholrate": 600
+  },
+  "aw2518": {
+    "name": "Alienware AW2518H",
+    "kurz": "Alienware AW2518H",
+    "anker": "p-aw2518",
+    "bild": "/assets/img/hardware/aw2518.webp",
+    "alt": "Alienware AW2518H",
+    "breite": 755,
+    "hoehe": 630,
+    "specs": [
+      "24,5 Zoll",
+      "Full HD",
+      "240 Hz",
+      "TN"
+    ],
+    "angebot": {
+      "url": "https://link.amazon/B0eMlTOXn",
+      "shop": "Amazon",
+      "affiliate": true
+    },
+    "bildquelle": {
+      "seite": "https://www.refurbed.de/p/dell-alienware-aw2518h-24-5/",
+      "datei": "https://files.refurbed.com/pi/dell-alienware-aw2518h-24-5-1683269790.jpg?t=resize&h=630&w=1200"
+    },
+    "bildwiederholrate": 240
+  },
+  "aw2523": {
+    "name": "Alienware AW2523HF",
+    "kurz": "Alienware AW2523HF",
+    "anker": "p-aw2523",
+    "bild": "/assets/img/hardware/aw2523.webp",
+    "alt": "Alienware AW2523HF",
+    "breite": 720,
+    "hoehe": 720,
+    "specs": [
+      "24,5 Zoll",
+      "Full HD",
+      "360 Hz",
+      "IPS"
+    ],
+    "angebot": {
+      "url": "https://link.amazon/B0b2ChS6n",
+      "shop": "Amazon",
+      "affiliate": true
+    },
+    "bildquelle": {
+      "seite": "https://www.dell.com/support/home/de-de/product-support/product/aw2523hf-monitor/docs",
+      "datei": "https://s13emagst.akamaized.net/products/48824/48823424/images/res_e58cd56c21ae210cf21b1586e65b1948.jpg"
+    },
+    "bildwiederholrate": 360
+  },
+  "bs2pro": {
+    "name": "Razer BlackShark V2 Pro",
+    "kurz": "Razer BlackShark V2 Pro",
+    "anker": "p-bs2pro",
+    "bild": "/assets/img/hardware/bs2pro.webp",
+    "alt": "Razer BlackShark V2 Pro",
+    "breite": 500,
+    "hoehe": 500,
+    "specs": [
+      "Kabellos",
+      "Geschlossen",
+      "Abnehmbares Mikrofon"
+    ],
+    "angebot": {
+      "url": "https://www.amazon.de/dp/B0BXLWCLZN",
+      "shop": "Amazon",
+      "affiliate": false
+    },
+    "bildquelle": {
+      "seite": "https://www.razer.com/de-de/gaming-headsets/razer-blackshark-v2-pro/RZ04-04530100-R3M1",
+      "datei": "https://medias-p1.phoenix.razer.com/sys-master-phoenix-images-container/h46/h86/9807445753886/240820-BlackShark-V2-Pro-500x500.png"
+    }
+  },
+  "bs3pro": {
+    "name": "Razer BlackShark V3 Pro",
+    "kurz": "Razer BlackShark V3 Pro",
+    "anker": "p-bs3pro",
+    "bild": "/assets/img/hardware/bs3pro.webp",
+    "alt": "Razer BlackShark V3 Pro",
+    "breite": 300,
+    "hoehe": 300,
+    "specs": [
+      "Kabellos",
+      "Geschlossen",
+      "ANC",
+      "Abnehmbares Mikrofon"
+    ],
+    "angebot": {
+      "url": "https://www.amazon.de/dp/B0F93SPR88",
+      "shop": "Amazon",
+      "affiliate": false
+    },
+    "bildquelle": {
+      "seite": "https://www.razer.com/de-de/gaming-headsets/razer-blackshark-v3-pro/RZ04-05400100-R3M1",
+      "datei": "https://medias-p1.phoenix.razer.com/sys-master-phoenix-images-container/h3c/h54/9941151088670/blackshark-v3-pro-black-500x500.png"
+    }
+  },
+  "cloud2": {
+    "name": "HyperX Cloud II",
+    "kurz": "HyperX Cloud II",
+    "anker": "p-cloud2",
+    "bild": "/assets/img/hardware/cloud2.webp",
+    "alt": "HyperX Cloud II",
+    "breite": 720,
+    "hoehe": 720,
+    "specs": [
+      "Kabel",
+      "Geschlossen",
+      "Abnehmbares Mikrofon"
+    ],
+    "angebot": {
+      "url": "https://link.amazon/B00IdDulP",
+      "shop": "Amazon",
+      "affiliate": true
+    },
+    "bildquelle": {
+      "seite": "https://de.hyperx.com/products/hyperx-cloud-ii?variant=40725939191944",
+      "datei": "http://de.hyperx.com/cdn/shop/files/hyperx_cloud_ii_red_1_main_5da29599-5b22-436c-8d90-d98a16e8b2ef.jpg?v=1764948198"
+    }
+  },
+  "gprox": {
+    "name": "Logitech G Pro X Headset",
+    "kurz": "Logitech G Pro X Headset",
+    "anker": "p-gprox",
+    "bild": "/assets/img/hardware/gprox.webp",
+    "alt": "Logitech G Pro X Headset",
+    "breite": 900,
+    "hoehe": 675,
+    "specs": [
+      "Kabel",
+      "Geschlossen",
+      "Abnehmbares Mikrofon"
+    ],
+    "angebot": {
+      "url": "https://link.amazon/B06GDIeeA",
+      "shop": "Amazon",
+      "affiliate": true
+    },
+    "bildquelle": {
+      "seite": "https://www.logitechg.com/de-de/shop/p/pro-x-gaming-headset-blue-voice-mic-tech",
+      "datei": "https://resource.logitechg.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/pro-x/pro-headset-gallery-1.png"
+    }
+  },
+  "c922": {
+    "name": "Logitech C922 Pro Stream",
+    "kurz": "Logitech C922 Pro Stream",
+    "anker": "p-c922",
+    "bild": "/assets/img/hardware/c922.webp",
+    "alt": "Logitech C922 Pro Stream",
+    "breite": 838,
+    "hoehe": 720,
+    "specs": [
+      "1080p30",
+      "720p60",
+      "Autofokus"
+    ],
+    "angebot": {
+      "url": "https://link.amazon/B02oomI9Q",
+      "shop": "Amazon",
+      "affiliate": true
+    },
+    "bildquelle": {
+      "seite": "https://www.logitech.com/de-de/shop/p/c922-pro-stream-webcam",
+      "datei": "https://resource.logitech.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/webcams/c922/gallery/c922-gallery-1.png"
+    }
+  },
+  "facepro": {
+    "name": "Elgato Facecam Pro",
+    "kurz": "Elgato Facecam Pro",
+    "anker": "p-facepro",
+    "bild": "/assets/img/hardware/facepro.webp",
+    "alt": "Elgato Facecam Pro",
+    "breite": 900,
+    "hoehe": 609,
+    "specs": [
+      "4K60",
+      "USB 3.0",
+      "Autofokus"
+    ],
+    "angebot": {
+      "url": "https://link.amazon/B02ih8I7d",
+      "shop": "Amazon",
+      "affiliate": true
+    },
+    "bildquelle": {
+      "seite": "https://www.elgato.com/de/de/p/facecam-pro",
+      "datei": "https://res.cloudinary.com/elgato-pwa/image/upload/v1676210262/Products/10WAB9901/above-the-fold/desktop/facecam-pro-abf-desktop-01_sakqh2.jpg"
+    }
+  },
+  "zero": {
+    "name": "Artisan Ninja FX Zero Soft XL",
+    "kurz": "Artisan Ninja FX Zero Soft XL",
+    "anker": "p-zero",
+    "bild": "/assets/img/hardware/zero.webp",
+    "alt": "Artisan Ninja FX Zero Soft XL",
+    "breite": 720,
+    "hoehe": 720,
+    "specs": [
+      "Stoff",
+      "Control-orientiert",
+      "Soft-Unterlage"
+    ],
+    "angebot": {
+      "url": "https://link.amazon/B08V92biI",
+      "shop": "Amazon",
+      "affiliate": true
+    },
+    "bildquelle": {
+      "seite": "https://www.studioctrl.ch/de/mausmatten/2964-artisan-fx-zero-soft-xl-black.html",
+      "datei": "https://www.studioctrl.ch/23392-product_main_2x/artisan-fx-zero-soft-xl-black.jpg"
+    }
+  },
+  "otsu": {
+    "name": "Artisan Ninja FX Hayate Otsu V2 Soft XL",
+    "kurz": "Artisan Ninja FX Hayate Otsu V2 Soft XL",
+    "anker": "p-otsu",
+    "bild": "/assets/img/hardware/otsu.webp",
+    "alt": "Artisan Ninja FX Hayate Otsu V2 Soft XL",
+    "breite": 900,
+    "hoehe": 720,
+    "specs": [
+      "Stoff",
+      "Ausgewogen bis schneller",
+      "Soft-Unterlage"
+    ],
+    "angebot": {
+      "url": "https://link.amazon/B0dGFugNi",
+      "shop": "Amazon",
+      "affiliate": true
+    },
+    "bildquelle": {
+      "seite": "https://www.maxgaming.gg/de/mauspads/mauspad-fx-hayate-otsu-v2-soft-xl-schwarz",
+      "datei": "https://www.maxgaming.gg/bilder/artiklar/35090.jpg?m=1747928433"
+    }
+  },
+  "saturn": {
+    "name": "Lethal Gaming Gear Saturn Pro",
+    "kurz": "Lethal Gaming Gear Saturn Pro",
+    "anker": "p-saturn",
+    "bild": "/assets/img/hardware/saturn.webp",
+    "alt": "Lethal Gaming Gear Saturn Pro",
+    "breite": 544,
+    "hoehe": 544,
+    "specs": [
+      "Stoff",
+      "Control-orientiert",
+      "Schaumunterlage"
+    ],
+    "angebot": {
+      "url": "https://link.amazon/B0hDJVQeN",
+      "shop": "Amazon",
+      "affiliate": true
+    },
+    "bildquelle": {
+      "seite": "https://www.lethal.gg/products/saturn-pro",
+      "datei": "http://lethal.gg/cdn/shop/files/lgg-saturn-pro.jpg?v=1762820927"
+    }
+  },
+  "emc": {
+    "name": "Endgame Gear EM-C",
+    "kurz": "Endgame Gear EM-C",
+    "anker": "p-emc",
+    "bild": "/assets/img/hardware/emc.webp",
+    "alt": "Endgame Gear EM-C",
+    "breite": 720,
+    "hoehe": 720,
+    "specs": [
+      "Stoff",
+      "Control-orientiert",
+      "3 mm"
+    ],
+    "angebot": {
+      "url": "https://link.amazon/B036DOgr8",
+      "shop": "Amazon",
+      "affiliate": true
+    },
+    "bildquelle": {
+      "seite": "https://www.caseking.de/endgame-gear-em-c-poron-gaming-mauspad-schwarz/GAMA-952.html",
+      "datei": "https://www.caseking.de/on/demandware.static/-/Sites-master-catalog-caseking/default/dwc17f23db/images/data/product/GAMA/GAMA-952/GAMA-952_0682c242dcbebfea6fad4a238f0a70c26157088a.jpg"
+    }
+  },
+  "gigantus": {
+    "name": "Razer Gigantus V2 Large",
+    "kurz": "Razer Gigantus V2 Large",
+    "anker": "p-gigantus",
+    "bild": "/assets/img/hardware/gigantus.webp",
+    "alt": "Razer Gigantus V2 Large",
+    "breite": 900,
+    "hoehe": 600,
+    "specs": [
+      "450 × 400 mm",
+      "Stoff",
+      "3 mm"
+    ],
+    "angebot": {
+      "url": "https://link.amazon/B05xzIE1n",
+      "shop": "Amazon",
+      "affiliate": true
+    },
+    "bildquelle": {
+      "seite": "https://www.razer.com/de-de/gaming-mouse-mats/razer-gigantus-v2/RZ02-03330300-R3M1",
+      "datei": "https://medias-p1.phoenix.razer.com/sys-master-phoenix-images-container/h13/h5d/9081442959390/gigantusV2-prodpg-gallery-1500x1000-hero.jpg"
+    }
+  },
+  "pebble": {
+    "name": "Creative Pebble V3",
+    "kurz": "Creative Pebble V3",
+    "anker": "p-pebble",
+    "bild": "/assets/img/hardware/pebble.webp",
+    "alt": "Creative Pebble V3",
+    "breite": 700,
+    "hoehe": 485,
+    "specs": [
+      "2.0 Stereo",
+      "USB / Bluetooth / AUX",
+      "Kompakt"
+    ],
+    "angebot": {
+      "url": "https://link.amazon/B02B5tAzE",
+      "shop": "Amazon",
+      "affiliate": true
+    },
+    "bildquelle": {
+      "seite": "https://billigxxl.de/produkt/creative-pebble-v3-schwarz-51mf1700aa000",
+      "datei": "https://gzhls.at/pix/2e/f0/2ef00e4f5cb90de3-n.webp"
+    }
+  },
+  "callaz": {
+    "name": "Trust GXT 834 Callaz TKL (DE)",
+    "kurz": "Trust GXT 834 Callaz TKL (DE)",
+    "anker": "p-callaz",
+    "bild": "/assets/img/hardware/callaz.webp",
+    "alt": "Trust GXT 834 Callaz TKL (DE)",
+    "breite": 800,
+    "hoehe": 446,
+    "specs": [
+      "TKL / QWERTZ",
+      "Mechanisch, Outemu Red",
+      "USB"
+    ],
+    "angebot": {
+      "url": "https://link.amazon/B0du4iWmU",
+      "shop": "Amazon",
+      "affiliate": true
+    },
+    "bildquelle": {
+      "seite": "https://www.trust.com/de/product/24405-gxt-834-callaz-tkl-mechanical-keyboard-de",
+      "datei": "https://d1gb7gicmr8iau.cloudfront.net/fit-in/800x600/Media/Images/Product/Visual/24404_pictures_product_visual_1.png"
+    }
+  },
+  "xbox": {
+    "name": "Xbox Wireless Controller (Carbon Black)",
+    "kurz": "Xbox Wireless Controller (Carbon Black)",
+    "anker": "p-xbox",
+    "bild": "/assets/img/hardware/xbox.webp",
+    "alt": "Xbox Wireless Controller (Carbon Black)",
+    "breite": 500,
+    "hoehe": 500,
+    "specs": [
+      "Bluetooth / USB",
+      "PC und Xbox",
+      "AA-Batterien"
+    ],
+    "angebot": {
+      "url": "https://link.amazon/B03Sq1Xa5",
+      "shop": "Amazon",
+      "affiliate": true
+    },
+    "bildquelle": {
+      "seite": "https://www.xbox.com/de-DE/accessories/controllers/xbox-wireless-controller",
+      "datei": "https://snpi.dell.com/snp/images/products/large/en-us~AD401321/AD401321.jpg"
+    }
+  },
+  "sl2": {
+    "name": "Logitech G Pro X Superlight 2",
+    "kurz": "Logitech G Pro X Superlight 2",
+    "anker": "p-sl2",
+    "bild": "/assets/img/esport/sl2-oben.webp",
+    "alt": "Logitech G Pro X Superlight 2",
+    "breite": 286,
+    "hoehe": 568,
+    "specs": [
+      "60 g",
+      "Funk (2,4 GHz)",
+      "bis 8.000 Hz"
+    ],
+    "angebot": {
+      "url": "https://link.amazon/B0fab56QP",
+      "shop": "Amazon",
+      "affiliate": true
+    },
+    "bildquelle": {
+      "seite": "https://www.logitechg.com/de-de/shop/p/pro-x-superlight-2-lightspeed",
+      "datei": "https://www.logitechg.com/de-de/shop/p/pro-x-superlight-2-lightspeed"
+    }
+  },
+  "aocxf": {
+    "name": "AOC Q27G4XF",
+    "kurz": "AOC Q27G4XF",
+    "anker": "p-aocxf",
+    "bild": "/assets/img/hardware/aocxf.webp",
+    "alt": "AOC Q27G4XF",
+    "breite": 720,
+    "hoehe": 720,
+    "specs": [
+      "27 Zoll",
+      "QHD / Fast IPS",
+      "180 Hz"
+    ],
+    "angebot": {
+      "url": "https://www.amazon.de/dp/B0DCZF5X4P",
+      "shop": "Amazon",
+      "affiliate": false
+    },
+    "bildquelle": {
+      "seite": "https://www.aoc.com/de/gaming/monitors/q27g4xf",
+      "datei": "https://cdn.sanity.io/images/hf5b3axp/production/883a946c205843db24575709b78d6687e1ca85c7-3840x3840.png?w=1200&q=75&auto=format"
+    }
+  },
+  "am8": {
+    "name": "FIFINE AM8",
+    "kurz": "FIFINE AM8",
+    "anker": "p-am8",
+    "bild": "/assets/img/hardware/am8.webp",
+    "alt": "FIFINE AM8",
+    "breite": 720,
+    "hoehe": 720,
+    "specs": [
+      "Dynamisch, Niere",
+      "USB / XLR",
+      "Kopfhöreranschluss"
+    ],
+    "angebot": {
+      "url": "https://link.amazon/B01RuVhvd",
+      "shop": "Amazon",
+      "affiliate": true
+    },
+    "bildquelle": {
+      "seite": "https://fifinemicrophone.com/collections/microphones-for-gaming/products/fifine-ampligame-am8-microphone",
+      "datei": "https://fifinemicrophone.com/cdn/shop/files/FIFINE-ampligame-AM8-dynamic-microphone-white-front.png?v=1765333828"
+    }
+  },
+  "wave3mk2": {
+    "name": "Elgato Wave:3 MK.2",
+    "kurz": "Elgato Wave:3 MK.2",
+    "anker": "p-wave3mk2",
+    "bild": "/assets/img/hardware/wave3mk2.webp",
+    "alt": "Elgato Wave:3 MK.2",
+    "breite": 436,
+    "hoehe": 484,
+    "specs": [
+      "Kondensator, Niere",
+      "USB-C",
+      "Software-Mixer"
+    ],
+    "angebot": {
+      "url": "https://link.amazon/B06SEiau9",
+      "shop": "Amazon",
+      "affiliate": true
+    },
+    "bildquelle": {
+      "seite": "https://www.elgato.com/eu/de/p/wave-3",
+      "datei": "https://res.cloudinary.com/elgato-pwa/image/upload/v1772454877/Products/10MAO9901%20%28Wave:3%20MK.2%29/Cart/Wave_3_MK2.png"
+    }
+  },
+  "lego72046": {
+    "name": "LEGO Game Boy (72046)",
+    "kurz": "LEGO Game Boy (72046)",
+    "anker": "p-lego72046",
+    "bild": "/assets/img/hardware/lego72046.webp",
+    "alt": "LEGO Game Boy (72046)",
+    "breite": 900,
+    "hoehe": 693,
+    "specs": [
+      "421 Teile",
+      "18+",
+      "Dekorationsmodell, keine Spielkonsole"
+    ],
+    "angebot": {
+      "url": "https://link.amazon/B07C7Ukd4",
+      "shop": "Amazon",
+      "affiliate": true
+    },
+    "bildquelle": {
+      "seite": "https://www.lego.com/de-de/product/game-boy-72046",
+      "datei": "https://www.lego.com/cdn/cs/set/assets/blt96a11f71928f8103/72046_Prod_en-gb.png"
+    }
+  },
+  "g305": {
+    "name": "Logitech G305 LIGHTSPEED",
+    "kurz": "Logitech G305 LIGHTSPEED",
+    "anker": "p-g305",
+    "bild": "/assets/img/hardware/g305.webp",
+    "alt": "Logitech G305 LIGHTSPEED",
+    "breite": 833,
+    "hoehe": 720,
+    "specs": [
+      "Kabellos per USB-Empfänger",
+      "AA-Batterie"
+    ],
+    "angebot": {
+      "url": "https://link.amazon/B0ia8fbOZ",
+      "shop": "Amazon",
+      "affiliate": true
+    },
+    "bildquelle": {
+      "seite": "https://www.logitechg.com/de-de/shop/p/g305-lightspeed-wireless-gaming-mouse.910-005283",
+      "datei": "https://resource.logitechg.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/g305/2025-update/g305-lightspeed-mouse-top-angle-black-gallery-1.png"
+    }
+  },
+  "streamneo": {
+    "name": "Elgato Stream Deck Neo",
+    "kurz": "Elgato Stream Deck Neo",
+    "anker": "p-streamneo",
+    "bild": "/assets/img/hardware/streamneo.webp",
+    "alt": "Elgato Stream Deck Neo",
+    "breite": 900,
+    "hoehe": 635,
+    "specs": [
+      "8 anpassbare Tasten",
+      "USB"
+    ],
+    "angebot": {
+      "url": "https://link.amazon/B0bs26fZZ",
+      "shop": "Amazon",
+      "affiliate": true
+    },
+    "bildquelle": {
+      "seite": "https://www.elgato.com/de/de/p/stream-deck-neo-black",
+      "datei": "https://res.cloudinary.com/elgato-pwa/image/upload/f_auto/q_auto/v1749051554/Products/10GBJ9911%20(Stream%20Deck%20Neo%20Black)/ATF/Stream-Deck-Neo-Black-ATF-01-V2.jpg"
+    }
+  },
+  "keyneo": {
+    "name": "Elgato Key Light Neo",
+    "kurz": "Elgato Key Light Neo",
+    "anker": "p-keyneo",
+    "bild": "/assets/img/hardware/keyneo.webp",
+    "alt": "Elgato Key Light Neo",
+    "breite": 649,
+    "hoehe": 720,
+    "specs": [
+      "Gesichtsbeleuchtung",
+      "Monitorbefestigung je nach Variante"
+    ],
+    "angebot": {
+      "url": "https://link.amazon/B06OsWqXd",
+      "shop": "Amazon",
+      "affiliate": true
+    },
+    "bildquelle": {
+      "seite": "https://www.elgato.com/de/de/p/key-light-neo",
+      "datei": "https://res.cloudinary.com/elgato-pwa/image/upload/v1770387365/2026/DS%20Photo%20Background%20Updates/Key_Light_Neo_White_Desk.png"
+    }
+  },
+  "captureneo": {
+    "name": "Elgato Game Capture Neo",
+    "kurz": "Elgato Game Capture Neo",
+    "anker": "p-captureneo",
+    "bild": "/assets/img/hardware/captureneo.webp",
+    "alt": "Elgato Game Capture Neo",
+    "breite": 649,
+    "hoehe": 720,
+    "specs": [
+      "Capture-Gerät für externe HDMI-Quellen"
+    ],
+    "angebot": {
+      "url": "https://link.amazon/B01dRBnP8",
+      "shop": "Amazon",
+      "affiliate": true
+    },
+    "bildquelle": {
+      "seite": "https://www.elgato.com/de/de/p/game-capture-neo",
+      "datei": "https://res.cloudinary.com/elgato-pwa/image/upload/v1770648440/2026/DS%20Photo%20Background%20Updates/GC_Neo_Desk.png"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "typ": "redaktion",
+  "thema": "pcs",
+  "titel": "Hat ein Gaming-PC WLAN? So erkennst du es beim Kauf",
+  "h1": "Hat mein Gaming-PC WLAN? So erkennst du es vor dem Kauf",
+  "beschreibung": "Was bedeutet Gigabit-LAN, USB-WLAN oder Wi-Fi 5 beim Gaming-PC? Finde heraus, ob du ein Netzwerkkabel oder einen WLAN-Adapter brauchst.",
+  "einleitung": "Der neue Gaming-PC steht im Kinderzimmer oder Arbeitszimmer. Der Router befindet sich allerdings eine Etage tiefer oder auf der anderen Seite der Wohnung. Kannst du den PC genauso einfach mit dem WLAN verbinden wie ein Smartphone?",
+  "kurztitel": "Gaming-PC mit WLAN",
+  "kartentitel": "Hat mein Gaming-PC WLAN?",
+  "teaser": "Was Gigabit-LAN, USB-WLAN und Wi-Fi 5 für dich bedeuten, wenn der Router in einem anderen Zimmer steht.",
+  "reihenfolge": 21,
+  "bild": {
+    "src": "/assets/img/komponenten/tower-7.webp",
+    "breite": 418,
+    "hoehe": 418,
+    "alt": "Weißer Gaming-PC mit seitlichem Glasfenster"
+  },
+  "auswahl": [],
+  "redaktion": {
+    "rubrik": "Ratgeber",
+    "fragment": "hat-mein-gaming-pc-wlan.tpl",
+    "quellen": []
+  },
+  "produktfoto": true
+}

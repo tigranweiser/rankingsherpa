@@ -1,0 +1,44 @@
+{
+  "typ": "redaktion",
+  "titel": "Headsets für Valorant – fünf Pro-Modelle und HRTF",
+  "h1": "Gaming-Headsets für Valorant – fünf Modelle im Vergleich",
+  "beschreibung": "Welche Headsets nutzen Valorant-Pros? Vergleiche BlackShark, Cloud und Logitech G Pro X und erfahre, wie du Schritte mit Stereo und HRTF besser einordnest.",
+  "einleitung": "Du hörst Schritte hinter einer Ecke, der Spike tickt und dein Team gibt Calls – in Valorant musst du all das gut auseinanderhalten können. Dafür brauchst du zuerst ein Headset, das gut sitzt, und passende Audioeinstellungen. Wir vergleichen fünf Modelle aus Valorant-Profilen und erklären, wie du herausfindest, mit welchen Audioeinstellungen du Schritte besser orten kannst.",
+  "kurztitel": "Headsets für Valorant",
+  "teaser": "Welche Headsets nutzen Valorant-Pros? Vergleiche BlackShark, Cloud und Logitech G Pro X und erfahre, wie du Schritte mit Stereo und HRTF besser einordnest.",
+  "reihenfolge": 8,
+  "bild": {
+    "src": "/assets/img/beitrag/gaming-headsets-valorant.webp",
+    "klein": "/assets/img/beitrag/gaming-headsets-valorant-karte.webp",
+    "breite": 1200,
+    "hoehe": 675,
+    "alt": "Razer BlackShark V3 Pro"
+  },
+  "auswahl": [
+    {
+      "produkt": "bs3pro"
+    },
+    {
+      "produkt": "bs2pro"
+    },
+    {
+      "produkt": "cloud2"
+    },
+    {
+      "produkt": "gprox"
+    },
+    {
+      "produkt": "cloud3"
+    }
+  ],
+  "redaktion": {
+    "fragment": "gaming-headsets-valorant.tpl",
+    "rubrik": "Gaming-Headsets",
+    "spiel": "Valorant",
+    "quellen": [
+      "https://prosettings.net/guides/valorant-headset/",
+      "https://playvalorant.com/en-gb/news/game-updates/valorant-patch-notes-8-0/"
+    ],
+    "werkzeug": false
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "typ": "redaktion",
+  "titel": "CS2-Tastaturen – Rapid Trigger und Counter-Strafing",
+  "h1": "Welche Gaming-Tastatur passt zu CS2? Vier Modelle fürs Counter-Strafing",
+  "beschreibung": "Wooting, Razer und HyperX für Counter-Strike 2 im Vergleich. Wähle nach Layout und Rapid Trigger und erfahre, wie Valve automatische Eingaben einordnet.",
+  "einleitung": "In Counter-Strike 2 ist gutes Timing beim Counter-Strafing wichtig: kurz stoppen und präzise schießen. Eine passende Tastatur kann dir dabei helfen, diese Bewegung zuverlässig zu wiederholen. Hier findest du vier Modelle vom einfachen mechanischen Board bis zur Wooting aus donks Setup. Wichtig bei der Auswahl ist auch, welche Funktionen du auf offiziellen Valve-Servern verwenden kannst.",
+  "kurztitel": "Tastaturen für CS2",
+  "teaser": "Wooting, Razer und HyperX für Counter-Strike 2 im Vergleich. Wähle nach Layout und Rapid Trigger und erfahre, wie Valve automatische Eingaben einordnet.",
+  "reihenfolge": 3,
+  "bild": {
+    "src": "/assets/img/beitrag/gaming-tastaturen-cs2.webp",
+    "klein": "/assets/img/beitrag/gaming-tastaturen-cs2-karte.webp",
+    "breite": 1200,
+    "hoehe": 675,
+    "alt": "Razer Huntsman V3 Pro TKL"
+  },
+  "auswahl": [
+    {
+      "produkt": "w80"
+    },
+    {
+      "produkt": "hunt"
+    },
+    {
+      "produkt": "w60v2"
+    },
+    {
+      "produkt": "alloy"
+    }
+  ],
+  "redaktion": {
+    "fragment": "gaming-tastaturen-cs2.tpl",
+    "rubrik": "Gaming-Tastaturen",
+    "spiel": "CS2",
+    "quellen": [
+      "https://prosettings.net/guides/cs2-keyboard/",
+      "https://store.steampowered.com/news/posts/?appids=730&enddate=1724364740&feed=steam_community_announcements",
+      "https://prosettings.net/players/donk/"
+    ],
+    "werkzeug": false
+  }
+}

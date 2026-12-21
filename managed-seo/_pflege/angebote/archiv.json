@@ -1,0 +1,463 @@
+{
+  "systemtreff-ryzen-5-4500-rtx-3050": {
+    "name": "Systemtreff RTX 3050",
+    "kurz": "Systemtreff RTX 3050",
+    "anker": "systemtreff-ryzen-5-4500-rtx-3050",
+    "bild": "/assets/img/pc-glass.webp",
+    "kartenbild": "/assets/img/pc-mesh.webp",
+    "alt": "Symbolbild eines Gaming-PCs",
+    "breite": 512,
+    "hoehe": 512,
+    "merkmale": {
+      "Grafikkarte": "Nvidia GeForce RTX 3050 6 GB, Kartenhersteller/Modell nicht festgelegt",
+      "Prozessor": "AMD Ryzen 5 4500",
+      "Arbeitsspeicher": "16 GB DDR4-3200, Modulhersteller und Bestückung nicht im Standardauszug festgelegt",
+      "SSD": "500 GB M.2 NVMe, Modell nicht festgelegt",
+      "Betriebssystem": "Windows 11 Pro",
+      "Mainboard": "Gigabyte A520M H ARGB",
+      "Netzteil": "be quiet! System Power 11 B, 650 W, 80 PLUS Bronze",
+      "CPU-Kühler": "Xilence A250PWM"
+    },
+    "geprueft": "2026-12-10",
+    "aktiv": false,
+    "details": "AMD Ryzen 5 4500 · GeForce RTX 3050 · 6 GB",
+    "stichworte": [
+      "16 GB DDR4",
+      "500 GB SSD"
+    ],
+    "einordnung": [
+      "Die RTX 3050 mit 6 GB und der Ryzen 5 4500 waren auf den Einstieg in Full HD ausgelegt. Bei einem Wechsel auf eine neuere Karte lohnt ein Blick auf das Netzteil und den verfügbaren Platz."
+    ],
+    "karte": {
+      "CPU": "AMD Ryzen 5 4500",
+      "GPU": "GeForce RTX 3050 · 6 GB"
+    },
+    "alternative": "shinobee-8097-rtx-3050",
+    "kategorie": "bis-1000-euro",
+    "seo_titel": "Systemtreff RTX 3050 – Ausstattung und Alternative",
+    "seo_beschreibung": "Systemtreff RTX 3050 in der früheren PCScout-Auswahl. AMD Ryzen 5 4500 · GeForce RTX 3050 · 6 GB. Vergleiche die Ausstattung mit aktuellen Fertig-PCs.",
+    "vergleich": {
+      "shinobee-8097-rtx-3050": "Die RTX 3050 mit 6 GB und die 16 GB Arbeitsspeicher bleiben gleich. Im shinobee 8097 steckt ein Ryzen 5 3500 statt des Ryzen 5 4500. Die SSD bietet mit 512 statt 500 GB fast genauso viel Platz."
+    }
+  },
+  "csl-sprint-5538-rx-9060": {
+    "name": "CSL Sprint 5538",
+    "kurz": "CSL Sprint 5538",
+    "anker": "csl-sprint-5538-rx-9060",
+    "bild": "/assets/img/pc-panorama.webp",
+    "kartenbild": "/assets/img/pc-mesh.webp",
+    "alt": "Symbolbild eines Gaming-PCs",
+    "breite": 512,
+    "hoehe": 512,
+    "merkmale": {
+      "Grafikkarte": "PowerColor Reaper Radeon RX 9060, 8 GB GDDR6",
+      "Prozessor": "AMD Ryzen 5 5500",
+      "Arbeitsspeicher": "16 GB DDR4-3200, Single Channel (1×16 GB), Hersteller nach Verfügbarkeit",
+      "SSD": "500 GB M.2 2280 PCIe SSD, Hersteller/Modell nicht festgelegt",
+      "Betriebssystem": "Kein Betriebssystem",
+      "Mainboard": "ASUS PRIME A520M-A II/CSM",
+      "Netzteil": "500 Watt CSL, ATX 2.4, 80 PLUS Bronze, exakte weitere Modellkennung nicht angegeben",
+      "WLAN": "Kein WLAN",
+      "CPU-Kühler": "AMD Wraith Stealth"
+    },
+    "geprueft": "2026-12-10",
+    "aktiv": false,
+    "details": "AMD Ryzen 5 5500 · Radeon RX 9060 · 8 GB",
+    "stichworte": [
+      "16 GB DDR4",
+      "500 GB SSD"
+    ],
+    "einordnung": [
+      "In der hier verglichenen Konfiguration steckten eine RX 9060 mit 8 GB und ein einzelner DDR4-Riegel. Für Windows und eine drahtlose Internetverbindung musstest du selbst sorgen."
+    ],
+    "karte": {
+      "CPU": "AMD Ryzen 5 5500",
+      "GPU": "Radeon RX 9060 · 8 GB"
+    },
+    "alternative": "csl-a16001-rtx-5050",
+    "kategorie": "bis-1000-euro",
+    "seo_titel": "CSL Sprint 5538 – Ausstattung und Alternative",
+    "seo_beschreibung": "CSL Sprint 5538 in der früheren PCScout-Auswahl. AMD Ryzen 5 5500 · Radeon RX 9060 · 8 GB. Vergleiche die Ausstattung mit aktuellen Fertig-PCs.",
+    "vergleich": {
+      "csl-a16001-rtx-5050": "Der CSL A16001 hat ebenfalls einen Ryzen 5 5500, 16 GB RAM und eine 500-GB-SSD. Er kommt mit einer RTX 5050 statt der RX 9060. Windows 11 Pro ist beim A16001 schon dabei."
+    }
+  },
+  "systemtreff-ryzen-5-5500-rtx-5060": {
+    "name": "Systemtreff RTX 5060",
+    "kurz": "Systemtreff RTX 5060",
+    "anker": "systemtreff-ryzen-5-5500-rtx-5060",
+    "bild": "/assets/img/pc-mesh.webp",
+    "kartenbild": "/assets/img/pc-mesh.webp",
+    "alt": "Symbolbild eines Gaming-PCs",
+    "breite": 512,
+    "hoehe": 512,
+    "merkmale": {
+      "Grafikkarte": "Nvidia GeForce RTX 5060, 8 GB",
+      "Prozessor": "AMD Ryzen 5 5500",
+      "Arbeitsspeicher": "16 GB DDR4-3200, Modulhersteller und Bestückung nicht im Standardauszug festgelegt",
+      "SSD": "500 GB M.2 NVMe, Modell nicht festgelegt",
+      "Betriebssystem": "Windows 11 Pro",
+      "Mainboard": "Gigabyte B550 Gaming X V2",
+      "Netzteil": "be quiet! System Power 11 B, 650 W, 80 PLUS Bronze",
+      "CPU-Kühler": "Systemtreff Aurion Black"
+    },
+    "geprueft": "2026-12-10",
+    "aktiv": false,
+    "details": "AMD Ryzen 5 5500 · GeForce RTX 5060 · 8 GB",
+    "stichworte": [
+      "16 GB DDR4",
+      "500 GB SSD"
+    ],
+    "einordnung": [
+      "Die Grafikkarte war bereits eine RTX 5060. Der Speicherplatz von 500 GB war bei diesem Rechner die knappere Ressource, wenn mehrere Spiele parallel installiert bleiben sollten."
+    ],
+    "karte": {
+      "CPU": "AMD Ryzen 5 5500",
+      "GPU": "GeForce RTX 5060 · 8 GB"
+    },
+    "alternative": "csl-a16002-rtx-5060",
+    "kategorie": "1000-bis-1500-euro",
+    "seo_titel": "Systemtreff RTX 5060 – Ausstattung und Alternative",
+    "seo_beschreibung": "Systemtreff RTX 5060 in der früheren PCScout-Auswahl. AMD Ryzen 5 5500 · GeForce RTX 5060 · 8 GB. Vergleiche die Ausstattung mit aktuellen Fertig-PCs.",
+    "vergleich": {
+      "csl-a16002-rtx-5060": "Die RTX 5060 mit 8 GB und die 16 GB RAM findest du auch im CSL A16002. Seine SSD bietet mit 1 TB doppelt so viel Platz für Spiele. Als Prozessor kommt ein Ryzen 7 5700 statt des Ryzen 5 5500 zum Einsatz."
+    }
+  },
+  "dubaro-ryzen-5-5600-rx-7600": {
+    "name": "Dubaro Radeon RX 7600",
+    "kurz": "Dubaro Radeon RX 7600",
+    "anker": "dubaro-ryzen-5-5600-rx-7600",
+    "bild": "/assets/img/pc-glass.webp",
+    "kartenbild": "/assets/img/pc-mesh.webp",
+    "alt": "Symbolbild eines Gaming-PCs",
+    "breite": 512,
+    "hoehe": 512,
+    "merkmale": {
+      "Grafikkarte": "AMD Radeon RX 7600 8 GB, beliebiger Hersteller",
+      "Prozessor": "AMD Ryzen 5 5600X",
+      "Arbeitsspeicher": "16 GB (2×8 GB) Klevv Bolt X DDR4-3200 CL16",
+      "SSD": "1 TB NVMe PCIe 4.0, konkretes Markenmodell nicht ausgewiesen",
+      "Betriebssystem": "Ohne Betriebssystem, kein Windows installiert",
+      "Mainboard": "MSI B550M PRO-VDH DDR4",
+      "Netzteil": "AZZA PSAZ-650B, 650 W, 80 PLUS Bronze",
+      "CPU-Kühler": "Xilence A250PWM.B",
+      "WLAN": "Kein WLAN in der Grundkonfiguration"
+    },
+    "geprueft": "2026-12-10",
+    "aktiv": false,
+    "details": "AMD Ryzen 5 5600X · Radeon RX 7600 · 8 GB",
+    "stichworte": [
+      "16 GB DDR4",
+      "1 TB SSD"
+    ],
+    "einordnung": [
+      "Der Dubaro kombinierte eine RX 7600 mit einer 1-TB-SSD. In der damaligen Grundausstattung fehlten Windows und WLAN. Achte beim Vergleich anderer Angebote auf beides."
+    ],
+    "karte": {
+      "CPU": "AMD Ryzen 5 5600X",
+      "GPU": "Radeon RX 7600 · 8 GB"
+    },
+    "alternative": "shinobee-8690-rx-9060-xt",
+    "kategorie": "1000-bis-1500-euro",
+    "seo_titel": "Dubaro Radeon RX 7600 – Ausstattung und Alternative",
+    "seo_beschreibung": "Dubaro Radeon RX 7600 in der früheren PCScout-Auswahl. AMD Ryzen 5 5600X · Radeon RX 7600 · 8 GB. Vergleiche die Ausstattung mit aktuellen Fertig-PCs.",
+    "vergleich": {
+      "shinobee-8690-rx-9060-xt": "Die SSD fasst bei beiden PCs 1 TB. Im shinobee 8690 hat die RX 9060 XT mit 16 GB doppelt so viel Grafikspeicher wie die RX 7600. Auch der Arbeitsspeicher steigt von 16 auf 32 GB."
+    }
+  },
+  "systemtreff-ryzen-5-8400f-rtx-5060": {
+    "name": "Systemtreff RTX 5060 DDR5",
+    "kurz": "Systemtreff RTX 5060 DDR5",
+    "anker": "systemtreff-ryzen-5-8400f-rtx-5060",
+    "bild": "/assets/img/pc-mesh.webp",
+    "kartenbild": "/assets/img/pc-mesh.webp",
+    "alt": "Symbolbild eines Gaming-PCs",
+    "breite": 512,
+    "hoehe": 512,
+    "merkmale": {
+      "Grafikkarte": "Palit GeForce RTX 5060 Infinity 2 OC 8 GB",
+      "Prozessor": "AMD Ryzen 5 8400F",
+      "Arbeitsspeicher": "16 GB Lexar THOR 2nd Gen DDR5-6000 CL38",
+      "SSD": "1 TB Kingston NV3 M.2 NVMe",
+      "Betriebssystem": "Windows 11 Pro",
+      "Mainboard": "Gigabyte B650M Gaming Plus Wifi",
+      "Netzteil": "be quiet! System Power 11 B, 650 W, 80 PLUS Bronze",
+      "CPU-Kühler": "Systemtreff Aurion Black",
+      "WLAN": "WLAN über das Mainboard"
+    },
+    "geprueft": "2026-12-10",
+    "aktiv": false,
+    "details": "AMD Ryzen 5 8400F · GeForce RTX 5060 · 8 GB",
+    "stichworte": [
+      "16 GB DDR5",
+      "1 TB SSD"
+    ],
+    "einordnung": [
+      "Der Ryzen 5 8400F und das B650-Mainboard nutzten AM5 und DDR5. Wenn du diesen Rechner bereits besitzt, solltest du beim Erweitern des Arbeitsspeichers auf DDR5 achten."
+    ],
+    "karte": {
+      "CPU": "AMD Ryzen 5 8400F",
+      "GPU": "GeForce RTX 5060 · 8 GB"
+    },
+    "alternative": "csl-a16002-rtx-5060",
+    "kategorie": "1000-bis-1500-euro",
+    "seo_titel": "Systemtreff RTX 5060 DDR5 – Ausstattung und Alternative",
+    "seo_beschreibung": "Systemtreff RTX 5060 DDR5 in der früheren PCScout-Auswahl. AMD Ryzen 5 8400F · GeForce RTX 5060 · 8 GB. Vergleiche die Ausstattung mit aktuellen Fertig-PCs.",
+    "vergleich": {
+      "csl-a16002-rtx-5060": "Die RTX 5060, 16 GB RAM und die 1-TB-SSD bekommst du auch beim CSL A16002. Anders als der Ryzen 5 8400F im Systemtreff nutzt der Ryzen 7 5700 im CSL DDR4. Falls du schon DDR5-Speicher hast, kannst du ihn dort nicht weiterverwenden."
+    }
+  },
+  "csl-sprint-5772-rtx-5070": {
+    "name": "CSL Sprint 5772",
+    "kurz": "CSL Sprint 5772",
+    "anker": "csl-sprint-5772-rtx-5070",
+    "bild": "/assets/img/pc-panorama.webp",
+    "kartenbild": "/assets/img/pc-panorama.webp",
+    "alt": "Symbolbild eines Gaming-PCs",
+    "breite": 512,
+    "hoehe": 512,
+    "merkmale": {
+      "Grafikkarte": "ASUS DUAL-RTX5070-12G-GAMING, 12 GB GDDR7",
+      "Prozessor": "AMD Ryzen 7 5700",
+      "Arbeitsspeicher": "16 GB DDR4-3200, Single Channel (1×16 GB), Hersteller nach Verfügbarkeit",
+      "SSD": "1 TB M.2 2280 PCIe 4.0 SSD, Hersteller/Modell nicht festgelegt",
+      "Betriebssystem": "Kein Betriebssystem",
+      "Mainboard": "ASUS PRIME A520M-A II/CSM",
+      "Netzteil": "BoostBoxx Power Boost 700 W, ATX 2.53, 80 PLUS Gold",
+      "WLAN": "Kein WLAN",
+      "CPU-Kühler": "AMD Wraith Stealth"
+    },
+    "geprueft": "2026-11-23",
+    "aktiv": false,
+    "details": "AMD Ryzen 7 5700 · GeForce RTX 5070 · 12 GB",
+    "stichworte": [
+      "16 GB DDR4",
+      "1 TB SSD"
+    ],
+    "einordnung": [
+      "Beim Sprint 5772 traf die RTX 5070 auf einen Ryzen 7 5700. Die damalige Ausstattung umfasste 16 GB DDR4 und eine 1-TB-SSD. Für das Betriebssystem brauchtest du eine eigene Lösung."
+    ],
+    "karte": {
+      "CPU": "AMD Ryzen 7 5700",
+      "GPU": "GeForce RTX 5070 · 12 GB"
+    },
+    "alternative": "megaport-falcon-408-de-rtx-5070",
+    "kategorie": "1000-bis-1500-euro",
+    "seo_titel": "CSL Sprint 5772 – Ausstattung und Alternative",
+    "seo_beschreibung": "CSL Sprint 5772 in der früheren PCScout-Auswahl. AMD Ryzen 7 5700 · GeForce RTX 5070 · 12 GB. Vergleiche die Ausstattung mit aktuellen Fertig-PCs.",
+    "vergleich": {
+      "megaport-falcon-408-de-rtx-5070": "Beide PCs haben eine RTX 5070 und eine 1-TB-SSD. Beim Megaport Falcon bekommst du 32 statt 16 GB RAM. Windows 11 ist dabei. Beim Sprint 5772 musstest du das Betriebssystem selbst besorgen."
+    }
+  },
+  "csl-sprint-5546-rtx-5070": {
+    "name": "CSL Sprint 5546",
+    "kurz": "CSL Sprint 5546",
+    "anker": "csl-sprint-5546-rtx-5070",
+    "bild": "/assets/img/pc-panorama.webp",
+    "kartenbild": "/assets/img/pc-panorama.webp",
+    "alt": "Symbolbild eines Gaming-PCs",
+    "breite": 512,
+    "hoehe": 512,
+    "merkmale": {
+      "Grafikkarte": "MSI GeForce RTX 5070 Ventus 2X OC, 12 GB GDDR7",
+      "Prozessor": "AMD Ryzen 5 8400F",
+      "Arbeitsspeicher": "16 GB (2×8 GB) DDR5-6000",
+      "SSD": "500 GB Kingston NV3 M.2 PCIe 4.0",
+      "Betriebssystem": "Kein Betriebssystem",
+      "Mainboard": "Gigabyte A620M H",
+      "Netzteil": "be quiet! System Power 11 B, 750 W, 80 PLUS Bronze",
+      "CPU-Kühler": "AMD Wraith Stealth",
+      "WLAN": "Kein WLAN in der Grundkonfiguration"
+    },
+    "geprueft": "2026-12-10",
+    "aktiv": false,
+    "details": "AMD Ryzen 5 8400F · GeForce RTX 5070 · 12 GB",
+    "stichworte": [
+      "16 GB DDR5",
+      "500 GB SSD"
+    ],
+    "einordnung": [
+      "Die Kombination aus RTX 5070 und AM5-Plattform war für einen späteren Prozessorwechsel interessant. Auf der 500-GB-SSD blieb bei großen Spielen wenig Platz."
+    ],
+    "karte": {
+      "CPU": "AMD Ryzen 5 8400F",
+      "GPU": "GeForce RTX 5070 · 12 GB"
+    },
+    "alternative": "megaport-falcon-408-de-rtx-5070",
+    "kategorie": "1500-bis-2000-euro",
+    "seo_titel": "CSL Sprint 5546 – Ausstattung und Alternative",
+    "seo_beschreibung": "CSL Sprint 5546 in der früheren PCScout-Auswahl. AMD Ryzen 5 8400F · GeForce RTX 5070 · 12 GB. Vergleiche die Ausstattung mit aktuellen Fertig-PCs.",
+    "vergleich": {
+      "megaport-falcon-408-de-rtx-5070": "Auch im Megaport Falcon steckt eine RTX 5070. Für Spiele hast du auf der SSD 1 TB statt 500 GB Platz. Der Falcon hat 32 GB DDR4, der Sprint hatte 16 GB DDR5."
+    }
+  },
+  "systemtreff-ryzen-7-5700x-rtx-5070": {
+    "name": "Systemtreff RTX 5070",
+    "kurz": "Systemtreff RTX 5070",
+    "anker": "systemtreff-ryzen-7-5700x-rtx-5070",
+    "bild": "/assets/img/pc-glass.webp",
+    "kartenbild": "/assets/img/pc-panorama.webp",
+    "alt": "Symbolbild eines Gaming-PCs",
+    "breite": 512,
+    "hoehe": 512,
+    "merkmale": {
+      "Grafikkarte": "Gigabyte GeForce RTX 5070 Windforce OC SFF 12 GB",
+      "Prozessor": "AMD Ryzen 7 5700X",
+      "Arbeitsspeicher": "32 GB DDR4-3200, Modulhersteller und Bestückung nicht im Standardauszug festgelegt",
+      "SSD": "1 TB Kingston NV3 M.2 NVMe",
+      "Betriebssystem": "Windows 11 Pro",
+      "Mainboard": "Gigabyte B550 Gaming X V2",
+      "Netzteil": "be quiet! System Power 11 M, 750 W, 80 PLUS Gold",
+      "CPU-Kühler": "Systemtreff Aurion Black"
+    },
+    "geprueft": "2026-12-10",
+    "aktiv": false,
+    "details": "AMD Ryzen 7 5700X · GeForce RTX 5070 · 12 GB",
+    "stichworte": [
+      "32 GB DDR4",
+      "1 TB SSD"
+    ],
+    "einordnung": [
+      "Dieser Systemtreff kombinierte eine RTX 5070 mit einem Ryzen 7 5700X. Windows 11 Pro und 32 GB DDR4 waren Teil der damaligen Konfiguration."
+    ],
+    "karte": {
+      "CPU": "AMD Ryzen 7 5700X",
+      "GPU": "GeForce RTX 5070 · 12 GB"
+    },
+    "alternative": "megaport-falcon-408-de-rtx-5070",
+    "kategorie": "ab-2000-euro",
+    "seo_titel": "Systemtreff RTX 5070 – Ausstattung und Alternative",
+    "seo_beschreibung": "Systemtreff RTX 5070 in der früheren PCScout-Auswahl. AMD Ryzen 7 5700X · GeForce RTX 5070 · 12 GB. Vergleiche die Ausstattung mit aktuellen Fertig-PCs.",
+    "vergleich": {
+      "megaport-falcon-408-de-rtx-5070": "Ryzen 7 5700X, RTX 5070, 32 GB RAM und 1 TB SSD sind bei beiden gleich. Beim Systemtreff war Windows 11 Pro dabei. Falls du die Pro-Version brauchst, prüfe beim Megaport Falcon die Edition vor dem Kauf."
+    }
+  },
+  "captiva-r10-3113-rtx-5060": {
+    "name": "CAPTIVA Entry Gaming R10-3113",
+    "kurz": "CAPTIVA R10-3113",
+    "anker": "captiva-r10-3113-rtx-5060",
+    "bild": "/assets/img/pc-mesh.webp",
+    "kartenbild": "/assets/img/pc-mesh.webp",
+    "alt": "Symbolbild eines Gaming-PCs",
+    "breite": 512,
+    "hoehe": 512,
+    "merkmale": {
+      "Grafikkarte": "GeForce RTX 5060 · 8 GB",
+      "Prozessor": "AMD Ryzen 7 5700X",
+      "Arbeitsspeicher": "16 GB DDR4, Dual Channel",
+      "SSD": "500 GB SSD, NVMe",
+      "Betriebssystem": "Windows 11 Home",
+      "WLAN": "Wi-Fi 6 (802.11ax)"
+    },
+    "geprueft": "2026-12-10",
+    "aktiv": false,
+    "details": "AMD Ryzen 7 5700X · GeForce RTX 5060 · 8 GB",
+    "stichworte": [
+      "16 GB DDR4",
+      "500 GB SSD"
+    ],
+    "karte": {
+      "CPU": "AMD Ryzen 7 5700X",
+      "GPU": "GeForce RTX 5060 · 8 GB"
+    },
+    "seo_titel": "CAPTIVA Entry Gaming R10-3113 – Ausstattung und Alternative",
+    "seo_beschreibung": "Lohnt sich der Captiva R10-3113 mit RTX 5060 und Ryzen 7 5700X? Wir zeigen, wann die 500-GB-SSD knapp wird und was der CSL A16002 anders macht.",
+    "einordnung": [
+      "Wenn du in Full HD spielst und meist bei ein oder zwei Lieblingsspielen bleibst, kann der Captiva gut zu dir passen. WLAN ist laut Hersteller schon dabei. Wenn du dagegen regelmäßig zwischen mehreren großen Spielen wechselst, wird der Speicher schnell knapp. Bei ähnlichen Preisen würden wir dann den CSL mit 1 TB wählen. Im Vergleich zwischen Captiva und CSL siehst du, was die beiden PCs außer der SSD unterscheidet."
+    ],
+    "alternative": "csl-a16002-rtx-5060",
+    "kategorie": "bis-1000-euro",
+    "vergleich": {
+      "csl-a16002-rtx-5060": "Der CSL A16002 hat dieselbe RTX 5060 und ebenfalls 16 GB RAM. Auf seine 1-TB-SSD passt doppelt so viel wie auf die 500-GB-SSD des Captiva. Beim Prozessor setzt CSL auf den Ryzen 7 5700, Captiva auf den 5700X."
+    },
+    "quelle_wlan": "https://www.captiva-power.de/produkte/gaming-pc/entry-gaming-r10-3113",
+    "einordnung_titel": "Für wen lohnt sich der Captiva R10-3113?",
+    "ratgeber_link": {
+      "text": "Vergleich zwischen Captiva und CSL",
+      "pfad": "/ratgeber/gaming-pcs-gleiche-grafikkarte-preisunterschied/"
+    }
+  },
+  "csl-sprint-5549-rx-9060-xt": {
+    "name": "CSL Sprint 5549",
+    "kurz": "CSL Sprint 5549",
+    "anker": "csl-sprint-5549-rx-9060-xt",
+    "bild": "/assets/img/pc-panorama.webp",
+    "kartenbild": "/assets/img/pc-panorama.webp",
+    "alt": "Symbolbild eines Gaming-PCs",
+    "breite": 512,
+    "hoehe": 512,
+    "merkmale": {
+      "Grafikkarte": "Radeon RX 9060 XT · 16 GB",
+      "Prozessor": "AMD Ryzen 5 5500",
+      "Arbeitsspeicher": "16 GB DDR4, 1×16 GB, 3200 MHz",
+      "SSD": "1 TB SSD, M.2 PCIe",
+      "Betriebssystem": "Kein Betriebssystem",
+      "Mainboard": "ASUS PRIME A520M-A II/CSM",
+      "Netzteil": "CSL, 500 W, 80 PLUS Bronze",
+      "WLAN": "Kein WLAN",
+      "CPU-Kühler": "CSL Alpha 100 Black aRGB"
+    },
+    "geprueft": "2026-12-10",
+    "aktiv": false,
+    "details": "AMD Ryzen 5 5500 · Radeon RX 9060 XT · 16 GB",
+    "stichworte": [
+      "16 GB DDR4",
+      "1 TB SSD"
+    ],
+    "karte": {
+      "CPU": "AMD Ryzen 5 5500",
+      "GPU": "Radeon RX 9060 XT · 16 GB"
+    },
+    "seo_titel": "CSL Sprint 5549 – Ausstattung und Alternative",
+    "seo_beschreibung": "CSL Sprint 5549 in der früheren PCScout-Auswahl. AMD Ryzen 5 5500 · Radeon RX 9060 XT · 16 GB. Vergleiche die Ausstattung mit aktuellen Fertig-PCs.",
+    "einordnung": [
+      "Der Sprint 5549 brachte eine RX 9060 XT mit 16 GB Grafikspeicher mit. Wer das System neu einrichten wollte, musste bei dieser Variante auch Windows und gegebenenfalls WLAN einplanen."
+    ],
+    "alternative": "shinobee-8690-rx-9060-xt",
+    "kategorie": "1000-bis-1500-euro",
+    "vergleich": {
+      "shinobee-8690-rx-9060-xt": "Im shinobee 8690 findest du ebenfalls eine RX 9060 XT mit 16 GB Grafikspeicher und eine 1-TB-SSD. Dazu kommen 32 statt 16 GB RAM. Windows 11 Pro und ein USB-WLAN-Adapter sind dabei."
+    }
+  },
+  "csl-speed-4521-rx-9070-xt": {
+    "name": "CSL Speed 4521",
+    "kurz": "CSL Speed 4521",
+    "anker": "csl-speed-4521-rx-9070-xt",
+    "bild": "/assets/img/pc-glass.webp",
+    "kartenbild": "/assets/img/pc-glass.webp",
+    "alt": "Symbolbild eines Gaming-PCs",
+    "breite": 512,
+    "hoehe": 512,
+    "merkmale": {
+      "Grafikkarte": "Radeon RX 9070 XT · 16 GB",
+      "Prozessor": "Intel Core Ultra 5 245KF",
+      "Arbeitsspeicher": "16 GB DDR5, 2×8 GB, 6000 MHz",
+      "SSD": "1 TB SSD, M.2 PCIe",
+      "Betriebssystem": "Kein Betriebssystem",
+      "Mainboard": "ASUS PRIME H810M-A WIFI",
+      "Netzteil": "be quiet! System Power 11 B, 750 W, 80 PLUS Bronze",
+      "WLAN": "Wi-Fi 6 und Bluetooth 5.3"
+    },
+    "geprueft": "2026-12-10",
+    "aktiv": false,
+    "details": "Intel Core Ultra 5 245KF · Radeon RX 9070 XT · 16 GB",
+    "stichworte": [
+      "16 GB DDR5",
+      "1 TB SSD"
+    ],
+    "karte": {
+      "CPU": "Intel Core Ultra 5 245KF",
+      "GPU": "Radeon RX 9070 XT · 16 GB"
+    },
+    "seo_titel": "CSL Speed 4521 – Ausstattung und Alternative",
+    "seo_beschreibung": "CSL Speed 4521 in der früheren PCScout-Auswahl. Intel Core Ultra 5 245KF · Radeon RX 9070 XT · 16 GB. Vergleiche die Ausstattung mit aktuellen Fertig-PCs.",
+    "einordnung": [
+      "Der Speed 4521 kombinierte eine RX 9070 XT mit einem Intel Core Ultra 5 245KF und DDR5. WLAN war integriert, ein Betriebssystem gehörte bei dieser Ausführung nicht dazu."
+    ],
+    "alternative": "cyberpowerpc-ark-curve-rx-9070-xt",
+    "kategorie": "1500-bis-2000-euro",
+    "vergleich": {
+      "cyberpowerpc-ark-curve-rx-9070-xt": "Die RX 9070 XT und die 1-TB-SSD bleiben erhalten. Im CyberPowerPC Ark Curve arbeitet ein Ryzen 7 5700X mit 32 GB DDR4. Der Speed 4521 kombinierte einen Core Ultra 5 245KF mit 16 GB DDR5."
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "typ": "redaktion",
+  "thema": "pcs",
+  "titel": "Gaming-PC am 4K-Fernseher: Welche Leistung brauchst du?",
+  "h1": "Gaming-PC am 4K-Fernseher – was muss der Rechner wirklich können?",
+  "beschreibung": "Am Fernseher PC-Spiele genießen, ohne unnötig viel auszugeben. Erfahre, welche Grafikkarte, Auflösung, Bildrate und HDMI-Verbindung wichtig sind.",
+  "einleitung": "Der Fernseher im Wohnzimmer ist schon da. Jetzt fehlt nur noch ein Gaming-PC, mit dem du deine Lieblingsspiele bequem auf dem Sofa spielen kannst. Aber musst du deshalb gleich einen Rechner für mehrere Tausend Euro kaufen?",
+  "kurztitel": "PC am 4K-Fernseher",
+  "kartentitel": "Wie viel Leistung braucht ein Gaming-PC am 4K-Fernseher?",
+  "teaser": "Auf dem Sofa spielen mit 60 oder 120 Hz. Was du bei Grafikkarte, Auflösung und HDMI beachten solltest.",
+  "reihenfolge": 27,
+  "bild": {
+    "src": "/assets/img/komponenten/tower-6.webp",
+    "breite": 418,
+    "hoehe": 418,
+    "alt": "Gaming-PC mit orange beleuchteten Gehäuselüftern"
+  },
+  "auswahl": [],
+  "redaktion": {
+    "rubrik": "Ratgeber",
+    "fragment": "gaming-pc-am-4k-fernseher.tpl",
+    "quellen": [
+      "https://support.microsoft.com/de-de/windows/hardware/display-graphics/change-the-refresh-rate-on-your-monitor-in-windows",
+      "https://hdmiforum.org/specifications/ultra-high-speed-hdmi-cable/"
+    ]
+  },
+  "produktfoto": true
+}
